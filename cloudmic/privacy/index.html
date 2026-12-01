@@ -62,7 +62,7 @@
     <a class="cm-back" href="/cloudmic/">CloudMic Live のページへ戻る</a>
     <span class="eyebrow">Privacy Policy</span>
     <h1>CloudMic Live プライバシーポリシー</h1>
-    <p class="updated">最終更新：2026年11月29日 · 845.Lab · <a href="/en/cloudmic/privacy/" hreflang="en" lang="en">English</a></p>
+    <p class="updated">最終更新：2026年12月1日 · 845.Lab · <a href="/en/cloudmic/privacy/" hreflang="en" lang="en">English</a></p>
     <div class="cm-doc-grid">
       <nav class="cm-toc" aria-label="目次">
         <h2>目次</h2>
@@ -106,6 +106,7 @@
 <li><strong>部屋の記録</strong>：部屋が開いている間だけ、部屋の ID・終わる時刻・試用かプロか・ホストの鍵の指紋（鍵そのものではありません）・参加者の一時的な識別子を Cloudflare に置きます。部屋が終わると消します。</li>
 <li><strong>音声</strong>：参加者の端末からホストの端末へ直接送ります。直接つながらないとき（スマートフォンのモバイル回線など）は Cloudflare の中継（TURN）を通りますが、暗号化されていて中身は読めず、保存もしません。</li>
 <li><strong>接続元の住所（IP アドレス）</strong>：無料の試用の回数を数え、使いすぎを防ぐために、IP アドレスを秘密の値と混ぜて元に戻せない形（指紋）にしたものだけを、最長 2 日ほど置きます。IP アドレスそのものは置きません。</li>
+<li><strong>端末の印</strong>：無料の試用を 1 台ごとに数えるために、ブラウザの中に乱数の印（あなたや端末を見分ける情報は含みません）を作って置き、部屋を作るときに送ります。サーバーには、それを秘密の値と混ぜて元に戻せない形（指紋）にしたものだけを、最長 2 日ほど置きます。ブラウザのサイトのデータを消すと、印も消えます。</li>
 <li><strong>使った量の記録</strong>：1 日ごとの部屋の数・メッセージの数・つないでいた時間などの合計だけを、運営のために 45 日まで置きます。名前や話した内容は含みません。</li>
 <li><strong>動作の記録（ログ）</strong>：不具合を調べるために、受け付けの記録の一部（日時・アクセスした場所・結果など）を、Cloudflare のログの機能に短い期間（数日）置きます。Cloudflare の仕組みとして、接続元の情報が含まれることがあります。</li>
 <li><strong>プロのライセンスキー</strong>：プロの部屋を作るとき、有効かどうかを確かめるために送られます。確かめるだけで、保存しません。</li>

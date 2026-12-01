@@ -39,7 +39,7 @@
     <a class="cm-back" href="/en/cloudmic/">Back to CloudMic Live</a>
     <span class="eyebrow">Privacy Policy</span>
     <h1>CloudMic Live Privacy Policy</h1>
-    <p class="updated">Last updated: November 29, 2026 · 845.Lab · <a href="/cloudmic/privacy/" hreflang="ja" lang="ja">日本語</a></p>
+    <p class="updated">Last updated: December 1, 2026 · 845.Lab · <a href="/cloudmic/privacy/" hreflang="ja" lang="ja">日本語</a></p>
     <div class="cm-doc-grid">
       <nav class="cm-toc" aria-label="Contents">
         <h2>Contents</h2>
@@ -78,6 +78,7 @@
 <li><strong>Room record</strong>: only while a room is open, we keep the room ID, its end time, whether it is a trial or Pro room, a fingerprint of the host key (not the key itself) and the participants' temporary identifiers on Cloudflare. They are deleted when the room ends.</li>
 <li><strong>Audio</strong>: sent directly from the participant's device to the host's device. When a direct connection is not possible (for example on a phone's mobile network), it passes through Cloudflare's relay (TURN); it is encrypted, cannot be read there, and is not stored.</li>
 <li><strong>IP address</strong>: to count free trials and prevent abuse, we keep only an irreversible fingerprint of the IP address (mixed with a secret value) for up to about 2 days. The IP address itself is not kept.</li>
+<li><strong>Device mark</strong>: to count free trials per device, your browser keeps a random mark (it contains nothing that identifies you or your device) and sends it when a room is created. We keep only an irreversible fingerprint of it (mixed with a secret value) for up to about 2 days. Clearing the browser&#39;s site data removes the mark.</li>
 <li><strong>Usage totals</strong>: we keep only daily totals (number of rooms, number of messages, connected time and so on) for up to 45 days to run the service. They contain no names or speech content.</li>
 <li><strong>Logs</strong>: to investigate problems, a sample of request records (time, path, result and so on) is kept for a short period (a few days) in Cloudflare's logging feature. By the way Cloudflare works, these may include information about where the connection came from.</li>
 <li><strong>Pro license key</strong>: sent when creating a Pro room so that its validity can be checked. It is checked only, not stored.</li>

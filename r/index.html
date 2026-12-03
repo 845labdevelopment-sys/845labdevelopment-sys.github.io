@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AirBoard | ブラウザで受け取る</title>
+<meta name="description" content="PC にアプリを入れずに、スマホの AirBoard からコピーした文字や写真を受け取れます。">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1B3A">
+<link rel="icon" href="/assets/img/AirBoard_icon_C1_rounded.svg" type="image/svg+xml">
+<style>
+  :root { --navy: #0B1B3A; --ink: #14213d; --mute: #5b6475; --line: #e3e7ef; --bg: #f6f8fb; --card: #fff; --ok: #1a7f4b; --warn: #a15c00; --accent: #2f6df6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8ecf5; --mute: #a3acbe; --line: #2a3346; --bg: #0d1322; --card: #151d30; --ok: #4fc58a; --warn: #f0b35c; --accent: #6f9bff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.6 "Noto Sans JP", "Hiragino Sans", "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+  header { background: var(--navy); color: #fff; padding: 14px 20px; display: flex; align-items: center; gap: 12px; }
+  header b { font-size: 17px; letter-spacing: .02em; }
+  header span { opacity: .8; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .lead { margin: 0 0 4px; }
+  .mute { color: var(--mute); font-size: 13.5px; }
+  #qr { width: min(320px, 80vw); margin: 20px auto 12px; }
+  #qr svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .center { text-align: center; }
+  label.check { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; margin-top: 8px; }
+  #status { font-weight: 600; margin: 0 0 12px; }
+  #status[data-kind="ok"] { color: var(--ok); }
+  #status[data-kind="warn"] { color: var(--warn); }
+  textarea { width: 100%; min-height: 90px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; background: var(--bg); color: var(--ink); resize: vertical; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0 4px; }
+  .btn { display: inline-block; border: 0; border-radius: 10px; padding: 8px 16px; font: inherit; font-weight: 600; cursor: pointer; background: var(--accent); color: #fff; text-decoration: none; }
+  .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+  input[type=file] { display: none; }
+  #live.dragging .panel { outline: 3px dashed var(--accent); outline-offset: 4px; }
+  h2 { font-size: 16px; margin: 28px 0 10px; }
+  #items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .card .meta { color: var(--mute); font-size: 12.5px; }
+  .card .text { white-space: pre-wrap; word-break: break-word; margin: 6px 0 10px; }
+  .card img { display: block; max-width: 100%; max-height: 360px; border-radius: 8px; margin: 4px 0 10px; }
+  footer { margin-top: 28px; }
+  [hidden] { display: none !important; }
+</style>
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><b>AirBoard</b><span data-t="title">ブラウザで受け取る</span></header>
+<main>
+  <section id="unsupported" class="panel" hidden><p data-t="unsupported"></p></section>
+  <section id="onPhone" class="panel" hidden>
+    <p data-t="onPhone"></p>
+    <p data-t="onPhone1"></p>
+    <p data-t="onPhone2"></p>
+    <p class="mute" data-t="free"></p>
+    <p class="row">
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&amp;ct=web_receive_phone&amp;mt=8">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.AirBoard&amp;referrer=utm_source%3Dweb_receive%26utm_campaign%3Dweb_receive_phone">Google Play</a>
+    </p>
+  </section>
+  <section id="pair" class="panel center" hidden>
+    <h1 data-t="title">ブラウザで受け取る</h1>
+    <p class="lead"><strong data-t="noInstall"></strong></p>
+    <p class="lead" data-t="lead"></p>
+    <p class="mute" data-t="how"></p>
+    <div id="qr" aria-live="polite"></div>
+    <p class="mute" data-t="waiting"></p>
+    <label class="check"><input type="checkbox" id="remember" checked><span data-t="remember"></span></label>
+  </section>
+  <section id="live" hidden>
+    <div class="panel">
+      <p id="status" role="status"></p>
+      <p id="awayHelp" class="mute" data-t="awayHelp" hidden></p>
+      <textarea id="input" aria-label="text"></textarea>
+      <div class="row">
+        <button class="btn" id="send" data-t="send"></button>
+        <label class="btn ghost" for="files"><span data-t="file"></span></label>
+        <input type="file" id="files" multiple>
+      </div>
+      <p class="mute" data-t="drop"></p>
+      <span id="peerName" hidden></span>
+    </div>
+    <h2 data-t="received"></h2>
+    <p id="empty" class="mute" data-t="empty"></p>
+    <ul id="items"></ul>
+    <p class="mute"><span data-t="pcApp"></span> <a id="pcAppLink" data-t="pcAppLink" href="/airboard/"></a></p>
+    <footer class="row">
+      <p class="mute" data-t="privacy"></p>
+      <button class="btn ghost" id="forget" data-t="forget"></button>
+    </footer>
+  </section>
+</main>
+</body>
+</html>

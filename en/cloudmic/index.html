@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CloudMic Live — Turn phones into microphones. Manage who speaks from your PC | 845.Lab</title>
-<meta name="description" content="CloudMic Live uses the smartphones already in the room as microphones and lets the host manage speech requests, permissions and mute from a Windows PC. Works entirely on the local Wi‑Fi. Participants need no app — they open it in the browser.">
+<meta name="description" content="CloudMic Live uses the smartphones already in the room as microphones and lets the host manage speech requests, permissions and mute from a Windows PC. Works on the local Wi‑Fi with the desktop app, or over the internet with the browser version. Participants need no app — they open it in the browser.">
 <link rel="canonical" href="https://845labdevelopment-sys.github.io/en/cloudmic/">
 <link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/">
 <link rel="alternate" hreflang="en" href="https://845labdevelopment-sys.github.io/en/cloudmic/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="845.Lab">
 <meta property="og:title" content="CloudMic Live — Turn phones into microphones">
-<meta property="og:description" content="Manage who speaks at your event from your PC, over local Wi‑Fi. Participants just scan a QR code — no app.">
+<meta property="og:description" content="Manage who speaks at your event from your PC — on local Wi‑Fi or over the internet. Participants just scan a QR code, no app.">
 <meta property="og:url" content="https://845labdevelopment-sys.github.io/en/cloudmic/">
 <meta property="og:image" content="https://845labdevelopment-sys.github.io/assets/img/cloudmic/og_cloudmic.jpg">
 <meta property="og:locale" content="en_US">
@@ -123,9 +123,9 @@
 
   <div class="cm-strip">
     <div class="wrap">
-      <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg></span><span class="t">Local Wi‑Fi only</span></div>
+      <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg></span><span class="t">Local Wi‑Fi or the internet</span></div>
       <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3M9 9.5l2 2 4-4"/></svg></span><span class="t">No app for participants</span></div>
-      <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M4 4l16 16"/></svg></span><span class="t">Audio never leaves the room</span></div>
+      <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M4 4l16 16"/></svg></span><span class="t">Voices never stored on servers</span></div>
       <div class="item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0M15.5 5.5a3 3 0 0 1 0 5.5M17 13.5a5 5 0 0 1 4 4.5"/></svg></span><span class="t">Free for up to 5 people</span></div>
     </div>
   </div>
@@ -171,8 +171,8 @@
         <div class="cm-card reveal">
           <span class="num">06</span>
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Entirely on the local Wi‑Fi</h3>
-          <p>No internet needed. Audio is played live and never sent to the developer or any outside server. An event passcode and join lock keep the room to the people you invited.</p>
+          <h3>Works on the venue Wi‑Fi alone</h3>
+          <p>The desktop app needs no internet — audio plays in the room and is never sent to the developer or anyone else. For venues without Wi‑Fi or people joining from elsewhere, use the browser version (over the internet). Neither stores voices on a server. An event passcode and join lock keep the room to the people you invited.</p>
         </div>
         <div class="cm-card reveal">
           <span class="num">07</span>
@@ -467,7 +467,7 @@
       <div class="faq cm-faq reveal">
         <details>
           <summary>Does everyone need to be on the same Wi‑Fi?</summary>
-          <div class="a"><p>Yes. The host PC and the participants' phones must be on the same Wi‑Fi (or the same LAN). The app has no way to join remotely over the internet — which also means no voice or event data ever passes through an outside server.</p><p>If there is no shared Wi‑Fi, the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_faq">cloudmiclive.com</a>) lets attendees join over mobile data (free for 5 people, 30 minutes; messages pass through Cloudflare's relay).</p><p>If the venue's Wi‑Fi blocks devices from talking to each other, you can connect phones to the PC's Mobile hotspot instead.</p></div>
+          <div class="a"><p>For the desktop app, yes — the host PC and participants' phones must be on the same Wi‑Fi (or LAN), which is also why voices and event data never pass through an outside server.</p><p>For venues without Wi‑Fi or people joining remotely, use the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_faq">cloudmiclive.com</a>). It runs over the internet, so participants can join on mobile data (free plan: 5 people, 30 minutes).</p><p>If the venue's Wi‑Fi blocks devices from talking to each other, you can connect phones to the PC's Mobile hotspot instead.</p></div>
         </details>
         <details>
           <summary>A security warning appears on the phone the first time it connects</summary>

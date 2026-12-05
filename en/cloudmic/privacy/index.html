@@ -39,7 +39,7 @@
     <a class="cm-back" href="/en/cloudmic/">Back to CloudMic Live</a>
     <span class="eyebrow">Privacy Policy</span>
     <h1>CloudMic Live Privacy Policy</h1>
-    <p class="updated">Last updated: December 1, 2026 · 845.Lab · <a href="/cloudmic/privacy/" hreflang="ja" lang="ja">日本語</a></p>
+    <p class="updated">Last updated: December 5, 2026 · 845.Lab · <a href="/cloudmic/privacy/" hreflang="ja" lang="ja">日本語</a></p>
     <div class="cm-doc-grid">
       <nav class="cm-toc" aria-label="Contents">
         <h2>Contents</h2>
@@ -75,13 +75,17 @@
 <p>The browser version works over the internet without installing anything. To relay messages between the host's screen and participants' screens, it uses services from Cloudflare, Inc. (United States): Cloudflare Workers, Durable Objects and Realtime TURN.</p>
 <ul>
 <li><strong>Message relay</strong>: display names and event messages (speech requests, permissions and so on) pass through Cloudflare's servers on their way between the host and participants. They are relayed only and their content is not stored.</li>
-<li><strong>Room record</strong>: only while a room is open, we keep the room ID, its end time, whether it is a trial or Pro room, a fingerprint of the host key (not the key itself) and the participants' temporary identifiers on Cloudflare. They are deleted when the room ends.</li>
+<li><strong>Room record</strong>: only while a room is open, we keep the room ID, its end time, whether it is a free-plan or Pro room, a fingerprint of the host key (not the key itself) and the participants' temporary identifiers on Cloudflare. They are deleted when the room ends.</li>
 <li><strong>Audio</strong>: sent directly from the participant's device to the host's device. When a direct connection is not possible (for example on a phone's mobile network), it passes through Cloudflare's relay (TURN); it is encrypted, cannot be read there, and is not stored.</li>
-<li><strong>IP address</strong>: to count free trials and prevent abuse, we keep only an irreversible fingerprint of the IP address (mixed with a secret value) for up to about 2 days. The IP address itself is not kept.</li>
-<li><strong>Device mark</strong>: to count free trials per device, your browser keeps a random mark (it contains nothing that identifies you or your device) and sends it when a room is created. We keep only an irreversible fingerprint of it (mixed with a secret value) for up to about 2 days. Clearing the browser&#39;s site data removes the mark.</li>
+<li><strong>IP address</strong>: to count free-plan rooms and prevent abuse, we keep only an irreversible fingerprint of the IP address (mixed with a secret value) for up to about 2 days. The IP address itself is not kept.</li>
+<li><strong>Device mark</strong>: to count free-plan rooms per device, your browser keeps a random mark (it contains nothing that identifies you or your device) and sends it when a room is created. We keep only an irreversible fingerprint of it (mixed with a secret value) for up to about 2 days. Clearing the browser's site data removes the mark.</li>
+<li><strong>Abuse records</strong>: To investigate overuse and abuse, we keep only the time, room ID, free plan or Pro, part of the connection and device fingerprints and the campaign tag when a room is created, refused or closed for flooding, for about 2 days. Names, message contents and audio are not included.</li>
 <li><strong>Usage totals</strong>: we keep only daily totals (number of rooms, number of messages, connected time and so on) for up to 45 days to run the service. They contain no names or speech content.</li>
 <li><strong>Logs</strong>: to investigate problems, a sample of request records (time, path, result and so on) is kept for a short period (a few days) in Cloudflare's logging feature. By the way Cloudflare works, these may include information about where the connection came from.</li>
 <li><strong>Pro license key</strong>: sent when creating a Pro room so that its validity can be checked. It is checked only, not stored.</li>
+<li><strong>Buying Pro (payments)</strong>: When you buy Pro in the browser version, you pay on the page of Stripe, our payment processor. Stripe receives your card number, name, email address and billing address; they never reach us. We keep only the purchase ID, your Stripe customer ID, the product, its period, the subscription status (renewals and cancellation) and the license key we issued (to reissue keys and check refunds). Receipts are emailed by Stripe. Stripe's handling is subject to Stripe's privacy policy (<a href="https://stripe.com/privacy" rel="noopener">https://stripe.com/privacy</a>). Payments in US dollars are sold by Link (Stripe) as the merchant of record, and Link receives your card, email and billing details.</li>
+<li><strong>Email check before buying and resending your key</strong>: Before you buy Pro in the browser version, we email a confirmation code to the address you enter. If you use “Lost your key?” on the purchase page, we look up purchases made with that address on Stripe and, if found, email your license key to that address only. These emails are sent through Resend (USA), our email provider. We keep only a one-way fingerprint of the address (to count how many emails were sent) and of the code, and delete them within 1–2 days. Resend's handling is subject to Resend's privacy policy (<a href="https://resend.com/legal/privacy-policy" rel="noopener">https://resend.com/legal/privacy-policy</a>).</li>
+<li><strong>Human check</strong>: When you ask for a confirmation code or your key, we use Cloudflare Turnstile to stop automated mass requests. Information about your browser and device is sent to Cloudflare for this check. We receive only the result (passed or not) and do not store it.</li>
 </ul>
 <p>Cloudflare's handling is also subject to Cloudflare's privacy policy (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">https://www.cloudflare.com/privacypolicy/</a>).</p>
 
@@ -95,7 +99,7 @@
 <p>Participants grant microphone access in their browser and can revoke it at any time in their device settings. The microphone is used only between "Start speaking" and "Stop speaking".</p>
 
 <h2 id="purchases">Purchases</h2>
-<p>Paid plans are processed by the store that distributes the app. The developer never receives payment details. The browser version currently has no purchases (Pro works with a license key bought in the app).</p>
+<p>Paid plans are processed by the store that distributes the app. The developer never receives payment details. In the browser version you can buy Pro on the page of Stripe, our payment processor (see “Buying Pro (payments)” above); your card number never reaches us there either.</p>
 
 <h2 id="children">Children</h2>
 <p>The app is not directed at any particular age group and collects no personal information such as email addresses or phone numbers.</p>

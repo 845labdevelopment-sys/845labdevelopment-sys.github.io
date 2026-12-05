@@ -38,6 +38,15 @@
 .cm-compare thead .me { color: var(--em-deep); }
 .cm-compare .yes { color: var(--em-deep); font-weight: 700; }
 .cm-compare-note { color: var(--muted); font-size: 13px; margin: 14px 4px 0; }
+.cm-price-group { font-size: 17px; font-weight: 700; margin: 36px 0 12px; color: var(--ink); }
+.cm-price-group small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 2px; }
+.cm-web-pro { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin-bottom: 20px; }
+.cm-web-pro b { display: block; font-size: 15px; }
+.cm-web-pro .ticks { margin-top: 10px; gap: 8px; }
+.cm-web-pro .ticks li { font-size: 14.5px; }
+.cm-web-pro .ticks li::before { background-color: var(--em); }
+.cm-web-pro p { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.cm-web-buy { margin-top: 14px; text-align: center; font-size: 15px; }
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -322,8 +331,9 @@
         <span class="eyebrow">Pricing</span>
         <h2>Participants are always free.<br>Hosts pay only for what they use.</h2>
         <p>The host app is free to download. For rooms with more than 5 people, pick a one-day pass or a subscription.</p>
-        <p>The browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_pricing">cloudmiclive.com</a>) is free for 5 people for 30 minutes. For bigger sessions over the internet, buy Pro on its <a href="https://cloudmiclive.com/buy?cid=site_web_en_pricing">purchase page</a> (up to 300 people, up to 24 hours per session; Pass US$9.99, Monthly US$19.99, Yearly US$149.99, plus tax).</p>
+        <p>Prices for the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_pricing">cloudmiclive.com</a>) are under “Browser version Pro” below.</p>
       </div>
+      <h3 class="cm-price-group reveal">Desktop app<small>Runs on the venue Wi‑Fi. Bought through Microsoft Store in-app purchase</small></h3>
       <div class="cm-plans">
         <div class="cm-plan reveal">
           <span class="os">Free</span>
@@ -360,6 +370,37 @@
           </ul>
         </div>
       </div>
+      <h3 class="cm-price-group reveal">Browser version Pro<small>cloudmiclive.com. Nothing to install; works over the internet. Paid through Stripe</small></h3>
+      <div class="cm-web-pro reveal">
+        <b>What Pro gives you</b>
+        <ul class="ticks">
+          <li>Up to 300 people, up to 24 hours per event (free plan: 5 people, 30 minutes)</li>
+          <li>Every feature, including recording, speech logs and co-hosts</li>
+          <li>No notices on attendees' screens</li>
+        </ul>
+        <p>The free plan (5 people, 30 minutes) also works over the internet, so you can use it at venues without Wi‑Fi and with people in other places.</p>
+      </div>
+      <div class="cm-plans">
+        <div class="cm-plan reveal">
+          <span class="os">Internet Pass</span>
+          <h3>Internet Pass</h3>
+          <div class="price"><b>US$9.99</b><small>one-time · 24 hours</small></div>
+          <p class="alt">For a single event. Does not renew</p>
+        </div>
+        <div class="cm-plan featured reveal">
+          <span class="os">Monthly</span>
+          <h3>Pro Monthly</h3>
+          <div class="price"><b>US$19.99</b><small>/ month</small></div>
+          <p class="alt">For regular use. Cancel anytime</p>
+        </div>
+        <div class="cm-plan reveal">
+          <span class="os">Yearly</span>
+          <h3>Pro Yearly</h3>
+          <div class="price"><b>US$149.99</b><small>/ year</small></div>
+          <p class="alt">About 4 months cheaper than monthly</p>
+        </div>
+      </div>
+      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_en_pricing">Go to the browser version's purchase page</a> <small>(US dollar prices exclude tax; tax for your country is added at checkout. Yen prices are also available.)</small></p>
       <div class="cm-free-note reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0M15.5 5.5a3 3 0 0 1 0 5.5M17 13.5a5 5 0 0 1 4 4.5"/></svg>
         <p>Participants are free on every plan, with no app and no account.<small>Prices in US dollars; Microsoft Store shows the equivalent in your region's currency, tax included where applicable. App purchases are handled by Microsoft Store in-app purchase, and browser-version purchases by Stripe; the developer never receives your payment details.</small></p>
@@ -411,7 +452,8 @@
     <div class="wrap reveal">
       <span class="eyebrow">Privacy</span>
       <h2>Voices stay in the room.</h2>
-      <p>Audio and event data travel only between the host's PC and the participants' devices on the local network. Nothing is sent to the developer or to third-party services. Audio is normally played live and not stored; with a paid plan's recording feature it is saved only on the host's PC. The app contains no analytics or advertising SDKs.</p>
+      <p>In the desktop app (which runs on the venue Wi‑Fi), audio and event data travel only between the host's PC and the participants' devices on the local network. Nothing is sent to the developer or to third-party services. Audio is normally played live and not stored; with a paid plan's recording feature it is saved only on the host's PC. The app contains no analytics or advertising SDKs.</p>
+      <p>The browser version (cloudmiclive.com) connects over the internet, so messages pass through Cloudflare's relay. Voice goes directly between devices where possible; when it passes through the relay it is encrypted and never stored. Recordings in the browser version are also saved only on the host's device.</p>
       <a class="link" href="/en/cloudmic/privacy/">Read the privacy policy</a>
     </div>
   </section>
@@ -450,7 +492,7 @@
         </details>
         <details>
           <summary>Is audio recorded?</summary>
-          <div class="a"><p>Normally, no. Only when a host on the monthly or yearly plan uses the recording feature is audio saved, as a file on the host's own PC. While recording, every participant's screen shows a "Recording" indicator. Audio is never sent to the developer or any server.</p><p>The microphone is used only between "Start speaking" and "Stop speaking".</p></div>
+          <div class="a"><p>Normally, no. Only when a host on the monthly or yearly plan uses the recording feature is audio saved, as a file on the host's own PC. While recording, every participant's screen shows a "Recording" indicator. Recordings are never sent to the developer or any server (the same goes for the browser version: recordings stay on the host's device).</p><p>The microphone is used only between "Start speaking" and "Stop speaking".</p></div>
         </details>
         <details>
           <summary>Do participants need to install an app?</summary>

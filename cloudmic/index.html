@@ -38,6 +38,15 @@
 .cm-compare thead .me { color: var(--em-deep); }
 .cm-compare .yes { color: var(--em-deep); font-weight: 700; }
 .cm-compare-note { color: var(--muted); font-size: 13px; margin: 14px 4px 0; }
+.cm-price-group { font-size: 17px; font-weight: 700; margin: 36px 0 12px; color: var(--ink); }
+.cm-price-group small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 2px; }
+.cm-web-pro { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin-bottom: 20px; }
+.cm-web-pro b { display: block; font-size: 15px; }
+.cm-web-pro .ticks { margin-top: 10px; gap: 8px; }
+.cm-web-pro .ticks li { font-size: 14.5px; }
+.cm-web-pro .ticks li::before { background-color: var(--em); }
+.cm-web-pro p { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.cm-web-buy { margin-top: 14px; text-align: center; font-size: 15px; }
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -345,8 +354,9 @@
         <span class="eyebrow">Pricing</span>
         <h2 class="cm-keep">参加者は、<wbr>いつでも無料。<br>ホストは<wbr>使う分だけ。</h2>
         <p>ホスト用アプリは無料でダウンロードできます。5 人を超える会では、1 回分のパスか、月額・年額を選べます。</p>
-        <p>ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_pricing">cloudmiclive.com</a>）は 5 人・30 分まで無料です。インターネット越しに大人数で使うときは、ブラウザ版の<a href="https://cloudmiclive.com/buy?cid=site_web_pricing">購入の画面</a>からプロを買えます（300 人まで・1 回 24 時間まで。パス 1,000 円・月額 1,980 円・年額 14,800 円、税込）。</p>
+        <p>ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_pricing">cloudmiclive.com</a>）の料金は、下の「ブラウザ版のプロ」にあります。</p>
       </div>
+      <h3 class="cm-price-group reveal">パソコンのアプリ<small>会場の Wi‑Fi で使う版。購入は Microsoft Store のアプリ内購入</small></h3>
       <div class="cm-plans">
         <div class="cm-plan reveal">
           <span class="os">Free</span>
@@ -383,6 +393,37 @@
           </ul>
         </div>
       </div>
+      <h3 class="cm-price-group reveal">ブラウザ版のプロ<small>cloudmiclive.com。インストール不要、インターネット経由で使う版。購入は Stripe</small></h3>
+      <div class="cm-web-pro reveal">
+        <b>プロでできること</b>
+        <ul class="ticks">
+          <li>300 人まで・1 回 24 時間まで（無料プランは 5 人・30 分）</li>
+          <li>録音・発言ログ・共同ホストなど、すべての機能</li>
+          <li>参加者の画面に案内が出ない</li>
+        </ul>
+        <p>無料プラン（5 人・30 分）もインターネット経由なので、Wi‑Fi のない会場や離れた人とも使えます。</p>
+      </div>
+      <div class="cm-plans">
+        <div class="cm-plan reveal">
+          <span class="os">Internet Pass</span>
+          <h3>インターネットパス</h3>
+          <div class="price"><b>¥1,000</b><small>1 回払い · 24 時間</small></div>
+          <p class="alt">1 回だけの会に。自動更新なし</p>
+        </div>
+        <div class="cm-plan featured reveal">
+          <span class="os">Monthly</span>
+          <h3>プロ 月額</h3>
+          <div class="price"><b>¥1,980</b><small>/ 月</small></div>
+          <p class="alt">毎月使う人に。いつでも解約できる</p>
+        </div>
+        <div class="cm-plan reveal">
+          <span class="os">Yearly</span>
+          <h3>プロ 年額</h3>
+          <div class="price"><b>¥14,800</b><small>/ 年</small></div>
+          <p class="alt">月額より約 4 か月分お得</p>
+        </div>
+      </div>
+      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_pricing">ブラウザ版の購入の画面へ</a></p>
       <div class="cm-free-note reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0M15.5 5.5a3 3 0 0 1 0 5.5M17 13.5a5 5 0 0 1 4 4.5"/></svg>
         <p>参加者は、どのプランでもいつでも無料。アプリのインストールもアカウントも要りません。<small>価格はすべて税込。アプリの購入は Microsoft Store のアプリ内購入、ブラウザ版の購入は Stripe で処理され、開発者がカード番号などを受け取ることはありません。</small></p>
@@ -433,7 +474,8 @@
     <div class="wrap reveal">
       <span class="eyebrow">Privacy</span>
       <h2 class="cm-keep">声は、その部屋の中だけに。</h2>
-      <p>参加者の音声とイベントの情報は、ホストの PC と参加者の端末の間だけでやり取りされ、開発者のサーバーや外部サービスには送られません。音声は通常その場で再生されるだけで、有料プランの録音機能を使った場合も、ホストの PC の中にだけ保存されます。アプリには解析ツールも広告ネットワークも組み込んでいません。</p>
+      <p>パソコンのアプリ（会場の Wi‑Fi で使う版）では、参加者の音声とイベントの情報は、ホストの PC と参加者の端末の間だけでやり取りされ、開発者のサーバーや外部サービスには送られません。音声は通常その場で再生されるだけで、有料プランの録音機能を使った場合も、ホストの PC の中にだけ保存されます。アプリには解析ツールも広告ネットワークも組み込んでいません。</p>
+      <p>ブラウザ版（cloudmiclive.com）では、インターネット経由でつなぐため、やり取りは Cloudflare の中継を通ります。声は直接届けるのが基本で、中継を通るときも暗号化されていて、保存はしません。録音は、ブラウザ版でもホストの端末の中にだけ保存されます。</p>
       <a class="link" href="/cloudmic/privacy/">プライバシーポリシーを読む</a>
     </div>
   </section>
@@ -472,7 +514,7 @@
         </details>
         <details>
           <summary>音声は録音されますか？</summary>
-          <div class="a"><p>通常は録音されません。月額・年額プランのホストが録音機能を使ったときだけ、ホストの PC の中にファイルとして保存されます。その間、参加者の画面には「録音中」と表示されます。開発者や外部に音声が送られることはありません。</p><p>マイクが使われるのは、参加者が「発言を開始」してから「発言を終了」するまでの間だけです。</p></div>
+          <div class="a"><p>通常は録音されません。月額・年額プランのホストが録音機能を使ったときだけ、ホストの PC の中にファイルとして保存されます。その間、参加者の画面には「録音中」と表示されます。録音したファイルが開発者や外部に送られることはありません（ブラウザ版も同じで、録音はホストの端末の中にだけ保存されます）。</p><p>マイクが使われるのは、参加者が「発言を開始」してから「発言を終了」するまでの間だけです。</p></div>
         </details>
         <details>
           <summary>参加者はアプリをインストールする必要がありますか？</summary>

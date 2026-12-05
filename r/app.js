@@ -247,8 +247,10 @@ function retry() {
 
 function peerState(online, sameNet) {
   if (!online) status(T.phoneAway(peer.name), "warn");
-  else if (sameNet || proPass) status(T.ready(peer.name), "ok");
   else status(T.ready(peer.name), "ok");
+  // 12/5: the phone may prove the home network a moment after joining (its
+  // other way out, IPv4 or IPv6); the "another network" notice then goes.
+  if (online && (sameNet || proPass)) $("awayHelp").hidden = true;
 }
 
 async function onMessage(msg) {

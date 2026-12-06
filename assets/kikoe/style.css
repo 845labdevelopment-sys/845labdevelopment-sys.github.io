@@ -1,0 +1,91 @@
+/* Kikoe ホームページ。高齢の方にも読みやすいよう、文字は大きく、色の差ははっきりと。 */
+:root {
+  --blue: #1c7fd8;
+  --blue-dark: #145fa6;
+  --yellow: #ffc62e;
+  --ink: #1b1f24;
+  --sub: #4a5563;
+  --bg: #ffffff;
+  --soft: #f1f7fd;
+  --line: #d9e3ee;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--blue-dark); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+header.top { border-bottom: 1px solid var(--line); background: #fff; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.3rem; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; }
+.lang { font-size: 0.95rem; padding: 10px 14px; border: 2px solid var(--line); border-radius: 999px; text-decoration: none; white-space: nowrap; }
+
+.hero { background: linear-gradient(180deg, #46b4f5 0%, #1c7fd8 100%); color: #fff; padding: 56px 0 64px; text-align: center; }
+.hero img.icon { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+.hero h1 { font-size: clamp(1.7rem, 6vw, 3rem); line-height: 1.35; margin: 28px 0 12px; text-wrap: balance; }
+.hero p.lead { font-size: clamp(1.05rem, 3vw, 1.3rem); margin: 0 auto 28px; max-width: 34em; text-wrap: pretty; }
+.badge-soon { display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 700; padding: 12px 26px; border-radius: 999px; font-size: 1.1rem; }
+.hero .note { margin-top: 14px; font-size: 0.9rem; opacity: 0.95; }
+
+section { padding: 56px 0; }
+section.soft { background: var(--soft); }
+h2 { font-size: clamp(1.5rem, 4.5vw, 2rem); line-height: 1.4; margin: 0 0 8px; text-align: center; text-wrap: balance; }
+p.sec-lead { text-align: center; color: var(--sub); margin: 0 auto 32px; max-width: 32em; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.card { background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 24px; }
+.card h3 { margin: 12px 0 6px; font-size: 1.2rem; line-height: 1.5; }
+.card p { margin: 0; color: var(--sub); }
+.card .mark { width: 56px; height: 56px; border-radius: 16px; background: var(--soft); display: grid; place-items: center; }
+.card .mark svg { width: 32px; height: 32px; stroke: var(--blue); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+section.soft .card .mark { background: #e3f0fb; }
+
+ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0 auto; max-width: 640px; display: grid; gap: 16px; }
+ol.steps li { counter-increment: s; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 20px 20px 20px 84px; position: relative; }
+ol.steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 48px; height: 48px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.4rem; display: grid; place-items: center; }
+ol.steps strong { display: block; font-size: 1.15rem; }
+ol.steps span { color: var(--sub); }
+
+table.price { width: 100%; max-width: 560px; margin: 0 auto; border-collapse: collapse; background: #fff; border: 2px solid var(--line); border-radius: 20px; overflow: hidden; font-variant-numeric: tabular-nums; }
+table.price th, table.price td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--line); }
+table.price tr:last-child th, table.price tr:last-child td { border-bottom: 0; }
+table.price td { text-align: right; font-weight: 700; font-size: 1.15rem; white-space: nowrap; }
+p.small, .small { font-size: 0.9rem; color: var(--sub); }
+p.center { text-align: center; }
+
+.faq { max-width: 720px; margin: 0 auto; display: grid; gap: 12px; }
+.faq details { border: 2px solid var(--line); border-radius: 16px; background: #fff; padding: 4px 20px; }
+.faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; font-size: 1.05rem; }
+.faq details p { margin: 0 0 16px; color: var(--sub); }
+
+.notice { max-width: 720px; margin: 0 auto; border: 2px solid var(--line); border-radius: 16px; padding: 20px 24px; background: #fff; }
+.notice p { margin: 0; }
+
+footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 0.95rem; color: var(--sub); }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 12px; }
+footer nav a { padding: 8px 0; }
+
+/* 文書のページ（プライバシーポリシーなど） */
+main.doc { padding: 40px 0 56px; }
+main.doc .wrap { max-width: 760px; }
+main.doc h1 { font-size: clamp(1.6rem, 5vw, 2.1rem); line-height: 1.4; margin: 0 0 8px; }
+main.doc h2 { text-align: left; font-size: 1.3rem; margin: 36px 0 8px; }
+main.doc table { border-collapse: collapse; width: 100%; }
+main.doc th, main.doc td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+main.doc th { background: var(--soft); white-space: nowrap; }
+.draft { background: #fff7dd; border: 2px solid var(--yellow); border-radius: 12px; padding: 12px 16px; font-size: 0.95rem; }
+
+@media (max-width: 480px) {
+  section { padding: 44px 0; }
+  ol.steps li { padding-left: 76px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

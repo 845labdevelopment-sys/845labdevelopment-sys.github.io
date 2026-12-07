@@ -216,19 +216,38 @@ async function startLive() {
   connect();
 }
 
+// 12/6: only one socket at a time. Opening the page could fire
+// "visibilitychange" while the first socket was still connecting; a second
+// connect() then replaced `ws`, and the first socket's "hello" was answered
+// on the new, still-connecting one ("Still in CONNECTING state").
+let connecting = false;
+
 async function connect() {
   clearTimeout(retryTimer);
-  if (stopped) return;
+  if (stopped || connecting) return;
+  connecting = true;
   status(T.connecting);
   let pass;
   try {
     pass = proPass && proPass.exp > Date.now() + 60000 ? proPass.pass : await freePass();
   } catch {
+    connecting = false;
     return retry();
   }
-  ws = new WebSocket(`${RELAY}/v1/pair/${secret.pairId}`, ["airboard-v1", `airboard-pass.${pass}`]);
-  ws.onmessage = (e) => onMessage(JSON.parse(e.data));
-  ws.onclose = (e) => {
+  connecting = false;
+  if (stopped) return;
+  if (ws && ws.readyState < 2) {
+    ws.onclose = null;
+    ws.onmessage = null;
+    ws.close();
+  }
+  const sock = new WebSocket(`${RELAY}/v1/pair/${secret.pairId}`, ["airboard-v1", `airboard-pass.${pass}`]);
+  ws = sock;
+  sock.onmessage = (e) => {
+    if (sock === ws) onMessage(JSON.parse(e.data));
+  };
+  sock.onclose = (e) => {
+    if (sock !== ws) return;
     clearInterval(pingTimer);
     if (e.code === 4000) {
       stopped = true;
@@ -490,7 +509,8 @@ async function main() {
     location.reload();
   };
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && secret && ws?.readyState !== 1 && !stopped) {
+    // Only when no socket is open or opening (CONNECTING = 0, OPEN = 1).
+    if (document.visibilityState === "visible" && secret && !(ws && ws.readyState < 2) && !stopped) {
       retryMs = 2000;
       connect();
     }

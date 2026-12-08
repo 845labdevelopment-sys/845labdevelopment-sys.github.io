@@ -45,7 +45,7 @@
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Get in-room questions to Teams or Zoom at a hybrid event","inLanguage":"en","totalTime":"PT20M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC running CloudMic Live and Teams or Zoom"},{"@type":"HowToTool","name":"VB-CABLE virtual audio cable (free)"},{"@type":"HowToTool","name":"In-room attendees' smartphones"},{"@type":"HowToTool","name":"Room speakers"}],"step":[{"@type":"HowToStep","name":"Install a virtual audio cable","text":"Install VB-CABLE on the PC and restart it. You only do this once."},{"@type":"HowToStep","name":"Set the main output to the room speakers","text":"Create an event in CloudMic Live and set the main output under Output to the room speakers (or the PC default output)."},{"@type":"HowToStep","name":"Send a second output to the virtual cable","text":"Turn on Also send to a second output and choose CABLE Input."},{"@type":"HowToStep","name":"Set the meeting app's microphone to the virtual cable","text":"In Teams or Zoom settings, set the microphone to CABLE Output. Leave the speaker set to the room speakers."},{"@type":"HowToStep","name":"Test before the event","text":"Have one person speak from a phone in the room, join the meeting from another device, and check that it can be heard online."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does the virtual audio cable cost anything?","acceptedAnswer":{"@type":"Answer","text":"VB-CABLE for Windows and BlackHole for Mac are both available for free. Install them following their publishers' instructions."}},{"@type":"Question","name":"Can online attendees speak through their phones too?","acceptedAnswer":{"@type":"Answer","text":"No. Only people on the same Wi‑Fi as the host's PC can join CloudMic Live. Online attendees speak through Teams or Zoom as usual, and their voices play in the room from the meeting app."}},{"@type":"Question","name":"Does it work with Google Meet?","acceptedAnswer":{"@type":"Answer","text":"The idea is the same. Choose the virtual cable (CABLE Output on Windows) as the meeting app's microphone and the room's voices will come through."}},{"@type":"Question","name":"Are voices from the room sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"CloudMic Live itself never sends voices to the developer's servers or anywhere else. In a hybrid session, though, the audio you pass to the meeting app is delivered to online attendees by that meeting app (Teams or Zoom)."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Get in-room questions to Teams or Zoom at a hybrid event","inLanguage":"en","totalTime":"PT20M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC running CloudMic Live and Teams or Zoom"},{"@type":"HowToTool","name":"VB-CABLE virtual audio cable (free)"},{"@type":"HowToTool","name":"In-room attendees' smartphones"},{"@type":"HowToTool","name":"Room speakers"}],"step":[{"@type":"HowToStep","name":"Install a virtual audio cable","text":"Install VB-CABLE on the PC and restart it. You only do this once."},{"@type":"HowToStep","name":"Set the main output to the room speakers","text":"Create an event in CloudMic Live and set the main output under Output to the room speakers (or the PC default output)."},{"@type":"HowToStep","name":"Send a second output to the virtual cable","text":"Turn on Also send to a second output and choose CABLE Input."},{"@type":"HowToStep","name":"Set the meeting app's microphone to the virtual cable","text":"In Teams or Zoom settings, set the microphone to CABLE Output. Leave the speaker set to the room speakers."},{"@type":"HowToStep","name":"Test before the event","text":"Have one person speak from a phone in the room, join the meeting from another device, and check that it can be heard online."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does the virtual audio cable cost anything?","acceptedAnswer":{"@type":"Answer","text":"VB-CABLE is available for free. Install it following its publisher's instructions."}},{"@type":"Question","name":"Can online attendees speak through their phones too?","acceptedAnswer":{"@type":"Answer","text":"Not with the setup in this guide (the Windows app): only people on the same Wi‑Fi as the host's PC can join. Online attendees speak through Teams or Zoom as usual, and their voices play in the room from the meeting app. If people elsewhere should also speak through their phones, you can create the room in the browser version or the iPhone and iPad app, which work over the internet."}},{"@type":"Question","name":"Does it work with Google Meet?","acceptedAnswer":{"@type":"Answer","text":"The idea is the same. Choose the virtual cable (CABLE Output) as the meeting app's microphone and the room's voices will come through."}},{"@type":"Question","name":"Are voices from the room sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"The CloudMic Live Windows app itself never sends voices to the developer's servers or anywhere else. In a hybrid session, though, the audio you pass to the meeting app is delivered to online attendees by that meeting app (Teams or Zoom)."}}]}]}
 </script>
 <!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
 </head>
@@ -73,7 +73,7 @@
     <a class="cm-back" href="/en/cloudmic/#guides">All guides</a>
     <span class="eyebrow">Guide · Hybrid events</span>
     <h1 class="cm-keep">Hybrid event Q&amp;A:<wbr> get in-room questions to Teams or Zoom</h1>
-    <p class="updated">November 26, 2026 · Covers what the published version (0.9.2) can do · 845.Lab</p>
+    <p class="updated">Updated December 2026 · Covers what the published Windows app (0.9.3) can do · 845.Lab</p>
     <article>
       <p>Someone in the room asks a question. In the meeting chat, a remote attendee types, “Sorry, we couldn't hear the question in the room.” The host repeats the question. If you've run a session in a room and on Teams or Zoom at the same time, you have probably seen this.</p>
       <ul class="cm-uc-trouble">
@@ -94,7 +94,7 @@
       <h2 id="needs">What you need</h2>
       <ul>
         <li><strong>One host PC</strong>: Windows 10 / 11, running both CloudMic Live and the meeting app (Teams, Zoom or similar).</li>
-        <li><strong>A virtual audio cable</strong>: VB-CABLE on Windows (free from vb-audio.com/Cable). On Mac, BlackHole (2ch).</li>
+        <li><strong>A virtual audio cable</strong>: VB-CABLE (free from vb-audio.com/Cable).</li>
         <li><strong>The same Wi‑Fi</strong>: in-room attendees' phones and the PC on the same Wi‑Fi.</li>
         <li><strong>Room speakers</strong>: connected to the PC so people in the room can hear.</li>
       </ul>
@@ -117,7 +117,7 @@
       <ul>
         <li><strong>The presenter's and host's voice</strong>: once the meeting app's microphone is the virtual cable, your PC's own microphone no longer reaches the meeting. The simplest fix is for the presenter or host to join from their own phone as a participant and speak that way.</li>
         <li><strong>Feedback</strong>: phones close to the room speakers can cause feedback. To silence the room for a moment, use mute in CloudMic Live (the meeting app keeps receiving audio).</li>
-        <li><strong>Questions from remote attendees</strong>: online attendees can't join CloudMic Live. They ask as usual, using the meeting app's microphone or chat.</li>
+        <li><strong>Questions from remote attendees</strong>: with the setup in this guide (the Windows app), online attendees can't join CloudMic Live. They ask as usual, using the meeting app's microphone or chat.</li>
         <li><strong>The meeting app's own processing</strong>: features such as noise suppression in the meeting app can change how voices sound. Test before the event.</li>
       </ul>
 
@@ -125,19 +125,19 @@
       <div class="faq cm-faq">
         <details>
           <summary>Does the virtual audio cable cost anything?</summary>
-          <div class="a"><p>VB-CABLE for Windows and BlackHole for Mac are both available for free. Install them following their publishers' instructions.</p></div>
+          <div class="a"><p>VB-CABLE is available for free. Install it following its publisher's instructions.</p></div>
         </details>
         <details>
           <summary>Can online attendees speak through their phones too?</summary>
-          <div class="a"><p>No. Only people on the same Wi‑Fi as the host's PC can join CloudMic Live. Online attendees speak through Teams or Zoom as usual, and their voices play in the room from the meeting app.</p></div>
+          <div class="a"><p>Not with the setup in this guide (the Windows app): only people on the same Wi‑Fi as the host's PC can join. Online attendees speak through Teams or Zoom as usual, and their voices play in the room from the meeting app. If people elsewhere should also speak through their phones, you can create the room in the browser version or the iPhone and iPad app, which work over the internet.</p></div>
         </details>
         <details>
           <summary>Does it work with Google Meet?</summary>
-          <div class="a"><p>The idea is the same. Choose the virtual cable (CABLE Output on Windows) as the meeting app's microphone and the room's voices will come through.</p></div>
+          <div class="a"><p>The idea is the same. Choose the virtual cable (CABLE Output) as the meeting app's microphone and the room's voices will come through.</p></div>
         </details>
         <details>
           <summary>Are voices from the room sent anywhere?</summary>
-          <div class="a"><p>CloudMic Live itself never sends voices to the developer's servers or anywhere else. In a hybrid session, though, the audio you pass to the meeting app is delivered to online attendees by that meeting app (Teams or Zoom).</p></div>
+          <div class="a"><p>The CloudMic Live Windows app itself never sends voices to the developer's servers or anywhere else. In a hybrid session, though, the audio you pass to the meeting app is delivered to online attendees by that meeting app (Teams or Zoom).</p></div>
         </details>
       </div>
 
@@ -150,11 +150,11 @@
   <div class="wrap">
     <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
     <h2 class="cm-keep">Bring the room's voices<wbr> online too.</h2>
-    <p>The host app is for Windows 10 / 11. Free for up to five participants. In-room attendees join with nothing to install.</p>
+    <p>The host app used in this guide is for Windows 10 / 11. Its Free plan covers up to five participants. In-room attendees join with nothing to install.</p>
     <div class="stores">
       <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=guide-en-hybrid" rel="noopener"><span><small>Windows 10 / 11</small><b>Get it from Microsoft Store</b></span></a>
     </div>
-    <p>Can't install the app, or no shared Wi‑Fi at the venue? Try the <a href="https://cloudmiclive.com/?cid=guide_web_hybrid_en">browser version (cloudmiclive.com)</a> — free for 5 people, 30 minutes, nothing to install.</p>
+    <p>Can't install the app, no shared Wi‑Fi at the venue, or some people are elsewhere? Use the <a href="https://cloudmiclive.com/?cid=guide_web_hybrid_en">browser version (cloudmiclive.com, nothing to install)</a> or the <a href="https://apps.apple.com/app/id6842450918" rel="noopener">iPhone and iPad app (App Store)</a>. Both work over the internet; the Free plan covers 5 people for 30 minutes, 3 events a day per device.</p>
     <p class="meta">Questions? <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a></p>
   </div>
 </section>
@@ -185,7 +185,7 @@
     </div>
     <div class="legal">
       <span>© 2026 845.Lab</span>
-      <span>Microsoft Store, Windows and Teams are trademarks of Microsoft Corporation. Zoom is a trademark of Zoom Communications, Inc. Google Meet is a trademark of Google LLC. Mac is a trademark of Apple Inc. VB-CABLE is a product of VB-Audio Software; BlackHole is a product of Existential Audio.</span>
+      <span>Microsoft Store, Windows and Teams are trademarks of Microsoft Corporation. Zoom is a trademark of Zoom Communications, Inc. Google Meet is a trademark of Google LLC. iPhone, iPad and App Store are trademarks of Apple Inc. VB-CABLE is a product of VB-Audio Software.</span>
     </div>
   </div>
 </footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CloudMic Live — Turn phones into microphones. Manage who speaks from your PC | 845.Lab</title>
-<meta name="description" content="CloudMic Live uses the smartphones already in the room as microphones and lets the host manage speech requests, permissions and mute from a Windows PC. Works on the local Wi‑Fi with the desktop app, or over the internet with the browser version. Participants need no app — they open it in the browser.">
+<meta name="description" content="CloudMic Live uses the smartphones already in the room as microphones and lets the host manage speech requests, permissions and mute. The Windows app works on the venue Wi‑Fi alone; the browser version and the iPhone and iPad app work over the internet. Participants need no app — they open it in the browser.">
 <link rel="canonical" href="https://845labdevelopment-sys.github.io/en/cloudmic/">
 <link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/">
 <link rel="alternate" hreflang="en" href="https://845labdevelopment-sys.github.io/en/cloudmic/">
@@ -50,7 +50,7 @@
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudMic Live","applicationCategory":"BusinessApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"845.Lab","email":"845labsupport@gmail.com"},"url":"https://845labdevelopment-sys.github.io/en/cloudmic/","image":"https://845labdevelopment-sys.github.io/assets/img/cloudmic/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudMic Live","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11, iOS, iPadOS, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"845.Lab","email":"845labsupport@gmail.com"},"url":"https://845labdevelopment-sys.github.io/en/cloudmic/","image":"https://845labdevelopment-sys.github.io/assets/img/cloudmic/icon-512.png"}
 </script>
 <!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
 </head>
@@ -79,7 +79,7 @@
   <aside class="cm-inapp" id="cm-inapp" hidden>
     <div class="wrap">
       <p class="cm-inapp-title">This is the app that ran the event you just joined</p>
-      <p>You can run your own class, meetup or meeting the same way from one Windows PC. Free for up to 5 participants. Your audience just scans a QR code, like you did today.</p>
+      <p>You can run your own class, meetup or meeting the same way from one Windows PC, or from just a browser, an iPhone or an iPad. The Free plan covers up to 5 participants. Your audience just scans a QR code, like you did today.</p>
       <a class="btn primary" href="#download">How to get it</a>
     </div>
   </aside>
@@ -98,13 +98,17 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8.5 20.5h7M12 17v3.5"/></svg>
             <span><small>Windows · host app</small><b>Get it from Microsoft Store</b></span>
           </a>
+          <a class="btn primary" href="https://apps.apple.com/app/id6842450918" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+            <span><small>iPhone · iPad · host app</small><b>Get it on the App Store</b></span>
+          </a>
           <a class="btn ghost" href="#how">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
             <span><small>3 steps</small><b>See how it works</b></span>
           </a>
         </div>
         <p class="note" id="soon-note">Released 2026-11-16 · Free to start · Participants are always free · No account</p>
-        <p class="note">The browser version (<a href="https://cloudmiclive.com/?cid=site_web_en">cloudmiclive.com</a>) is free for 5 people for 30 minutes, and attendees can join over mobile data (<a href="/en/cloudmic/privacy/#browser">privacy policy</a>).</p>
+        <p class="note">The Windows app's Free plan covers up to 5 people with no time limit, on the same venue Wi‑Fi. The Free plan of the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en">cloudmiclive.com</a>) and the iPhone and iPad app covers 5 people for 30 minutes, 3 events a day per device. They run over the internet, so attendees can join from another Wi‑Fi or on mobile data (<a href="/en/cloudmic/privacy/#browser">privacy policy</a>).</p>
         <div class="cm-join">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14h1v1h-1zM17 20h4v1h-4z"/></svg>
           <p><b>Participants:</b> nothing to install. Scan the QR code on the host's screen with your phone and it opens in your browser.</p>
@@ -172,7 +176,7 @@
           <span class="num">06</span>
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <h3>Works on the venue Wi‑Fi alone</h3>
-          <p>The desktop app needs no internet — audio plays in the room and is never sent to the developer or anyone else. For venues without Wi‑Fi or people joining from elsewhere, use the browser version (over the internet). Neither stores voices on a server. An event passcode and join lock keep the room to the people you invited.</p>
+          <p>The Windows app needs no internet — audio plays in the room and is never sent to the developer or anyone else. For venues without Wi‑Fi or people joining from elsewhere, use the browser version or the iPhone and iPad app (both over the internet). None of them stores voices on a server. An event passcode and join lock keep the room to the people you invited.</p>
         </div>
         <div class="cm-card reveal">
           <span class="num">07</span>
@@ -221,7 +225,7 @@
         <h2>Three steps to get started.</h2>
       </div>
       <div class="cm-steps">
-        <div class="cm-step reveal"><div class="n">1</div><h3>Create an event on your PC</h3><p>Launch the app on Windows and create an event. Make sure the PC is on the same Wi‑Fi as your participants.</p></div>
+        <div class="cm-step reveal"><div class="n">1</div><h3>Create an event on your PC</h3><p>Launch the app on Windows and create an event. Make sure the PC is on the same Wi‑Fi as your participants. With the browser version or the iPhone and iPad app, people do not need to share a Wi‑Fi.</p></div>
         <div class="cm-step reveal"><div class="n">2</div><h3>Participants scan the QR code</h3><p>Show the QR code on screen. Participants scan it with their phone — no install, it opens in the browser.</p></div>
         <div class="cm-step reveal"><div class="n">3</div><h3>Approve, and they're on</h3><p>A participant taps "Request to speak". When the host allows it, their voice plays from the PC.</p></div>
       </div>
@@ -255,7 +259,7 @@
       <div class="section-head reveal">
         <span class="eyebrow">Use cases</span>
         <h2>Made for rooms like these.</h2>
-        <p>Anywhere people gather and there is Wi‑Fi.</p>
+        <p>Anywhere people gather and there is Wi‑Fi. When some people are on another Wi‑Fi or somewhere else, use the browser version or the iPhone and iPad app.</p>
       </div>
       <div class="cm-scenes">
         <div class="cm-scene reveal"><span class="os">Office</span><h3>Internal talks and briefings</h3><p>No more hunting for the mic during Q&amp;A.</p></div>
@@ -330,14 +334,14 @@
       <div class="section-head reveal">
         <span class="eyebrow">Pricing</span>
         <h2>Participants are always free.<br>Hosts pay only for what they use.</h2>
-        <p>The host app is free to download. For rooms with more than 5 people, pick a one-day pass or a subscription.</p>
-        <p>Prices for the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_pricing">cloudmiclive.com</a>) are under “Browser version Pro” below.</p>
+        <p>The host app is free to download. For rooms with more than 5 people, pick a one-day pass or a subscription. Prices are separate for each way of hosting: the Windows app, and the browser version / iPhone and iPad app.</p>
+        <p>Prices for the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_pricing">cloudmiclive.com</a>) and the iPhone and iPad app are under “Pro for the browser version and the iPhone and iPad app” below.</p>
       </div>
-      <h3 class="cm-price-group reveal">Desktop app<small>Runs on the venue Wi‑Fi. Bought through Microsoft Store in-app purchase</small></h3>
+      <h3 class="cm-price-group reveal">Windows app<small>Runs on the same venue Wi‑Fi. Bought through Microsoft Store in-app purchase</small></h3>
       <div class="cm-plans">
         <div class="cm-plan reveal">
           <span class="os">Free</span>
-          <h3>Free</h3>
+          <h3>Free plan</h3>
           <div class="price"><b>US$0</b></div>
           <p class="alt">Up to 5 participants</p>
           <ul class="ticks">
@@ -356,6 +360,7 @@
             <li>No participant limit</li>
             <li>No notice on participant screens</li>
             <li>Buy it on the day, use it that day</li>
+            <li>Recording, co-hosts and branding are in Monthly / Yearly only</li>
           </ul>
         </div>
         <div class="cm-plan reveal">
@@ -366,19 +371,19 @@
           <ul class="ticks">
             <li>Unlimited participants, no notice</li>
             <li>For frequent hosts</li>
-            <li>Recording, speech-log and attendance export, automatic event reports</li>
+            <li>Recording, speech-log and attendance export, automatic event reports, co-hosts, branding</li>
           </ul>
         </div>
       </div>
-      <h3 class="cm-price-group reveal">Browser version Pro<small>cloudmiclive.com. Nothing to install; works over the internet. Paid through Stripe</small></h3>
+      <h3 class="cm-price-group reveal">Pro for the browser version and the iPhone and iPad app<small>Works over the internet. The browser version (cloudmiclive.com, nothing to install) is paid through Stripe; the iPhone and iPad app through App Store in-app purchase</small></h3>
       <div class="cm-web-pro reveal">
         <b>What Pro gives you</b>
         <ul class="ticks">
-          <li>Up to 300 people, up to 24 hours per event (free plan: 5 people, 30 minutes)</li>
+          <li>Up to 300 people, up to 24 hours per event (Free plan: 5 people, 30 minutes, 3 events a day per device)</li>
           <li>Every feature, including recording, speech logs and co-hosts</li>
           <li>No notices on attendees' screens</li>
         </ul>
-        <p>The free plan (5 people, 30 minutes) also works over the internet, so you can use it at venues without Wi‑Fi and with people in other places.</p>
+        <p>The Free plan (5 people, 30 minutes, 3 events a day per device) also works over the internet, so you can use it at venues without Wi‑Fi and with people in other places. The Free plan and Pro cover the same things at the same prices in the browser version and the iPhone and iPad app.</p>
       </div>
       <div class="cm-plans">
         <div class="cm-plan reveal">
@@ -400,10 +405,27 @@
           <p class="alt">About 4 months cheaper than monthly</p>
         </div>
       </div>
-      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_en_pricing">Go to the browser version's purchase page</a> <small>(US dollar prices exclude tax; tax for your country is added at checkout. Yen prices are also available.)</small></p>
+      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_en_pricing">Go to the browser version's purchase page</a> · <a href="https://apps.apple.com/app/id6842450918" rel="noopener">Get the iPhone and iPad app on the App Store (Pro is bought inside the app)</a> <small>(US dollar prices exclude tax; tax for your country is added at checkout. Yen prices are also available.)</small></p>
+      <h3 class="cm-price-group reveal" id="pass-compare">Before you buy: two passes with similar names<small>A purchase works only in the kind of app where you bought it</small></h3>
+      <div class="cm-compare reveal">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Event Pass</th><th scope="col">Internet Pass</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Works in</th><td>Windows app (same venue Wi‑Fi)</td><td>Browser version, iPhone and iPad app (over the internet)</td></tr>
+            <tr><th scope="row">Price</th><td>US$4.99 · 24 hours from purchase</td><td>US$9.99 · 24 hours from purchase</td></tr>
+            <tr><th scope="row">People</th><td>No limit</td><td>Up to 300</td></tr>
+            <tr><th scope="row">Notice on attendees' screens</th><td>None</td><td>None</td></tr>
+            <tr><th scope="row">Recording, co-hosts, branding</th><td>Not included (they are in Monthly / Yearly)</td><td>Included (every Pro feature)</td></tr>
+            <tr><th scope="row">Where to buy</th><td>Microsoft Store (inside the app)</td><td>Browser version: cloudmiclive.com. iPhone and iPad app: App Store (inside the app)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cm-compare-note">The Windows app's Event Pass, Monthly and Yearly plans cannot be used in the browser version or the iPhone and iPad app. A Pro key bought for the browser version is used in the browser version. Pro for the iPhone and iPad app is bought inside the app through the App Store.</p>
       <div class="cm-free-note reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0M15.5 5.5a3 3 0 0 1 0 5.5M17 13.5a5 5 0 0 1 4 4.5"/></svg>
-        <p>Participants are free on every plan, with no app and no account.<small>Prices in US dollars; Microsoft Store shows the equivalent in your region's currency, tax included where applicable. App purchases are handled by Microsoft Store in-app purchase, and browser-version purchases by Stripe; the developer never receives your payment details.</small></p>
+        <p>Participants are free on every plan, with no app and no account.<small>Prices in US dollars; Microsoft Store shows the equivalent in your region's currency, tax included where applicable. Windows app purchases are handled by Microsoft Store, iPhone and iPad app purchases by App Store in-app purchase, and browser-version purchases by Stripe; the developer never receives your payment details.</small></p>
       </div>
       <div class="cm-free-note reveal" id="business">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
@@ -428,18 +450,18 @@
               <th scope="col">Dedicated receiver +<br>participant app</th>
               <th scope="col">Cloud-based<br>phone-mic services</th>
               <th scope="col">Text Q&amp;A<br>tools</th>
-              <th scope="col" class="me">CloudMic Live</th>
-              <th scope="col">CloudMic Live<br>browser version</th>
+              <th scope="col" class="me">CloudMic Live<br>Windows app</th>
+              <th scope="col">CloudMic Live<br>browser version, iPhone and iPad app</th>
             </tr>
           </thead>
           <tbody>
             <tr><th scope="row">Participant setup</th><td>None</td><td>Install an app</td><td>Mostly browser (some need an iPhone app)</td><td>Browser</td><td class="me">Browser — just scan a QR code</td><td>Browser — just scan a QR code</td></tr>
             <tr><th scope="row">Internet</th><td>Not needed</td><td>Required (receiver is wired)</td><td>Required (stops when it drops)</td><td>Required</td><td class="me"><span class="yes">Not needed</span> — venue Wi‑Fi only</td><td>Required. <span class="yes">Join from any network</span> (voice goes direct, or through Cloudflare's relay when needed)</td></tr>
-            <tr><th scope="row">Hardware</th><td>Mics, receiver, speakers</td><td>Dedicated receiver, pro-grade Wi‑Fi</td><td>A PC</td><td>A PC</td><td class="me">One Windows PC (plus the venue speakers)</td><td><span class="yes">Nothing to install</span> — a browser on a PC or phone (plus the venue speakers)</td></tr>
+            <tr><th scope="row">Hardware</th><td>Mics, receiver, speakers</td><td>Dedicated receiver, pro-grade Wi‑Fi</td><td>A PC</td><td>A PC</td><td class="me">One Windows PC (plus the venue speakers)</td><td><span class="yes">Nothing to install in the browser version</span> — a browser on a PC or phone, or the iPhone and iPad app (plus the venue speakers)</td></tr>
             <tr><th scope="row">Speak by voice</th><td>Yes</td><td>Yes (one at a time)</td><td>Yes</td><td>No — text only</td><td class="me"><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-            <tr><th scope="row">Host controls</th><td>A person carries the mic</td><td>Approve, mute, polls</td><td>Approve, queue</td><td>Question moderation, polls (moderation often paid)</td><td class="me">Approve, mute, time limits, nomination, polls, question box, reports</td><td>Same as the app</td></tr>
-            <tr><th scope="row">Typical cost</th><td>Rental mic about US$10–22 per day each</td><td>Receiver alone about US$2,650–4,290 (e.g. Biamp Crowd Mics ATOM, street price), quoted per project</td><td>Monthly or 30-day plans</td><td>Often from about US$200 per event or US$900 per year</td><td class="me">Free up to 5 people,<br>then from US$4.99 a day</td><td>Free for 5 people, 30 minutes;<br>Pro from US$9.99 a day</td></tr>
-            <tr><th scope="row">Not a fit for</th><td>Big crowds, lots of questions</td><td>Small rooms, tight budgets</td><td>Venues with weak internet, confidential talks</td><td>Rooms that want to talk out loud</td><td class="me">1,000-seat halls, HDMI output to venue displays, remote attendees</td><td>Venues with weak internet</td></tr>
+            <tr><th scope="row">Host controls</th><td>A person carries the mic</td><td>Approve, mute, polls</td><td>Approve, queue</td><td>Question moderation, polls (moderation often paid)</td><td class="me">Approve, mute, time limits, nomination, polls, question box, reports</td><td>Same as the Windows app</td></tr>
+            <tr><th scope="row">Typical cost</th><td>Rental mic about US$10–22 per day each</td><td>Receiver alone about US$2,650–4,290 (e.g. Biamp Crowd Mics ATOM, street price), quoted per project</td><td>Monthly or 30-day plans</td><td>Often from about US$200 per event or US$900 per year</td><td class="me">Free up to 5 people,<br>then from US$4.99 a day</td><td>Free for 5 people, 30 minutes (3 events a day per device);<br>Pro from US$9.99 a day</td></tr>
+            <tr><th scope="row">Not a fit for</th><td>Big crowds, lots of questions</td><td>Small rooms, tight budgets</td><td>Venues with weak internet, confidential talks</td><td>Rooms that want to talk out loud</td><td class="me">1,000-seat halls, HDMI output to venue displays, remote attendees (use the browser version or the iPhone and iPad app, right)</td><td>Venues with weak internet</td></tr>
           </tbody>
         </table>
       </div>
@@ -451,9 +473,9 @@
   <section class="section privacy-band on-navy">
     <div class="wrap reveal">
       <span class="eyebrow">Privacy</span>
-      <h2>Voices stay in the room.</h2>
-      <p>In the desktop app (which runs on the venue Wi‑Fi), audio and event data travel only between the host's PC and the participants' devices on the local network. Nothing is sent to the developer or to third-party services. Audio is normally played live and not stored; with a paid plan's recording feature it is saved only on the host's PC. The app contains no analytics or advertising SDKs.</p>
-      <p>The browser version (cloudmiclive.com) connects over the internet, so messages pass through Cloudflare's relay. Voice goes directly between devices where possible; when it passes through the relay it is encrypted and never stored. Recordings in the browser version are also saved only on the host's device.</p>
+      <h2>With the Windows app, voices stay in the room.</h2>
+      <p>In the Windows app (which runs on the venue Wi‑Fi), audio and event data travel only between the host's PC and the participants' devices on the local network. Nothing is sent to the developer or to third-party services. Audio is normally played live and not stored; with a paid plan's recording feature it is saved only on the host's PC. The app contains no analytics or advertising SDKs.</p>
+      <p>The browser version (cloudmiclive.com) and the iPhone and iPad app connect over the internet, so messages pass through Cloudflare's relay. Voice goes directly between devices where possible; when it passes through the relay it is encrypted and never stored. Recordings in the browser version and the iPhone and iPad app are also saved only on the host's device.</p>
       <a class="link" href="/en/cloudmic/privacy/">Read the privacy policy</a>
     </div>
   </section>
@@ -467,12 +489,12 @@
       <div class="faq cm-faq reveal">
         <details>
           <summary>Does everyone need to be on the same Wi‑Fi?</summary>
-          <div class="a"><p>For the desktop app, yes — the host PC and participants' phones must be on the same Wi‑Fi (or LAN), which is also why voices and event data never pass through an outside server.</p><p>For venues without Wi‑Fi or people joining remotely, use the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_faq">cloudmiclive.com</a>). It runs over the internet, so participants can join on mobile data (free plan: 5 people, 30 minutes).</p><p>If the venue's Wi‑Fi blocks devices from talking to each other, you can connect phones to the PC's Mobile hotspot instead.</p></div>
+          <div class="a"><p>For the Windows app, yes — the host PC and participants' phones must be on the same Wi‑Fi (or LAN), which is also why voices and event data never pass through an outside server.</p><p>For venues without Wi‑Fi or people joining remotely, use the browser version (<a href="https://cloudmiclive.com/?cid=site_web_en_faq">cloudmiclive.com</a>) or the <a href="https://apps.apple.com/app/id6842450918" rel="noopener">iPhone and iPad app</a>. They run over the internet, so participants can join from another Wi‑Fi or on mobile data (Free plan: 5 people, 30 minutes, 3 events a day per device).</p><p>If the venue's Wi‑Fi blocks devices from talking to each other, you can connect phones to the PC's Mobile hotspot instead.</p></div>
         </details>
         <details>
           <summary>A security warning appears on the phone the first time it connects</summary>
           <div class="a">
-            <p>Because CloudMic Live uses the microphone, the host PC serves the page over HTTPS with a certificate it generates itself. That certificate is not issued by a public authority, so the browser warns once on first access. The connection never leaves your local network, so it is safe to proceed.</p>
+            <p>This applies to the Windows app (rooms created in the browser version or the iPhone and iPad app do not show this warning). Because CloudMic Live uses the microphone, the host PC serves the page over HTTPS with a certificate it generates itself. That certificate is not issued by a public authority, so the browser warns once on first access. The connection never leaves your local network, so it is safe to proceed.</p>
             <p><b>Android (Chrome)</b></p>
             <ol>
               <li>On "Your connection is not private", tap <b>Advanced</b></li>
@@ -488,11 +510,11 @@
         </details>
         <details>
           <summary>Can I run a Teams or Zoom meeting and a live room at the same time?</summary>
-          <div class="a"><p>Yes. In the host app, "Output" lets you play the room's voices on the venue speakers and send them to the meeting app at the same time. The meeting app receives the audio through a free virtual audio cable (BlackHole on Mac, VB-CABLE on Windows): select that cable as the microphone in Teams or Zoom. The steps are shown from the "?" next to "Output" in the app.</p><p>With the app, remote attendees cannot speak through their phones; only people on the same Wi‑Fi can join. With the browser version (cloudmiclive.com), people elsewhere can join from their phone's browser.</p></div>
+          <div class="a"><p>Yes. In the host app, "Output" lets you play the room's voices on the venue speakers and send them to the meeting app at the same time. The meeting app receives the audio through a free virtual audio cable (VB-CABLE): select that cable as the microphone in Teams or Zoom. The steps are shown from the "?" next to "Output" in the app.</p><p>With the Windows app, remote attendees cannot speak through their phones; only people on the same Wi‑Fi can join. If you create the room in the browser version (cloudmiclive.com) or the iPhone and iPad app, people elsewhere can join from their phone's browser.</p></div>
         </details>
         <details>
           <summary>Is audio recorded?</summary>
-          <div class="a"><p>Normally, no. Only when a host on the monthly or yearly plan uses the recording feature is audio saved, as a file on the host's own PC. While recording, every participant's screen shows a "Recording" indicator. Recordings are never sent to the developer or any server (the same goes for the browser version: recordings stay on the host's device).</p><p>The microphone is used only between "Start speaking" and "Stop speaking".</p></div>
+          <div class="a"><p>Normally, no. Only when a host on the Windows app's Monthly or Yearly plan (or on Pro in the browser version and the iPhone and iPad app) uses the recording feature is audio saved, as a file on the host's own device. While recording, every participant's screen shows a "Recording" indicator. Recordings are never sent to the developer's servers.</p><p>The microphone is used only between "Start speaking" and "Stop speaking".</p></div>
         </details>
         <details>
           <summary>Do participants need to install an app?</summary>
@@ -504,11 +526,19 @@
         </details>
         <details>
           <summary>What is CloudMic Live not built for?</summary>
-          <div class="a"><p>A few things, and we would rather say so up front.</p><ol><li><b>1,000-seat halls.</b> It is designed for meeting rooms, classrooms and lecture rooms. A consumer Wi‑Fi router or a PC hotspot supports a limited number of phones reliably.</li><li><b>HDMI output to venue displays or pro audio connectors.</b> The screen view uses the host PC's display output and the audio uses the PC's speaker output.</li><li><b>Remote attendees.</b> Only people on the same Wi‑Fi can join; online attendees cannot speak through their phones.</li></ol><p>For large events that need these, a dedicated receiver-based system is the better fit.</p></div>
+          <div class="a"><p>A few things, and we would rather say so up front.</p><ol><li><b>1,000-seat halls.</b> It is designed for meeting rooms, classrooms and lecture rooms. A consumer Wi‑Fi router or a PC hotspot supports a limited number of phones reliably.</li><li><b>HDMI output to venue displays or pro audio connectors.</b> The screen view uses the host PC's display output and the audio uses the PC's speaker output.</li><li><b>Remote attendees with the Windows app.</b> With the Windows app, only people on the same Wi‑Fi can join. When some people are elsewhere or on another Wi‑Fi, use the browser version or the iPhone and iPad app (over the internet; up to 300 people with Pro).</li></ol><p>For large events that need the first two, a dedicated receiver-based system is the better fit.</p></div>
         </details>
         <details>
           <summary>What does the host app run on?</summary>
-          <div class="a"><p>Windows 10 (version 1809 or later) and Windows 11. It is a free download from Microsoft Store.</p></div>
+          <div class="a"><p>You can host in three ways.</p><ol><li><b>Windows app.</b> Windows 10 (version 1809 or later) and Windows 11. A free download from Microsoft Store. Used on the same venue Wi‑Fi.</li><li><b>Browser version.</b> Nothing to install: open <a href="https://cloudmiclive.com/?cid=site_web_en_faq">cloudmiclive.com</a> in a browser on a PC or phone. Works over the internet.</li><li><b>iPhone and iPad app.</b> A free download from the <a href="https://apps.apple.com/app/id6842450918" rel="noopener">App Store</a>. You can run the whole event from an iPhone or iPad, over the internet.</li></ol><p>There is no Mac app or Android app yet. On a Mac or an Android device, use the browser version.</p></div>
+        </details>
+        <details>
+          <summary>How many times a day can I use the Free plan?</summary>
+          <div class="a"><p>The Windows app's Free plan has no limit on events or time, for up to 5 people.</p><p>The Free plan of the browser version and the iPhone and iPad app covers 5 people for 30 minutes, 3 events a day per device. Where many people share one internet connection, such as a school or an office, the limit is 15 events a day for that connection as a whole. If you need more, use Pro (for example the 24-hour Internet Pass).</p></div>
+        </details>
+        <details>
+          <summary>Can I use an Event Pass bought in the Windows app in the browser version or the iPhone and iPad app?</summary>
+          <div class="a"><p>No. A purchase works only in the kind of app where you bought it. The Windows app's Event Pass, Monthly and Yearly plans work only in the Windows app. A Pro key bought for the browser version is used in the browser version, and Pro for the iPhone and iPad app is bought inside the app through the App Store. The differences are in the <a href="#pass-compare">table under Pricing</a>.</p></div>
         </details>
         <details>
           <summary>How do I contact you?</summary>
@@ -522,10 +552,12 @@
     <div class="wrap reveal">
       <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
       <h2>Stop passing the mic at your next event.</h2>
-      <p>The host app is for Windows. Participants join from the phone they already have, with nothing to install.</p>
+      <p>Host from the Windows app, the browser version or the iPhone and iPad app. Participants join from the phone they already have, with nothing to install.</p>
       <div class="stores">
         <!-- The Microsoft Store URL lives here and only here. Once published: set href to the real URL, remove "is-soon" from class, remove aria-disabled, and change the label to "Get it from Microsoft Store". -->
         <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=site-en" rel="noopener"><span><small>Windows 10 / 11</small><b>Get it from Microsoft Store</b></span></a>
+        <a class="btn dark primary" href="https://apps.apple.com/app/id6842450918" rel="noopener"><span><small>iPhone · iPad</small><b>Get it on the App Store</b></span></a>
+        <a class="btn dark primary" href="https://cloudmiclive.com/?cid=site_web_en_download" rel="noopener"><span><small>Nothing to install</small><b>Open the browser version</b></span></a>
       </div>
       <p class="meta">Participants: scan the QR code shown on the host's screen.</p>
     </div>
@@ -559,7 +591,7 @@
     </div>
     <div class="legal">
       <span>© 2026 845.Lab</span>
-      <span>Microsoft Store is a trademark of Microsoft Corporation. iPhone and Safari are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
+      <span>Microsoft Store is a trademark of Microsoft Corporation. iPhone, iPad, Safari and App Store are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
     </div>
   </div>
 </footer>

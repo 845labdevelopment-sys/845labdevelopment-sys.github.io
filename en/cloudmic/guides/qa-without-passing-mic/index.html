@@ -42,7 +42,7 @@
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Run audience Q&A without passing the microphone, using attendees' phones as mics","inLanguage":"en","totalTime":"PT10M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC with CloudMic Live"},{"@type":"HowToTool","name":"Attendees' smartphones"},{"@type":"HowToTool","name":"The PC and attendees on the same Wi‑Fi"}],"step":[{"@type":"HowToStep","name":"Create an event","text":"Before the session, create an event in CloudMic Live on the PC and set the speaking mode to request and approve."},{"@type":"HowToStep","name":"Let people join by QR code","text":"At the start, show the join QR code on the screen. Attendees scan it with their phone, open it in the browser and enter a name."},{"@type":"HowToStep","name":"Ask people to tap Request to speak","text":"When Q&A starts, ask anyone with a question to tap “Request to speak” on their phone."},{"@type":"HowToStep","name":"Approve them in turn on the PC","text":"Approve the people listed on the PC screen one by one. That person's phone becomes the microphone and their voice plays from the room speakers."},{"@type":"HowToStep","name":"Move on to the next person","text":"When they finish, they tap “Stop speaking” or the host ends it from the PC, and the host approves the next person."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do attendees need to install an app?","acceptedAnswer":{"@type":"Answer","text":"No. They open the QR code in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free."}},{"@type":"Question","name":"How many people can join?","acceptedAnswer":{"@type":"Answer","text":"Up to 5 participants are free. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. How many people connect reliably depends on your PC and Wi‑Fi, so measure it before the session with the app's Venue check."}},{"@type":"Question","name":"Is anyone's voice sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Voices reach the PC over the same Wi‑Fi and are played on the spot. Only when a Monthly or Yearly host uses the recording feature is audio saved, and only on the host's PC; participants' screens then show Recording."}},{"@type":"Question","name":"Can people joining online hear the questions asked in the room?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can play in-room questioners on the room speakers and send them to Teams or Zoom at the same time. The steps are in the guide on hybrid Q&A with Teams or Zoom."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Run audience Q&A without passing the microphone, using attendees' phones as mics","inLanguage":"en","totalTime":"PT10M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC with CloudMic Live"},{"@type":"HowToTool","name":"Attendees' smartphones"},{"@type":"HowToTool","name":"The PC and attendees on the same Wi‑Fi"}],"step":[{"@type":"HowToStep","name":"Create an event","text":"Before the session, create an event in CloudMic Live on the PC and set the speaking mode to request and approve."},{"@type":"HowToStep","name":"Let people join by QR code","text":"At the start, show the join QR code on the screen. Attendees scan it with their phone, open it in the browser and enter a name."},{"@type":"HowToStep","name":"Ask people to tap Request to speak","text":"When Q&A starts, ask anyone with a question to tap “Request to speak” on their phone."},{"@type":"HowToStep","name":"Approve them in turn on the PC","text":"Approve the people listed on the PC screen one by one. That person's phone becomes the microphone and their voice plays from the room speakers."},{"@type":"HowToStep","name":"Move on to the next person","text":"When they finish, they tap “Stop speaking” or the host ends it from the PC, and the host approves the next person."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do attendees need to install an app?","acceptedAnswer":{"@type":"Answer","text":"No. They open the QR code in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free."}},{"@type":"Question","name":"How many people can join?","acceptedAnswer":{"@type":"Answer","text":"With the Windows app, the Free plan covers up to 5 participants. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). How many people connect reliably depends on your PC and Wi‑Fi, so measure it before the session with the app's Venue check."}},{"@type":"Question","name":"Is anyone's voice sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"Not with the Windows app. Voices reach the PC over the same Wi‑Fi and are played on the spot. Only when a Monthly or Yearly host uses the recording feature is audio saved, and only on the host's PC; participants' screens then show Recording."}},{"@type":"Question","name":"Can people joining online hear the questions asked in the room?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can play in-room questioners on the room speakers and send them to Teams or Zoom at the same time. The steps are in the guide on hybrid Q&A with Teams or Zoom."}}]}]}
 </script>
 <!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
 </head>
@@ -70,7 +70,7 @@
     <a class="cm-back" href="/en/cloudmic/#guides">All guides</a>
     <span class="eyebrow">Guide · Audience Q&amp;A</span>
     <h1 class="cm-keep">Run audience Q&amp;A<wbr> without passing the mic around</h1>
-    <p class="updated">November 26, 2026 · Covers what the published version (0.9.2) can do · 845.Lab</p>
+    <p class="updated">Updated December 2026 · Covers what the published Windows app (0.9.3) can do · 845.Lab</p>
     <article>
       <p>“Any questions? Please raise your hand.” A hand goes up, and someone hurries over with the microphone — down the aisle, past bags and knees. The room waits in silence until it arrives, and when the question is done, the mic has to make its way back again.</p>
       <p>Each hand-off only takes a moment, but when several people have questions, those moments add up and eat into Q&amp;A. Does any of this sound familiar?</p>
@@ -123,7 +123,7 @@
       <p>Better to say this up front.</p>
       <ul>
         <li><strong>Large halls with around 1,000 people</strong>: it is designed for meeting rooms, classrooms and community halls. A home Wi‑Fi router or the PC's hotspot can only handle so many people reliably.</li>
-        <li><strong>Venues where attendees can't join the same Wi‑Fi</strong>: there is no way to join remotely over the internet. If the venue's Wi‑Fi blocks devices from reaching each other, phones can connect to the PC's Mobile hotspot instead.</li>
+        <li><strong>Venues where attendees can't join the same Wi‑Fi (Windows app)</strong>: with the Windows app, only people on the same Wi‑Fi can join. If the venue's Wi‑Fi blocks devices from reaching each other, phones can connect to the PC's Mobile hotspot instead. When some people are on another Wi‑Fi or somewhere else, use the <a href="https://cloudmiclive.com/?cid=guide_web_qa_en">browser version</a> or the <a href="https://apps.apple.com/app/id6842450918" rel="noopener">iPhone and iPad app</a>, which work over the internet.</li>
       </ul>
 
       <h2 id="faq">Common questions</h2>
@@ -134,11 +134,11 @@
         </details>
         <details>
           <summary>How many people can join?</summary>
-          <div class="a"><p>Up to 5 participants are free. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. How many people connect reliably depends on your PC and Wi‑Fi, so measure it before the session with the app's Venue check.</p></div>
+          <div class="a"><p>With the Windows app, the Free plan covers up to 5 participants. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). How many people connect reliably depends on your PC and Wi‑Fi, so measure it before the session with the app's Venue check.</p></div>
         </details>
         <details>
           <summary>Is anyone's voice sent anywhere?</summary>
-          <div class="a"><p>No. Voices reach the PC over the same Wi‑Fi and are played on the spot. Only when a Monthly or Yearly host uses the recording feature is audio saved, and only on the host's PC; participants' screens then show “Recording”.</p></div>
+          <div class="a"><p>Not with the Windows app. Voices reach the PC over the same Wi‑Fi and are played on the spot. Only when a Monthly or Yearly host uses the recording feature is audio saved, and only on the host's PC; participants' screens then show “Recording”.</p></div>
         </details>
         <details>
           <summary>Can people joining online hear the questions asked in the room?</summary>
@@ -155,11 +155,11 @@
   <div class="wrap">
     <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
     <h2 class="cm-keep">Stop passing the mic<wbr> at your next Q&amp;A.</h2>
-    <p>The host app is for Windows 10 / 11. Free for up to five participants, and attendees join from the phone they already have, with nothing to install.</p>
+    <p>The host app used in this guide is for Windows 10 / 11. Its Free plan covers up to five participants, and attendees join from the phone they already have, with nothing to install.</p>
     <div class="stores">
       <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=guide-en-qa" rel="noopener"><span><small>Windows 10 / 11</small><b>Get it from Microsoft Store</b></span></a>
     </div>
-    <p>Can't install the app, or no shared Wi‑Fi at the venue? Try the <a href="https://cloudmiclive.com/?cid=guide_web_qa_en">browser version (cloudmiclive.com)</a> — free for 5 people, 30 minutes, nothing to install.</p>
+    <p>Can't install the app, no shared Wi‑Fi at the venue, or some people are elsewhere? Use the <a href="https://cloudmiclive.com/?cid=guide_web_qa_en">browser version (cloudmiclive.com, nothing to install)</a> or the <a href="https://apps.apple.com/app/id6842450918" rel="noopener">iPhone and iPad app (App Store)</a>. Both work over the internet; the Free plan covers 5 people for 30 minutes, 3 events a day per device.</p>
     <p class="meta">Questions? <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a></p>
   </div>
 </section>
@@ -190,7 +190,7 @@
     </div>
     <div class="legal">
       <span>© 2026 845.Lab</span>
-      <span>Microsoft Store and Teams are trademarks of Microsoft Corporation. Zoom is a trademark of Zoom Communications, Inc. iPhone and Safari are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
+      <span>Microsoft Store and Teams are trademarks of Microsoft Corporation. Zoom is a trademark of Zoom Communications, Inc. iPhone, iPad, Safari and App Store are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
     </div>
   </div>
 </footer>

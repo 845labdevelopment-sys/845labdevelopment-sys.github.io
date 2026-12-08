@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CloudMic Live — スマホがそのままマイクに。発言を PC からまとめて管理 | 845.Lab</title>
-<meta name="description" content="CloudMic Live は、会場の参加者のスマートフォンをマイクとして使い、発言の申請・許可・ミュートをホストの PC から管理するアプリです。パソコンのアプリは会場の Wi‑Fi だけで、ブラウザ版はインターネット経由で使えます。参加者はインストール不要、ブラウザで開くだけ。">
+<meta name="description" content="CloudMic Live は、会場の参加者のスマートフォンをマイクとして使い、発言の申請・許可・ミュートをホストの PC から管理するアプリです。Windows アプリは会場の Wi‑Fi だけで、ブラウザ版と iPhone・iPad アプリはインターネット経由で使えます。参加者はインストール不要、ブラウザで開くだけ。">
 <link rel="canonical" href="https://845labdevelopment-sys.github.io/cloudmic/">
 <link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/">
 <link rel="alternate" hreflang="en" href="https://845labdevelopment-sys.github.io/en/cloudmic/">
@@ -50,7 +50,7 @@
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudMic Live","applicationCategory":"BusinessApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"publisher":{"@type":"Organization","name":"845.Lab","email":"845labsupport@gmail.com"},"url":"https://845labdevelopment-sys.github.io/cloudmic/","image":"https://845labdevelopment-sys.github.io/assets/img/cloudmic/icon-512.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudMic Live","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11, iOS, iPadOS, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"publisher":{"@type":"Organization","name":"845.Lab","email":"845labsupport@gmail.com"},"url":"https://845labdevelopment-sys.github.io/cloudmic/","image":"https://845labdevelopment-sys.github.io/assets/img/cloudmic/icon-512.png"}
 </script>
 <!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
 </head>
@@ -102,7 +102,7 @@
   <aside class="cm-inapp" id="cm-inapp" hidden>
     <div class="wrap">
       <p class="cm-inapp-title">さっきのイベントで使われていたアプリです</p>
-      <p>あなたの勉強会・授業・会議でも、Windows の PC 1 台で始められます。参加者 5 人までは無料。参加する人は、今日と同じく QR を読むだけです。</p>
+      <p>あなたの勉強会・授業・会議でも、Windows の PC 1 台で、またはブラウザや iPhone・iPad だけで始められます。参加者 5 人までは無料プランで使えます。参加する人は、今日と同じく QR を読むだけです。</p>
       <a class="btn primary" href="#download">入手方法を見る</a>
     </div>
   </aside>
@@ -121,13 +121,17 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8.5 20.5h7M12 17v3.5"/></svg>
             <span><small>Windows · ホスト用アプリ</small><b>Microsoft Store で入手</b></span>
           </a>
+          <a class="btn primary" href="https://apps.apple.com/jp/app/id6842450918" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+            <span><small>iPhone・iPad · ホスト用アプリ</small><b>App Store で入手</b></span>
+          </a>
           <a class="btn ghost" href="#how">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
             <span><small>3 ステップ</small><b>使い方を見る</b></span>
           </a>
         </div>
         <p class="note" id="soon-note">2026年11月16日 公開 · ホスト用アプリは無料ではじめられます · 参加者はいつでも無料 · アカウント登録なし</p>
-        <p class="note">ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web">cloudmiclive.com</a>）は 5 人・30 分まで無料。参加者はスマホの回線からも参加できます（<a href="/cloudmic/privacy/#browser">プライバシーポリシー</a>）。</p>
+        <p class="note">Windows アプリの無料プランは、5 人まで・時間の制限なし（会場の同じ Wi‑Fi で使います）。ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web">cloudmiclive.com</a>）と iPhone・iPad アプリの無料プランは、5 人・30 分・1 台で 1 日 3 回まで。インターネット経由なので、参加者は Wi‑Fi が別でも、スマホの回線からでも参加できます（<a href="/cloudmic/privacy/#browser">プライバシーポリシー</a>）。</p>
         <div class="cm-join">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14h1v1h-1zM17 20h4v1h-4z"/></svg>
           <p><b>参加者の方へ：</b>アプリのインストールは不要です。ホストの画面に表示される QR コードをスマートフォンで読み取ると、ブラウザでそのまま参加できます。</p>
@@ -195,7 +199,7 @@
           <span class="num">06</span>
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <h3>会場の Wi‑Fi だけでも動く</h3>
-          <p>パソコンのアプリは、インターネットが要りません。音声はその場で再生され、開発者のサーバーや外部には一切送られません。Wi‑Fi のない会場や、離れた場所の人と使うときは、ブラウザ版（インターネット経由）で。どちらも、声をサーバーに保存しません。参加の合言葉と受付ロックで、入ってよい人だけに。</p>
+          <p>Windows アプリは、インターネットが要りません。音声はその場で再生され、開発者のサーバーや外部には一切送られません。Wi‑Fi のない会場や、離れた場所の人と使うときは、ブラウザ版か iPhone・iPad アプリ（どちらもインターネット経由）で。どの形でも、声をサーバーに保存しません。参加の合言葉と受付ロックで、入ってよい人だけに。</p>
         </div>
         <div class="cm-card reveal">
           <span class="num">07</span>
@@ -244,7 +248,7 @@
         <h2 class="cm-keep">はじめるのは、3 ステップだけ。</h2>
       </div>
       <div class="cm-steps">
-        <div class="cm-step reveal"><div class="n">1</div><h3>PC でイベントを作る</h3><p>Windows でアプリを起動し、イベントを作ります。参加者と同じ Wi‑Fi につないでおきます。</p></div>
+        <div class="cm-step reveal"><div class="n">1</div><h3>PC でイベントを作る</h3><p>Windows でアプリを起動し、イベントを作ります。参加者と同じ Wi‑Fi につないでおきます。ブラウザ版・iPhone・iPad アプリなら、Wi‑Fi をそろえる必要はありません。</p></div>
         <div class="cm-step reveal"><div class="n">2</div><h3>参加者が QR を読み取る</h3><p>画面に出る QR コードを、参加者がスマートフォンで読み取ります。インストール不要、ブラウザで開くだけ。</p></div>
         <div class="cm-step reveal"><div class="n">3</div><h3>許可すると、声が流れる</h3><p>参加者が「発言リクエスト」を押し、ホストが許可すると、その人の声が PC から流れます。</p></div>
       </div>
@@ -278,7 +282,7 @@
       <div class="section-head reveal">
         <span class="eyebrow">Use cases</span>
         <h2 class="cm-keep">こんな場面に。</h2>
-        <p>人が集まる部屋と Wi‑Fi があれば、どこでも使えます。</p>
+        <p>人が集まる部屋と Wi‑Fi があれば、どこでも使えます。Wi‑Fi が別の人や離れた場所の人がいるときは、ブラウザ版か iPhone・iPad アプリで。</p>
       </div>
       <div class="cm-scenes">
         <div class="cm-scene reveal"><span class="os">Office</span><h3>社内勉強会・説明会</h3><p>質疑応答で、マイクを探して回す時間をなくす。</p></div>
@@ -353,20 +357,20 @@
       <div class="section-head reveal">
         <span class="eyebrow">Pricing</span>
         <h2 class="cm-keep">参加者は、<wbr>いつでも無料。<br>ホストは<wbr>使う分だけ。</h2>
-        <p>ホスト用アプリは無料でダウンロードできます。5 人を超える会では、1 回分のパスか、月額・年額を選べます。</p>
-        <p>ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_pricing">cloudmiclive.com</a>）の料金は、下の「ブラウザ版のプロ」にあります。</p>
+        <p>ホスト用アプリは無料でダウンロードできます。5 人を超える会では、1 回分のパスか、月額・年額を選べます。料金は、使う形（Windows アプリ／ブラウザ版・iPhone・iPad アプリ）ごとに分かれています。</p>
+        <p>ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_pricing">cloudmiclive.com</a>）と iPhone・iPad アプリの料金は、下の「ブラウザ版・iPhone・iPad アプリのプロ」にあります。</p>
       </div>
-      <h3 class="cm-price-group reveal">パソコンのアプリ<small>会場の Wi‑Fi で使う版。購入は Microsoft Store のアプリ内購入</small></h3>
+      <h3 class="cm-price-group reveal">Windows アプリ<small>会場の同じ Wi‑Fi で使う版。購入は Microsoft Store のアプリ内購入</small></h3>
       <div class="cm-plans">
         <div class="cm-plan reveal">
           <span class="os">Free</span>
-          <h3>無料</h3>
+          <h3>無料プラン</h3>
           <div class="price"><b>¥0</b></div>
           <p class="alt">参加者 5 人まで</p>
           <ul class="ticks">
             <li>すべての基本機能が使えます</li>
             <li>参加者の画面に、小さな案内が表示されます</li>
-            <li>期限なし・登録なし</li>
+            <li>時間の制限なし・登録なし</li>
           </ul>
         </div>
         <div class="cm-plan featured reveal">
@@ -379,29 +383,30 @@
             <li>参加者の人数制限なし</li>
             <li>参加者の画面に案内は出ません</li>
             <li>イベントの日に買って、その日だけ使う</li>
+            <li>録音・共同ホスト・ブランド設定は、月額・年額だけ</li>
           </ul>
         </div>
         <div class="cm-plan reveal">
           <span class="os">Subscription</span>
           <h3>月額 / 年額</h3>
           <div class="price"><b>¥980</b><small>/ 月</small></div>
-          <p class="alt">年額なら ¥7,800（2 か月分おトク）</p>
+          <p class="alt">年額なら ¥7,800（約 4 か月分おトク）</p>
           <ul class="ticks">
             <li>参加者の人数制限なし・案内なし</li>
             <li>頻繁に使う方向け</li>
-            <li>録音・発言ログと出欠の書き出し・レポートの自動作成</li>
+            <li>録音・発言ログと出欠の書き出し・レポートの自動作成・共同ホスト・ブランド設定</li>
           </ul>
         </div>
       </div>
-      <h3 class="cm-price-group reveal">ブラウザ版のプロ<small>cloudmiclive.com。インストール不要、インターネット経由で使う版。購入は Stripe</small></h3>
+      <h3 class="cm-price-group reveal">ブラウザ版・iPhone・iPad アプリのプロ<small>インターネット経由で使う版。ブラウザ版（cloudmiclive.com・インストール不要）の購入は Stripe、iPhone・iPad アプリの購入は App Store のアプリ内購入</small></h3>
       <div class="cm-web-pro reveal">
         <b>プロでできること</b>
         <ul class="ticks">
-          <li>300 人まで・1 回 24 時間まで（無料プランは 5 人・30 分）</li>
+          <li>300 人まで・1 回 24 時間まで（無料プランは 5 人・30 分・1 台で 1 日 3 回まで）</li>
           <li>録音・発言ログ・共同ホストなど、すべての機能</li>
           <li>参加者の画面に案内が出ない</li>
         </ul>
-        <p>無料プラン（5 人・30 分）もインターネット経由なので、Wi‑Fi のない会場や離れた人とも使えます。</p>
+        <p>無料プラン（5 人・30 分・1 台で 1 日 3 回まで）もインターネット経由なので、Wi‑Fi のない会場や離れた人とも使えます。無料プランとプロの範囲・値段は、ブラウザ版と iPhone・iPad アプリで同じです。</p>
       </div>
       <div class="cm-plans">
         <div class="cm-plan reveal">
@@ -423,10 +428,27 @@
           <p class="alt">月額より約 4 か月分お得</p>
         </div>
       </div>
-      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_pricing">ブラウザ版の購入の画面へ</a></p>
+      <p class="cm-web-buy reveal"><a href="https://cloudmiclive.com/buy?cid=site_web_pricing">ブラウザ版の購入の画面へ</a> · <a href="https://apps.apple.com/jp/app/id6842450918" rel="noopener">iPhone・iPad アプリは App Store から（購入はアプリの中で）</a></p>
+      <h3 class="cm-price-group reveal" id="pass-compare">買う前に：名前の似た 2 つのパスの違い<small>買った物は、使う形をまたいでは使えません</small></h3>
+      <div class="cm-compare reveal">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">イベントパス</th><th scope="col">インターネットパス</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">使える形</th><td>Windows アプリ（会場の同じ Wi‑Fi）</td><td>ブラウザ版・iPhone・iPad アプリ（インターネット経由）</td></tr>
+            <tr><th scope="row">値段</th><td>500 円・購入から 24 時間</td><td>1,000 円・購入から 24 時間</td></tr>
+            <tr><th scope="row">人数</th><td>制限なし</td><td>300 人まで</td></tr>
+            <tr><th scope="row">参加者の画面の案内</th><td>出ない</td><td>出ない</td></tr>
+            <tr><th scope="row">録音・共同ホスト・ブランド設定</th><td>使えない（月額・年額で使える）</td><td>使える（プロの機能が全部）</td></tr>
+            <tr><th scope="row">買う場所</th><td>Microsoft Store（アプリの中）</td><td>ブラウザ版は cloudmiclive.com、iPhone・iPad アプリは App Store（アプリの中）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cm-compare-note">Windows アプリのイベントパス・月額・年額は、ブラウザ版・iPhone・iPad アプリでは使えません。ブラウザ版で買ったプロのキーは、ブラウザ版で使います。iPhone・iPad アプリのプロは、App Store のアプリ内で購入します。</p>
       <div class="cm-free-note reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0M15.5 5.5a3 3 0 0 1 0 5.5M17 13.5a5 5 0 0 1 4 4.5"/></svg>
-        <p>参加者は、どのプランでもいつでも無料。アプリのインストールもアカウントも要りません。<small>価格はすべて税込。アプリの購入は Microsoft Store のアプリ内購入、ブラウザ版の購入は Stripe で処理され、開発者がカード番号などを受け取ることはありません。</small></p>
+        <p>参加者は、どのプランでもいつでも無料。アプリのインストールもアカウントも要りません。<small>価格はすべて税込。Windows アプリの購入は Microsoft Store、iPhone・iPad アプリの購入は App Store のアプリ内購入、ブラウザ版の購入は Stripe で処理され、開発者がカード番号などを受け取ることはありません。</small></p>
       </div>
       <div class="cm-free-note reveal" id="business">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
@@ -451,18 +473,18 @@
               <th scope="col">専用の受信機＋<br>参加者アプリ</th>
               <th scope="col">クラウド型の<br>スマホマイク</th>
               <th scope="col">文字で質問する<br>ツール</th>
-              <th scope="col" class="me">CloudMic Live</th>
-              <th scope="col">CloudMic Live<br>ブラウザ版</th>
+              <th scope="col" class="me">CloudMic Live<br>Windows アプリ</th>
+              <th scope="col">CloudMic Live<br>ブラウザ版・iPhone・iPad アプリ</th>
             </tr>
           </thead>
           <tbody>
             <tr><th scope="row">参加者の準備</th><td>なし</td><td>アプリをインストール</td><td>多くはブラウザ（iPhone はアプリが要るものも）</td><td>ブラウザ</td><td class="me">ブラウザ（QR を読むだけ）</td><td>ブラウザ（QR を読むだけ）</td></tr>
             <tr><th scope="row">インターネット</th><td>不要</td><td>必要（受信機は有線）</td><td>必要（切れると使えない）</td><td>必要</td><td class="me"><span class="yes">不要</span>（会場の Wi‑Fi だけ）</td><td>必要。<span class="yes">Wi‑Fi が別でも参加できる</span>（声は直接、つながらないときは Cloudflare の中継を通る）</td></tr>
-            <tr><th scope="row">必要な機材</th><td>マイク・受信機・スピーカー</td><td>専用の受信機・業務用の Wi‑Fi</td><td>PC</td><td>PC</td><td class="me">Windows の PC 1 台（＋会場のスピーカー）</td><td><span class="yes">インストール不要</span>。PC かスマホのブラウザ（＋会場のスピーカー）</td></tr>
+            <tr><th scope="row">必要な機材</th><td>マイク・受信機・スピーカー</td><td>専用の受信機・業務用の Wi‑Fi</td><td>PC</td><td>PC</td><td class="me">Windows の PC 1 台（＋会場のスピーカー）</td><td><span class="yes">ブラウザ版はインストール不要</span>。PC かスマホのブラウザ、または iPhone・iPad アプリ（＋会場のスピーカー）</td></tr>
             <tr><th scope="row">声で発言</th><td>できる</td><td>できる（同時に 1 人）</td><td>できる</td><td>できない（文字のみ）</td><td class="me"><span class="yes">できる</span></td><td><span class="yes">できる</span></td></tr>
-            <tr><th scope="row">司会の進行</th><td>人が回す</td><td>許可・ミュート・投票</td><td>許可・順番待ち</td><td>質問の承認・投票（承認は有料のことが多い）</td><td class="me">許可・ミュート・持ち時間・指名・投票・質問箱・レポート</td><td>アプリと同じ</td></tr>
-            <tr><th scope="row">費用の目安</th><td>レンタル 1 本 1 日 1,500〜3,300 円ほど</td><td>受信機だけで数十万円、見積もり制</td><td>月額や 30 日単位の料金</td><td>1 イベント 3 万円前後〜、年 13 万円前後〜が多い</td><td class="me">5 人まで無料、<br>1 日 500 円から</td><td>5 人・30 分まで無料、<br>プロは 1 日 1,000 円から</td></tr>
-            <tr><th scope="row">向いていない場面</th><td>大人数、質問が多い会</td><td>小さな会、予算のない会</td><td>回線の弱い会場、外に出せない話</td><td>声で話したい会</td><td class="me">1,000 人規模の大ホール、HDMI での会場表示、離れた場所からの参加</td><td>回線の弱い会場</td></tr>
+            <tr><th scope="row">司会の進行</th><td>人が回す</td><td>許可・ミュート・投票</td><td>許可・順番待ち</td><td>質問の承認・投票（承認は有料のことが多い）</td><td class="me">許可・ミュート・持ち時間・指名・投票・質問箱・レポート</td><td>Windows アプリと同じ</td></tr>
+            <tr><th scope="row">費用の目安</th><td>レンタル 1 本 1 日 1,500〜3,300 円ほど</td><td>受信機だけで数十万円、見積もり制</td><td>月額や 30 日単位の料金</td><td>1 イベント 3 万円前後〜、年 13 万円前後〜が多い</td><td class="me">5 人まで無料、<br>1 日 500 円から</td><td>5 人・30 分まで無料（1 台で 1 日 3 回まで）、<br>プロは 1 日 1,000 円から</td></tr>
+            <tr><th scope="row">向いていない場面</th><td>大人数、質問が多い会</td><td>小さな会、予算のない会</td><td>回線の弱い会場、外に出せない話</td><td>声で話したい会</td><td class="me">1,000 人規模の大ホール、HDMI での会場表示、離れた場所からの参加（→ 右のブラウザ版・iPhone・iPad アプリで）</td><td>回線の弱い会場</td></tr>
           </tbody>
         </table>
       </div>
@@ -473,9 +495,9 @@
   <section class="section privacy-band on-navy">
     <div class="wrap reveal">
       <span class="eyebrow">Privacy</span>
-      <h2 class="cm-keep">声は、その部屋の中だけに。</h2>
-      <p>パソコンのアプリ（会場の Wi‑Fi で使う版）では、参加者の音声とイベントの情報は、ホストの PC と参加者の端末の間だけでやり取りされ、開発者のサーバーや外部サービスには送られません。音声は通常その場で再生されるだけで、有料プランの録音機能を使った場合も、ホストの PC の中にだけ保存されます。アプリには解析ツールも広告ネットワークも組み込んでいません。</p>
-      <p>ブラウザ版（cloudmiclive.com）では、インターネット経由でつなぐため、やり取りは Cloudflare の中継を通ります。声は直接届けるのが基本で、中継を通るときも暗号化されていて、保存はしません。録音は、ブラウザ版でもホストの端末の中にだけ保存されます。</p>
+      <h2 class="cm-keep">Windows アプリなら、<wbr>声はその部屋の中だけに。</h2>
+      <p>Windows アプリ（会場の Wi‑Fi で使う版）では、参加者の音声とイベントの情報は、ホストの PC と参加者の端末の間だけでやり取りされ、開発者のサーバーや外部サービスには送られません。音声は通常その場で再生されるだけで、有料プランの録音機能を使った場合も、ホストの PC の中にだけ保存されます。アプリには解析ツールも広告ネットワークも組み込んでいません。</p>
+      <p>ブラウザ版（cloudmiclive.com）と iPhone・iPad アプリでは、インターネット経由でつなぐため、やり取りは Cloudflare の中継を通ります。声は直接届けるのが基本で、中継を通るときも暗号化されていて、保存はしません。録音は、ブラウザ版・iPhone・iPad アプリでもホストの端末の中にだけ保存されます。</p>
       <a class="link" href="/cloudmic/privacy/">プライバシーポリシーを読む</a>
     </div>
   </section>
@@ -489,12 +511,12 @@
       <div class="faq cm-faq reveal">
         <details>
           <summary>同じ Wi‑Fi でないと使えませんか？</summary>
-          <div class="a"><p>パソコンのアプリは、ホストの PC と参加者のスマートフォンが、同じ Wi‑Fi（または同じ LAN）につながっている必要があります。そのぶん、声やイベントの情報が外のサーバーを通りません。</p><p>Wi‑Fi のない会場や、離れた場所の人と使うときは、ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_faq">cloudmiclive.com</a>）をお使いください。インターネット経由なので、参加者はスマホの回線からも参加できます（無料プランは 5 人・30 分まで）。</p><p>会場の Wi‑Fi で端末どうしの通信が止められている場合は、PC の「モバイル ホットスポット」にスマートフォンをつなぐ方法もあります。</p></div>
+          <div class="a"><p>Windows アプリは、ホストの PC と参加者のスマートフォンが、同じ Wi‑Fi（または同じ LAN）につながっている必要があります。そのぶん、声やイベントの情報が外のサーバーを通りません。</p><p>Wi‑Fi のない会場や、離れた場所の人と使うときは、ブラウザ版（<a href="https://cloudmiclive.com/?cid=site_web_faq">cloudmiclive.com</a>）か <a href="https://apps.apple.com/jp/app/id6842450918" rel="noopener">iPhone・iPad アプリ</a>をお使いください。インターネット経由なので、参加者は Wi‑Fi が別でも、スマホの回線からでも参加できます（無料プランは 5 人・30 分・1 台で 1 日 3 回まで）。</p><p>会場の Wi‑Fi で端末どうしの通信が止められている場合は、PC の「モバイル ホットスポット」にスマートフォンをつなぐ方法もあります。</p></div>
         </details>
         <details>
           <summary>はじめて接続したとき、スマホに「保護されていない通信」などの警告が出ます</summary>
           <div class="a">
-            <p>CloudMic Live はマイクを使うため、ホストの PC が自分で作った証明書で暗号化通信（https）をしています。この証明書は公的に発行されたものではないので、初回だけブラウザが警告を出します。同じ Wi‑Fi の中だけの通信なので、そのまま進んで問題ありません。</p>
+            <p>Windows アプリの場合です（ブラウザ版・iPhone・iPad アプリで作った部屋では、この警告は出ません）。CloudMic Live はマイクを使うため、ホストの PC が自分で作った証明書で暗号化通信（https）をしています。この証明書は公的に発行されたものではないので、初回だけブラウザが警告を出します。同じ Wi‑Fi の中だけの通信なので、そのまま進んで問題ありません。</p>
             <p><b>Android（Chrome）</b></p>
             <ol>
               <li>「接続はプライベートではありません」の画面で「詳細設定」をタップ</li>
@@ -510,27 +532,35 @@
         </details>
         <details>
           <summary>Teams や Zoom のオンライン会議と、会場を同時に開催できますか？</summary>
-          <div class="a"><p>できます。ホストの PC で「出力先」を設定すると、会場の参加者の声を、会場のスピーカーと会議アプリの両方に出せます。会議アプリへは「仮想ケーブル」（Mac は BlackHole、Windows は VB-CABLE。どちらも無料）を通して渡し、会議アプリのマイクにその仮想ケーブルを選びます。手順はアプリの「出力先」の「？」から見られます。</p><p>アプリでは、オンライン側の参加者がスマホから発言する機能はありません（同じ Wi‑Fi にいる人だけが参加できます）。ブラウザ版（cloudmiclive.com）なら、離れた場所の人もスマホのブラウザから参加できます。</p></div>
+          <div class="a"><p>できます。ホストの PC で「出力先」を設定すると、会場の参加者の声を、会場のスピーカーと会議アプリの両方に出せます。会議アプリへは「仮想ケーブル」（無料の VB-CABLE）を通して渡し、会議アプリのマイクにその仮想ケーブルを選びます。手順はアプリの「出力先」の「？」から見られます。</p><p>Windows アプリには、オンライン側の参加者がスマホから発言する機能はありません（同じ Wi‑Fi にいる人だけが参加できます）。ブラウザ版（cloudmiclive.com）か iPhone・iPad アプリで部屋を作れば、離れた場所の人もスマホのブラウザから参加できます。</p></div>
         </details>
         <details>
           <summary>音声は録音されますか？</summary>
-          <div class="a"><p>通常は録音されません。月額・年額プランのホストが録音機能を使ったときだけ、ホストの PC の中にファイルとして保存されます。その間、参加者の画面には「録音中」と表示されます。録音したファイルが開発者や外部に送られることはありません（ブラウザ版も同じで、録音はホストの端末の中にだけ保存されます）。</p><p>マイクが使われるのは、参加者が「発言を開始」してから「発言を終了」するまでの間だけです。</p></div>
+          <div class="a"><p>通常は録音されません。Windows アプリの月額・年額プラン（ブラウザ版・iPhone・iPad アプリではプロ）のホストが録音機能を使ったときだけ、ホストの端末の中にファイルとして保存されます。その間、参加者の画面には「録音中」と表示されます。録音したファイルが開発者のサーバーに送られることはありません。</p><p>マイクが使われるのは、参加者が「発言を開始」してから「発言を終了」するまでの間だけです。</p></div>
         </details>
         <details>
           <summary>参加者はアプリをインストールする必要がありますか？</summary>
           <div class="a"><p>いいえ。iPhone は Safari、Android は Chrome で、ホストの QR コードを読み取って開くだけです。アカウント登録も不要で、参加者はいつでも無料です。</p></div>
         </details>
         <details>
-          <summary>Slido や Mentimeter などの質問ツール、Teams や Zoom と何が違いますか？</summary>
+          <summary>文字で質問を集めるツールや、Teams・Zoom と何が違いますか？</summary>
           <div class="a"><p>文字で質問を集めるツールは、参加者が声で話すことはできず、司会が読み上げる形になります。CloudMic Live は参加者のスマートフォンがそのままマイクになるので、席から声で話せます。投票や質問箱も付いています。</p><p>Teams や Zoom は、同じ部屋にある 2 台目以降のマイクをハウリング防止のために切る設計で、会場内の質問者の声を拾う用途には向きません。CloudMic Live は会場の声を会場のスピーカーに出し、必要なら Teams や Zoom にも同時に送れます。</p></div>
         </details>
         <details>
           <summary>向いていない場面はありますか？</summary>
-          <div class="a"><p>あります。はじめから書いておきます。</p><ol><li><b>1,000 人規模の大ホール</b>：想定は勉強会・授業・講演会などの会議室や教室です。家庭用の Wi‑Fi ルーターや PC のホットスポットで安定して使える人数には限りがあります。</li><li><b>HDMI での会場表示や業務用の音響端子</b>：画面はホスト PC の画面出力、音声は PC のスピーカー出力を使います。</li><li><b>離れた場所からの参加</b>：同じ Wi‑Fi にいる人だけが参加でき、オンライン側の参加者がスマホから発言する機能はありません。</li></ol><p>これらが必要な大規模イベントには、専用の受信機を使う業務用の設備のほうが向いています。</p></div>
+          <div class="a"><p>あります。はじめから書いておきます。</p><ol><li><b>1,000 人規模の大ホール</b>：想定は勉強会・授業・講演会などの会議室や教室です。家庭用の Wi‑Fi ルーターや PC のホットスポットで安定して使える人数には限りがあります。</li><li><b>HDMI での会場表示や業務用の音響端子</b>：画面はホスト PC の画面出力、音声は PC のスピーカー出力を使います。</li><li><b>Windows アプリでの、離れた場所からの参加</b>：Windows アプリは、同じ Wi‑Fi にいる人だけが参加できます。離れた場所の人や Wi‑Fi が別の人がいるときは、ブラウザ版か iPhone・iPad アプリをお使いください（インターネット経由。プロなら 300 人まで）。</li></ol><p>1 と 2 が必要な大規模イベントには、専用の受信機を使う業務用の設備のほうが向いています。</p></div>
         </details>
         <details>
           <summary>ホスト用アプリはどの環境で動きますか？</summary>
-          <div class="a"><p>Windows 10（バージョン 1809 以降）/ Windows 11 の PC で動きます。Microsoft Store から無料でダウンロードできます。</p></div>
+          <div class="a"><p>3 つの形から選べます。</p><ol><li><b>Windows アプリ</b>：Windows 10（バージョン 1809 以降）/ Windows 11 の PC。Microsoft Store から無料でダウンロードできます。会場の同じ Wi‑Fi で使います。</li><li><b>ブラウザ版</b>：インストール不要。PC やスマホのブラウザで <a href="https://cloudmiclive.com/?cid=site_web_faq">cloudmiclive.com</a> を開くだけ。インターネット経由で使います。</li><li><b>iPhone・iPad アプリ</b>：<a href="https://apps.apple.com/jp/app/id6842450918" rel="noopener">App Store</a> から無料でダウンロードできます。iPhone・iPad だけで進行ができ、インターネット経由で使います。</li></ol><p>Mac 用と Android 用のアプリは、まだありません。Mac や Android では、ブラウザ版をお使いください。</p></div>
+        </details>
+        <details>
+          <summary>無料プランは、1 日に何回使えますか？</summary>
+          <div class="a"><p>Windows アプリの無料プランは、5 人までなら回数にも時間にも制限がありません。</p><p>ブラウザ版と iPhone・iPad アプリの無料プランは、5 人・30 分までで、1 台につき 1 日 3 回までです。学校や会社のように、同じ回線を大勢で共用している所では、その回線の全体で 1 日 15 回までになります。足りないときは、プロ（24 時間のインターネットパスなど）をお使いください。</p></div>
+        </details>
+        <details>
+          <summary>Windows アプリで買ったイベントパスは、ブラウザ版や iPhone・iPad アプリでも使えますか？</summary>
+          <div class="a"><p>使えません。買った物は、使う形ごとに別です。Windows アプリのイベントパス・月額・年額は Windows アプリだけで使えます。ブラウザ版で買ったプロのキーはブラウザ版で使い、iPhone・iPad アプリのプロは App Store のアプリ内で購入します。違いは<a href="#pass-compare">料金の表</a>にまとめています。</p></div>
         </details>
         <details>
           <summary>問い合わせ先はどこですか？</summary>
@@ -553,10 +583,12 @@
     <div class="wrap reveal">
       <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
       <h2 class="cm-keep">次の集まりから、<wbr>マイクを回さない。</h2>
-      <p>ホスト用アプリは Windows 向け。参加者はいつもの端末で、インストールなしで参加できます。</p>
+      <p>ホスト用は、Windows アプリ・ブラウザ版・iPhone・iPad アプリから選べます。参加者はいつもの端末で、インストールなしで参加できます。</p>
       <div class="stores">
         <!-- Microsoft Store の URL はここ 1 か所だけ。公開後は href を実際の URL に書き換え、class から "is-soon" を外し、aria-disabled を削除し、文言を「Microsoft Store で入手」に変える。 -->
         <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=site" rel="noopener"><span><small>Windows 10 / 11</small><b>Microsoft Store で入手</b></span></a>
+        <a class="btn dark primary" href="https://apps.apple.com/jp/app/id6842450918" rel="noopener"><span><small>iPhone・iPad</small><b>App Store で入手</b></span></a>
+        <a class="btn dark primary" href="https://cloudmiclive.com/?cid=site_web_download" rel="noopener"><span><small>インストール不要</small><b>ブラウザ版を開く</b></span></a>
       </div>
       <p class="meta">参加者の方は、ホストの画面に表示される QR コードを読み取ってください。</p>
     </div>
@@ -590,7 +622,7 @@
     </div>
     <div class="legal">
       <span>© 2026 845.Lab</span>
-      <span>Microsoft Store は Microsoft Corporation の商標です。iPhone・Safari は Apple Inc. の商標です。Android・Chrome は Google LLC の商標です。</span>
+      <span>Microsoft Store は Microsoft Corporation の商標です。iPhone・iPad・Safari・App Store は Apple Inc. の商標です。Android・Chrome は Google LLC の商標です。</span>
     </div>
   </div>
 </footer>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AirBoard | ブラウザで受け取る</title>
+<meta name="description" content="PC にアプリを入れずに、スマホの AirBoard からコピーした文字や写真を受け取れます。">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F4F6FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/img/AirBoard_icon_C1_rounded.svg" type="image/svg+xml">
+<style>
+  /* 12/8: the PC app's look (lib/ui/theme/airboard_theme.dart): radii 12 / 20 /
+     999, an 8 px grid, text sizes 34 / 28 / 22 / 17 / 15 / 13, no borders on
+     cards or inputs (a surface difference separates them), and colour only
+     for state. */
+  :root {
+    --bg: #F4F6FB; --side: #F4F6FB; --surface: #FFFFFF; --surface2: #ECEFF5; --chip-on: #DCE4F5;
+    --ink: #1B1F27; --mute: #5E6573; --navy: #0B1B3A; --primary: #0B1B3A; --on-primary: #FFFFFF;
+    --ok: #2E9E5B; --busy: #2F80ED; --wait: #D98E04; --err: #D64545; --idle: #8A8F98;
+    --r-control: 12px; --r-card: 20px; --r-pill: 999px;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1320; --side: #0E1320; --surface: #171E2E; --surface2: #222B3E; --chip-on: #2A3A5E;
+      --ink: #E8ECF5; --mute: #A3ACBE; --primary: #E8ECF5; --on-primary: #0E1320;
+      --ok: #4CC97A; --busy: #63A4FF; --wait: #F0B429; --err: #FF6B6B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; font: 15px/1.6 "Noto Sans JP", "Hiragino Sans", "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+  button { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
+  .mute { color: var(--mute); font-size: 13px; line-height: 18px; }
+
+  /* buttons: filled (primary), tonal, and text */
+  .btn { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: var(--r-pill); padding: 8px 16px; min-height: 40px; font-weight: 600; font-size: 15px; cursor: pointer; background: var(--primary); color: var(--on-primary); text-decoration: none; }
+  .btn.tonal { background: var(--surface2); color: var(--ink); }
+  .btn.text { background: transparent; color: var(--ink); padding: 8px 12px; }
+  .btn.small { min-height: 32px; padding: 4px 12px; font-size: 13px; }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .icon-btn { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: var(--r-pill); background: transparent; cursor: pointer; color: var(--mute); }
+  .icon-btn:hover { background: var(--surface2); color: var(--ink); }
+  .icon-btn svg { width: 18px; height: 18px; }
+
+  /* the stand-alone panels (first QR, phone guide, unsupported) */
+  .solo { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; }
+  .solo .brand { margin-bottom: 24px; }
+  .panel { background: var(--surface); border-radius: var(--r-card); padding: 24px; }
+  .panel h1 { font-size: 28px; line-height: 36px; margin: 0 0 8px; }
+  .center { text-align: center; }
+  #qr { width: min(300px, 76vw); margin: 16px auto 8px; background: #fff; padding: 12px; border-radius: var(--r-control); }
+  #qr svg { width: 100%; height: auto; display: block; }
+  label.check { display: inline-flex; gap: 8px; align-items: center; font-size: 15px; margin-top: 8px; cursor: pointer; }
+  input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--ok); }
+  #pair.modal { position: fixed; inset: 0; z-index: 10; background: rgba(5, 10, 20, .45); display: grid; place-items: center; padding: 16px; overflow: auto; }
+  #pair.modal .panel { max-width: 520px; width: 100%; }
+  #pair:not(.modal) .modal-only { display: none; }
+  #pair:not(.modal) { max-width: 640px; margin: 0 auto; padding: 0 16px 48px; }
+  #solo:has(+ #pair:not([hidden]):not(.modal)) { padding-bottom: 0; }
+
+  /* the app: a side bar and the board, as the PC app */
+  .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
+  .brand img.logo { height: 28px; width: auto; display: block; }
+  .brand .word { font-size: 22px; font-weight: 700; letter-spacing: .01em; }
+  #app { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+  .side { background: var(--side); padding: 24px 16px 16px; display: flex; flex-direction: column; gap: 16px; position: sticky; top: 0; height: 100vh; overflow: auto; }
+  .state { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; font-size: 15px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--idle); flex: none; }
+  [data-kind="ok"] > .dot, .dot[data-kind="ok"] { background: var(--ok); }
+  [data-kind="warn"] > .dot, .dot[data-kind="warn"] { background: var(--wait); }
+  [data-kind="busy"] > .dot, .dot[data-kind="busy"] { background: var(--busy); }
+  [data-kind="err"] > .dot, .dot[data-kind="err"] { background: var(--err); }
+  .side-head { display: flex; align-items: center; justify-content: space-between; color: var(--mute); font-size: 13px; }
+  #peers { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  #peers li { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: var(--r-control); }
+  #peers li:hover { background: var(--surface2); }
+  #peers .ph { width: 24px; height: 24px; color: var(--ink); flex: none; }
+  #peers .who { flex: 1; min-width: 0; }
+  #peers .who b { display: block; font-weight: 600; font-size: 15px; line-height: 20px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #peers .who span { font-size: 13px; line-height: 18px; color: var(--mute); display: inline-flex; align-items: center; gap: 6px; }
+  #peers .who span .dot { width: 8px; height: 8px; }
+  #peers li .icon-btn { opacity: .55; }
+  #peers li:hover .icon-btn { opacity: 1; }
+  .side-foot { margin-top: auto; display: grid; gap: 8px; padding-top: 16px; }
+  .side-foot label.check { font-size: 13px; line-height: 18px; align-items: flex-start; }
+  .side-foot label.check input { margin-top: 0; }
+
+  .board { padding: 32px 32px 48px; min-width: 0; max-width: 1040px; }
+  .board h1 { font-size: 28px; line-height: 36px; margin: 0 0 24px; font-weight: 700; }
+  .notice { background: var(--surface); border-radius: var(--r-control); padding: 12px 16px; margin: 0 0 16px; border-left: 4px solid var(--wait); }
+  .notice p { margin: 0; }
+  .notice p + p { margin-top: 4px; }
+  .composer { background: var(--surface); border-radius: var(--r-card); padding: 16px; }
+  .composer.dragging { outline: 3px dashed var(--busy); outline-offset: 4px; }
+  textarea { width: 100%; min-height: 96px; border: 0; border-radius: var(--r-control); padding: 12px 16px; font: inherit; font-size: 17px; line-height: 24px; background: var(--surface2); color: var(--ink); resize: vertical; }
+  textarea:focus { outline: 2px solid var(--busy); outline-offset: 0; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+  .row .mute { margin-left: auto; }
+  input[type=file] { display: none; }
+  .history-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 32px 0 12px; }
+  .history-head h2 { font-size: 22px; line-height: 28px; margin: 0 16px 0 0; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { border: 0; border-radius: var(--r-pill); padding: 4px 16px; min-height: 32px; background: var(--surface2); color: var(--ink); font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--chip-on); font-weight: 600; }
+  .history-head .btn { margin-left: auto; }
+  #empty { margin: 8px 0; }
+  #items { list-style: none; margin: 0; padding: 4px 0; background: var(--surface); border-radius: var(--r-card); overflow: hidden; }
+  #items:empty { display: none; }
+  #items[data-filter="text"] li[data-kind="file"], #items[data-filter="file"] li[data-kind="text"] { display: none; }
+  .item { display: flex; gap: 16px; align-items: flex-start; padding: 12px 16px; }
+  .item + .item { box-shadow: inset 0 1px 0 var(--surface2); }
+  .item .ic { width: 48px; height: 48px; border-radius: 50%; background: var(--surface2); display: grid; place-items: center; flex: none; overflow: hidden; color: var(--ink); }
+  .item .ic svg { width: 22px; height: 22px; }
+  .item .ic img { width: 100%; height: 100%; object-fit: cover; }
+  .item .body { flex: 1; min-width: 0; }
+  .item .text { margin: 0; font-size: 17px; line-height: 24px; white-space: pre-wrap; word-break: break-word; max-height: 168px; overflow: auto; }
+  .item .meta { margin: 2px 0 0; font-size: 13px; line-height: 18px; color: var(--mute); }
+  .item .preview { display: block; max-width: min(100%, 420px); max-height: 280px; border-radius: var(--r-control); margin: 8px 0 0; }
+  .item .acts { display: flex; gap: 4px; flex: none; align-items: center; }
+  .foot { margin-top: 24px; display: grid; gap: 8px; }
+
+  /* phone width: the side bar becomes a bar on top */
+  @media (max-width: 760px) {
+    #app { grid-template-columns: 1fr; }
+    .side { position: static; height: auto; padding: 16px 16px 8px; gap: 12px; }
+    .side-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    #peers { display: flex; gap: 8px; overflow-x: auto; }
+    #peers li { background: var(--surface); padding: 8px 8px 8px 12px; flex: none; max-width: 260px; }
+    .side-foot { margin-top: 0; padding-top: 0; }
+    .board { padding: 8px 16px 40px; }
+    .board h1 { font-size: 22px; line-height: 28px; margin-bottom: 16px; }
+    .item { gap: 12px; padding: 12px; }
+    .item .ic { width: 40px; height: 40px; }
+    .item .acts { flex-direction: column; align-items: flex-end; }
+    .history-head .btn { margin-left: 0; }
+  }
+</style>
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<div class="solo" id="solo">
+  <a class="brand" href="/airboard/"><img class="logo" src="/assets/img/AirBoard_logotype_navy.svg" alt="AirBoard" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'word',textContent:'AirBoard'}))"></a>
+  <section id="unsupported" class="panel" hidden><p data-t="unsupported"></p></section>
+  <section id="onPhone" class="panel" hidden>
+    <p data-t="onPhone"></p>
+    <p data-t="onPhone1"></p>
+    <p data-t="onPhone2"></p>
+    <p class="mute" data-t="free"></p>
+    <p class="row">
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&amp;ct=web_receive_phone&amp;mt=8">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.AirBoard&amp;referrer=utm_source%3Dweb_receive%26utm_campaign%3Dweb_receive_phone">Google Play</a>
+    </p>
+  </section>
+</div>
+<section id="pair" hidden>
+  <div class="panel center">
+    <h1 id="pairTitle" data-t="title">ブラウザで受け取る</h1>
+    <p class="lead"><strong id="pairNoInstall" data-t="noInstall"></strong></p>
+    <p class="lead" id="pairLead" data-t="lead"></p>
+    <p class="mute" data-t="how"></p>
+    <p class="mute" data-t="oldApp"></p>
+    <div id="qr" aria-live="polite"></div>
+    <p class="mute" data-t="waiting"></p>
+    <label class="check" id="rememberRow"><input type="checkbox" id="remember" checked><span data-t="remember"></span></label>
+    <p class="row modal-only" style="justify-content:center"><button class="btn tonal" id="cancelAdd" data-t="cancel"></button></p>
+  </div>
+</section>
+<div id="app" hidden>
+  <aside class="side">
+    <div class="side-top">
+      <a class="brand" href="/airboard/" id="brandLink"><img class="logo" id="logo" src="/assets/img/AirBoard_logotype_navy.svg" alt="AirBoard" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'word',textContent:'AirBoard'}))"></a>
+      <p class="state" id="state" data-kind=""><i class="dot"></i><span id="status" role="status"></span></p>
+    </div>
+    <div class="side-head"><span data-t="phones"></span><button class="icon-btn" id="add" type="button"></button></div>
+    <ul id="peers"></ul>
+    <div class="side-foot">
+      <label class="check"><input type="checkbox" id="clipAuto"><span data-t="clipAuto"></span></label>
+      <button class="btn text small" id="forget" data-t="forget"></button>
+    </div>
+  </aside>
+  <main class="board">
+    <h1 data-t="title"></h1>
+    <div class="notice" id="notice" hidden>
+      <p id="noticeText"></p>
+      <p id="awayHelp" class="mute" data-t="awayHelp" hidden></p>
+    </div>
+    <section class="composer" id="live">
+      <textarea id="input" aria-label="text"></textarea>
+      <div class="row">
+        <button class="btn" id="send" type="button"></button>
+        <label class="btn tonal" for="files" id="fileBtn"></label>
+        <input type="file" id="files" multiple>
+        <span class="mute" data-t="drop"></span>
+      </div>
+    </section>
+    <div class="history-head">
+      <h2 data-t="received"></h2>
+      <div class="chips" role="group">
+        <button class="chip" data-filter="all" aria-pressed="true" data-t="filterAll"></button>
+        <button class="chip" data-filter="text" aria-pressed="false" data-t="filterText"></button>
+        <button class="chip" data-filter="file" aria-pressed="false" data-t="filterFile"></button>
+      </div>
+      <button class="btn text small" id="clearHistory" data-t="clearHistory" hidden></button>
+    </div>
+    <p id="empty" class="mute" data-t="empty"></p>
+    <ul id="items" data-filter="all"></ul>
+    <div class="foot">
+      <p class="mute"><span data-t="pcApp"></span> <a id="pcAppLink" data-t="pcAppLink" href="/airboard/"></a></p>
+      <p class="mute" id="privacy"></p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

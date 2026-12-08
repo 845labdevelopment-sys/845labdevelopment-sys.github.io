@@ -57,7 +57,7 @@
         </ol>
       </nav>
       <article>
-<div class="summary"><p>In short: in the desktop app (used on the venue's Wi-Fi), audio and event data stay between the host's PC and the participants' devices, and nothing is sent to the developer. The browser version (cloudmiclive.com) and the iPhone and iPad app relay messages through Cloudflare but do not store their content. Audio is normally not stored; only a paid plan's recording feature saves a file, and only on the host's own device (PC, iPhone or iPad).</p></div>
+<div class="summary"><p>In short: in the desktop app (used on the venue's Wi-Fi), audio and event data stay between the host's PC and the participants' devices, and nothing is sent to the developer. The browser version (cloudmiclive.com) relays messages through Cloudflare but does not store their content. Audio is normally not stored; only a paid plan's recording feature saves a file, and only on the host's PC.</p></div>
 
 <h2 id="about">What the app does</h2>
 <p>CloudMic Live turns smartphones on the same Wi-Fi network into microphones and lets the host manage who speaks (requests, permissions, mute) from a PC. The host app runs a small server on the PC; participants connect to it from their phone's browser. The browser version (<a href="https://cloudmiclive.com">https://cloudmiclive.com</a>) works over the internet without installing anything. The iPhone and iPad app works over the internet in the same way as the browser version.</p>
@@ -90,17 +90,17 @@
 </ul>
 <p>Cloudflare's handling is also subject to Cloudflare's privacy policy (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">https://www.cloudflare.com/privacypolicy/</a>).</p>
 <h3 id="ios">When you use the iPhone or iPad app</h3>
-<p>The iPhone and iPad app uses the same relay (Cloudflare) as the browser version. Everything described under “When you use the browser version (cloudmiclive.com)” (message relay, room record, audio, IP address, device mark, abuse records, usage totals and logs) applies to the app in the same way. In addition:</p>
+<p>The iPhone and iPad app uses the same relay (Cloudflare) as the browser version. Everything described under "When you use the browser version" (message relay, room record, audio, IP address, device mark, abuse records, usage totals and logs) applies to the app in the same way. In addition:</p>
 <ul>
-<li><strong>Checking Pro purchases</strong>: when you buy Pro in the app, the app sends the purchase record signed by Apple (product, purchase ID, expiry and so on; it contains no name, email address or card details) to our server when you create a Pro room. The server only checks Apple's signature to confirm it is genuine and does not contact Apple. We keep only the purchase ID: while the room is open, for one day to count how many rooms can be created per day, and in the abuse records (about 2 days). If a refunded purchase needs to be stopped, its purchase ID is kept on the list of stopped purchases.</li>
-<li><strong>Device mark</strong>: to count free-plan rooms per device, the app keeps a random mark and sends it when a room is created (handled the same way as in the browser version). Deleting the app removes the mark.</li>
-<li><strong>Recordings</strong>: when the host uses Pro recording, the audio file is saved only on the host's iPhone or iPad. It is sent elsewhere only when the host chooses a destination on the share sheet.</li>
-<li><strong>Microphone</strong>: the microphone is used only when you speak as a participant in the app (you can revoke the permission in your device settings at any time).</li>
+<li><strong>Checking Pro purchases</strong>: When you buy Pro in the app, the app sends the purchase record signed by Apple (product, purchase ID, expiry and so on; it contains no name, email address or card details) to our server when you create a Pro room. The server only checks Apple's signature to confirm it is genuine and does not contact Apple. We keep only the purchase ID: while the room is open, for one day to count how many rooms can be created per day, and in the abuse records (about 2 days). If a refunded purchase needs to be stopped, its purchase ID is kept on the list of stopped purchases.</li>
+<li><strong>Device mark</strong>: To count free-plan rooms per device, the app keeps a random mark and sends it when a room is created (handled the same way as in the browser version). Deleting the app removes the mark.</li>
+<li><strong>Recordings</strong>: When the host uses Pro recording, the audio file is saved only on the host's iPhone or iPad. It is sent elsewhere only when the host chooses a destination on the share sheet.</li>
+<li><strong>Microphone</strong>: The microphone is used only when you speak as an attendee in the app (you can revoke the permission in your device settings at any time).</li>
 <li>We do not collect information for tracking (recording your activity across other companies' apps or websites) or for advertising.</li>
 </ul>
 
 <h2 id="not-used">Information not used</h2>
-<p>No location, contacts, photos or account data. No analytics or advertising SDKs in the app. The browser version's pages use only Cloudflare Web Analytics to count visits (see "About this website and the browser version" below). The notice shown on the participant screen in the free plan is bundled with the app and loads nothing from the internet.</p>
+<p>No location, contacts, photos or account data. No analytics or advertising SDKs in the app. The browser version's pages use only Cloudflare Web Analytics to count visits (see "About this website and the browser version" below). The notice shown on the participant screen in the free tier is bundled with the app and loads nothing from the internet.</p>
 
 <h3 id="website">About this website and the browser version</h3>
 <p>This website (845labdevelopment-sys.github.io) uses Cloudflare Web Analytics to count page visits. It sets no cookies and collects no device identifiers or personal information (only page URL, referrer, browser type and approximate region are aggregated). The browser version's pages (cloudmiclive.com) use the same Cloudflare Web Analytics to count visits (no cookies, no personally identifying information). The desktop app contains no analytics of any kind, including this one.</p>
@@ -109,7 +109,7 @@
 <p>Participants grant microphone access in their browser and can revoke it at any time in their device settings. The microphone is used only between "Start speaking" and "Stop speaking".</p>
 
 <h2 id="purchases">Purchases</h2>
-<p>Paid plans for the desktop app (Event Pass, monthly and yearly) are processed by the store that distributes the app. The developer never receives payment details. Pro, the paid plan for use over the internet, can be bought in the browser version on the page of Stripe, our payment processor (see “Buying Pro (payments)” above); your card number never reaches us there either. In the iPhone and iPad app, you can buy Pro through the App Store. Apple handles your payment details; they never reach us.</p>
+<p>Paid plans are processed by the store that distributes the app. The developer never receives payment details. In the browser version you can buy Pro on the page of Stripe, our payment processor (see “Buying Pro (payments)” above); your card number never reaches us there either. In the iPhone and iPad app, you can buy Pro through the App Store. Apple handles your payment details; they never reach us.</p>
 
 <h2 id="children">Children</h2>
 <p>The app is not directed at any particular age group and collects no personal information such as email addresses or phone numbers.</p>

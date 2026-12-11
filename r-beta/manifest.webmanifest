@@ -1,0 +1,16 @@
+{
+  "name": "AirBoard（ブラウザで受け取る）",
+  "short_name": "AirBoard",
+  "description": "PC にアプリを入れずに、スマホの AirBoard とコピーや写真をやり取りします。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F6FB",
+  "theme_color": "#0B1B3A",
+  "icons": [
+    { "src": "/assets/img/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/AirBoard_icon_C1_rounded.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

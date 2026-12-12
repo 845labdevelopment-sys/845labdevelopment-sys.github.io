@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6842450918">
+<title>Raise-hand app for meetings and classes: let people queue to speak from their phones | CloudMic Live</title>
+<meta name="description" content="Lose track of who raised a hand first? Let people raise a virtual hand on their phone and join a speaker queue on your PC, in order. Steps, tips and FAQ. Free for up to 5 participants.">
+<link rel="canonical" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/raise-hand-app/">
+<link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/guides/raise-hand-app/">
+<link rel="alternate" hreflang="en" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/raise-hand-app/">
+<link rel="alternate" hreflang="x-default" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/raise-hand-app/">
+<meta name="theme-color" content="#0B1B3A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="845.Lab">
+<meta property="og:title" content="A raise-hand app with a fair speaker queue">
+<meta property="og:description" content="People raise a hand on their phone and line up on your PC in order. Approve them one by one and their phone becomes the mic.">
+<meta property="og:url" content="https://845labdevelopment-sys.github.io/en/cloudmic/guides/raise-hand-app/">
+<meta property="og:image" content="https://845labdevelopment-sys.github.io/assets/img/cloudmic/og_cloudmic_en.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/cloudmic/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/cloudmic/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/cloudmic.css">
+<style>
+.cm-guide .cm-uc-trouble { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.cm-guide .cm-uc-trouble li { margin: 0; padding: 14px 18px 14px 44px; position: relative; background: var(--mist); border-radius: 14px; color: var(--ink); }
+.cm-guide .cm-uc-trouble li::before { content: "?"; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; line-height: 17px; text-align: center; }
+.cm-guide ol.cm-howto { padding-left: 1.4em; margin: 0 0 16px; }
+.cm-guide ol.cm-howto > li { margin: 14px 0; }
+.cm-guide ol.cm-howto > li > b { display: block; color: var(--ink); }
+.cm-guide .cm-fig { margin: 28px 0; }
+.cm-guide .cm-fig img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 20px 50px -30px rgba(11,27,58,.45); }
+.cm-guide .cm-fig.phone-shot img { max-width: min(100%, 260px); }
+.cm-guide .cm-fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; line-height: 1.7; }
+.cm-guide .faq { max-width: none; margin: 8px 0 0; }
+.cm-guide .cm-more { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); line-height: 2; }
+.cm-guide .cm-more a { margin-right: 18px; white-space: nowrap; }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Use a raise-hand app so people queue to speak from their phones","inLanguage":"en","totalTime":"PT10M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC with CloudMic Live"},{"@type":"HowToTool","name":"Attendees' smartphones"},{"@type":"HowToTool","name":"The PC and attendees on the same Wi‑Fi"}],"step":[{"@type":"HowToStep","name":"Create an event in request and approve mode","text":"Before the session, create an event in CloudMic Live on the PC and set the speaking mode to request and approve."},{"@type":"HowToStep","name":"Let people join by QR code","text":"At the start, show the join QR code on the screen. Attendees scan it with their phone, open it in the browser and enter a name."},{"@type":"HowToStep","name":"Raise a hand by tapping a button","text":"Anyone who wants to speak taps “Request to speak” on their phone. Requests line up on the host's PC in the order they were made."},{"@type":"HowToStep","name":"Approve the next speaker","text":"The host clicks approve on the PC. That person's phone becomes the microphone and their voice plays from the room speakers."},{"@type":"HowToStep","name":"Move on","text":"When they finish, they tap “Stop speaking” or the host ends it from the PC, and the host approves the next person in the queue."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do attendees need to install an app?","acceptedAnswer":{"@type":"Answer","text":"No. They open the QR code in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free."}},{"@type":"Question","name":"How is the order decided?","acceptedAnswer":{"@type":"Answer","text":"Requests appear on the host's PC in the order people tapped “Request to speak”. People waiting see their own place on their phone, such as “You are number 3 in line”."}},{"@type":"Question","name":"How many people can join, and what does it cost?","acceptedAnswer":{"@type":"Answer","text":"With the Windows app, the Free plan covers up to 5 participants. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). Participants are always free."}},{"@type":"Question","name":"Can remote participants join the same queue?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you create the room in the browser version (cloudmiclive.com) or the iPhone and iPad app. They work over the internet, so people elsewhere can join from their phone's browser and tap “Request to speak” just like people in the room. With the Windows app, only people on the same Wi‑Fi can join."}},{"@type":"Question","name":"What about people who don't have a smartphone?","acceptedAnswer":{"@type":"Answer","text":"Keep one regular microphone on hand. They can raise a hand the usual way and speak into that mic. For people new to smartphones, it helps if the host shows everyone how to tap the button once at the start."}}]}]}
+</script>
+<!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand cm-brand" href="/en/cloudmic/" aria-label="CloudMic Live home">
+      <img src="/assets/img/cloudmic/icon-192.png" alt="" width="28" height="28">
+      <span class="brand-name">CloudMic Live</span>
+      <span class="brand-by">by 845.Lab</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/en/cloudmic/">Home</a>
+      <a href="/en/cloudmic/#features">Features</a>
+      <a href="/en/cloudmic/#pricing">Pricing</a>
+      <a href="/en/cloudmic/#guides">Guides</a>
+      <a class="lang" href="/cloudmic/guides/raise-hand-app/" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc cm-doc cm-guide">
+  <div class="wrap">
+    <a class="cm-back" href="/en/cloudmic/#guides">All guides</a>
+    <span class="eyebrow">Guide · Raise hand &amp; speaker queue</span>
+    <h1 class="cm-keep">A raise-hand app<wbr> for meetings and classes</h1>
+    <p class="updated">Updated December 2026 · Covers what the published Windows app (0.9.3) can do · 845.Lab</p>
+    <article>
+      <p>“Any thoughts on this?” Four hands go up at once. You call on the person in the front row, though the person at the back was actually first. Someone sitting by the wall keeps a hand up for a minute and never gets noticed.</p>
+      <p>Raising hands works well in a small room. As the group grows, keeping track of who is next by eye alone gets hard, and it is easy to be unfair without meaning to. Does any of this sound familiar?</p>
+      <ul class="cm-uc-trouble">
+        <li>Several hands go up together and you can't tell who was first</li>
+        <li>Hands at the back or the sides of the room get missed</li>
+        <li>The same few people in the front rows end up doing all the talking</li>
+        <li>People joining remotely get lost in a grid of video tiles</li>
+        <li>Some people never raise a hand because doing it in front of everyone feels awkward</li>
+      </ul>
+
+      <h2 id="idea">The idea: turn the raised hand into a button</h2>
+      <p>Instead of raising a hand, people tap a button on their phone. Each request lands on the host's PC, in the order it was made. Nobody gets missed and there is no argument about who was first; the host simply approves the next person in the speaker queue.</p>
+      <p>This guide uses <a href="/en/cloudmic/">CloudMic Live</a> by 845.Lab. It does more than keep a queue: once you approve someone, their own phone becomes the microphone, so you don't have to carry a mic to their seat either. Attendees just scan a QR code; there is nothing to install.</p>
+
+      <h2 id="needs">What you need</h2>
+      <ul>
+        <li><strong>One PC for the host</strong>: Windows 10 / 11, with CloudMic Live installed free from Microsoft Store.</li>
+        <li><strong>The same Wi‑Fi</strong>: the PC and attendees' phones on the same Wi‑Fi. No internet connection is needed.</li>
+        <li><strong>Speakers</strong>: the PC's own speakers, or the room's sound system connected to the PC.</li>
+        <li><strong>Nice to have</strong>: a projector or large display to show the join QR code.</li>
+      </ul>
+      <p>If you can't install the app, or some people are joining from elsewhere, the same flow works in the <a href="https://cloudmiclive.com/?cid=guide_web_raise_hand_en">browser version</a> and the <a href="https://apps.apple.com/app/id6842450918?cid=guide_ios_raise_hand_en" rel="noopener">iPhone and iPad app</a>, which work over the internet.</p>
+
+      <h2 id="steps">Steps on the day</h2>
+      <ol class="cm-howto">
+        <li><b>Before the session, create an event in request and approve mode</b>Launch CloudMic Live and create an event. Choose the request and approve speaking mode: people raise a virtual hand on their phone and the host approves them.</li>
+        <li><b>At the start, let people join by QR code</b>Show the join QR code on the screen or on a slide. Attendees scan it with their phone camera, open it in the browser and enter a name. The first time a phone connects, the browser may show a security warning (<a href="/en/cloudmic/guides/smartphone-as-wireless-mic/#warning">how to get past it</a>).</li>
+        <li><b>Tell people how to raise a hand</b>“If you'd like to speak, tap ‘Request to speak’ on your phone.” Requests line up on the host's PC in the order they arrive.</li>
+        <li><b>Approve the next speaker</b>Click approve on the PC, and that person's phone becomes the microphone; their voice plays from the room speakers. People waiting see their place in line on their phone, such as “You are number 3 in line”, so nobody wonders whether they were forgotten.</li>
+        <li><b>When they're done, move on</b>The speaker taps “Stop speaking” on their phone, or the host ends it from the PC. Then approve the next person in the queue.</li>
+      </ol>
+      <figure class="cm-fig">
+        <img src="/assets/img/cloudmic/02_host_dashboard_en.webp" alt="The host's PC screen: people waiting for approval and participants on the left, the current speaker in the center" width="1280" height="720" loading="lazy">
+        <figcaption>The host's screen. Raised hands line up on the left, waiting for approval. (Screenshot shows the Japanese interface; the app also runs in English.)</figcaption>
+      </figure>
+      <figure class="cm-fig phone-shot">
+        <img src="/assets/img/cloudmic/06_participant_idle.webp" alt="An attendee's phone, with a large Request to speak button" width="720" height="1558" loading="lazy">
+        <figcaption>An attendee's phone. “Request to speak” is the raised hand.</figcaption>
+      </figure>
+
+      <h2 id="tips">Tips for a fair queue</h2>
+      <ul>
+        <li><strong>Set a speaking time limit</strong>: the time remaining appears on the screen, so the people further down the queue don't wait too long.</li>
+        <li><strong>Give quieter people a turn</strong>: the random pick can favor people who haven't spoken yet, which stops the same voices from dominating.</li>
+        <li><strong>Call on someone directly</strong>: from the PC you can ask a particular person to speak. Teachers use this for calling on students.</li>
+        <li><strong>Check who is here with a roster</strong>: attendees tap “Present”, and if you load a roster (CSV) you can match attendance against it. Exporting with the roster is part of the Monthly and Yearly plans.</li>
+        <li><strong>A question box for people who'd rather not raise a hand</strong>: questions can be sent in writing, anonymously if they like.</li>
+      </ul>
+
+      <h2 id="modes">Switch speaking modes to suit the moment</h2>
+      <p>CloudMic Live has three speaking modes. Besides request and approve, used in this guide, there is free push-to-talk (people can speak while holding the button) and host nomination (only the person the host picks can speak). Many hosts use request and approve for Q&amp;A, push-to-talk for small discussions and nomination in class.</p>
+
+      <h2 id="not-for">Where it doesn't fit</h2>
+      <ul>
+        <li><strong>Very large halls</strong>: it is designed for meeting rooms, classrooms and community halls. A consumer Wi‑Fi router or a PC hotspot can only handle so many phones reliably. Use the app's Venue check to measure it in about 10 seconds.</li>
+        <li><strong>Remote attendees with the Windows app</strong>: only people on the same Wi‑Fi can join. For mixed groups, use the browser version or the iPhone and iPad app.</li>
+      </ul>
+
+      <h2 id="faq">Common questions</h2>
+      <div class="faq cm-faq">
+        <details>
+          <summary>Do attendees need to install an app?</summary>
+          <div class="a"><p>No. They open the QR code in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free.</p></div>
+        </details>
+        <details>
+          <summary>How is the order decided?</summary>
+          <div class="a"><p>Requests appear on the host's PC in the order people tapped “Request to speak”. People waiting see their own place on their phone, such as “You are number 3 in line”.</p></div>
+        </details>
+        <details>
+          <summary>How many people can join, and what does it cost?</summary>
+          <div class="a"><p>With the Windows app, the Free plan covers up to 5 participants. For bigger groups, choose an Event Pass (US$4.99, 24 hours) or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). Participants are always free.</p></div>
+        </details>
+        <details>
+          <summary>Can remote participants join the same queue?</summary>
+          <div class="a"><p>Yes, if you create the room in the browser version (cloudmiclive.com) or the iPhone and iPad app. They work over the internet, so people elsewhere can join from their phone's browser and tap “Request to speak” just like people in the room. With the Windows app, only people on the same Wi‑Fi can join. To get in-room voices to people on Teams or Zoom, see <a href="/en/cloudmic/guides/hybrid-qa-teams-zoom/">Hybrid Q&amp;A with Teams or Zoom</a>.</p></div>
+        </details>
+        <details>
+          <summary>What about people who don't have a smartphone?</summary>
+          <div class="a"><p>Keep one regular microphone on hand. They can raise a hand the usual way and speak into that mic. For people new to smartphones, it helps if the host shows everyone how to tap the button once at the start.</p></div>
+        </details>
+      </div>
+
+      <p class="cm-more"><strong>Use cases:</strong> <a href="/en/cloudmic/training/">Training &amp; seminars</a> <a href="/en/cloudmic/town-meeting/">Town halls &amp; community meetings</a> <a href="/en/cloudmic/school/">Classrooms</a><br><strong>More guides:</strong> <a href="/en/cloudmic/guides/qa-without-passing-mic/">Run Q&amp;A without passing the mic</a> <a href="/en/cloudmic/guides/smartphone-as-wireless-mic/">Use your phone as a wireless mic</a> <a href="/en/cloudmic/guides/church-small-group-microphone/">Mics for churches, small groups and halls</a></p>
+    </article>
+  </div>
+</main>
+
+<section class="section cta platforms cm-download" id="download">
+  <div class="wrap">
+    <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
+    <h2 class="cm-keep">Let people raise a hand<wbr> from their phone.</h2>
+    <p>The host app used in this guide is for Windows 10 / 11. Its Free plan covers up to five participants, and attendees join from the phone they already have, with nothing to install.</p>
+    <div class="stores">
+      <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=guide_raise_hand_en" rel="noopener"><span><small>Windows 10 / 11</small><b>Get it from Microsoft Store</b></span></a>
+    </div>
+    <p>Can't install the app, no shared Wi‑Fi at the venue, or some people are elsewhere? Use the <a href="https://cloudmiclive.com/?cid=guide_web_raise_hand_en">browser version (cloudmiclive.com, nothing to install)</a> or the <a href="https://apps.apple.com/app/id6842450918?cid=guide_ios_raise_hand_en" rel="noopener">iPhone and iPad app (App Store)</a>. Both work over the internet; the Free plan covers 5 people for 30 minutes, 3 events a day per device.</p>
+    <p class="meta">Questions? <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="cm-brand" href="/en/cloudmic/"><img src="/assets/img/cloudmic/icon-192.png" alt="" width="24" height="24"><span class="brand-name">CloudMic Live</span></a>
+      <p>Phones as microphones, managed from your PC.<br>Made by 845.Lab</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="/en/cloudmic/#features">Features</a></li>
+        <li><a href="/en/cloudmic/#how">How it works</a></li>
+        <li><a href="/en/cloudmic/#pricing">Pricing</a></li>
+        <li><a href="/en/cloudmic/#guides">All guides</a></li>
+        <li><a href="/en/cloudmic/#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul>
+        <li><a href="/en/cloudmic/privacy/">Privacy policy</a></li>
+        <li><a href="mailto:845labsupport@gmail.com">Contact</a></li>
+        <li><a href="/cloudmic/guides/raise-hand-app/" hreflang="ja" lang="ja">日本語</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 845.Lab</span>
+      <span>Microsoft Store and Teams are trademarks of Microsoft Corporation. Zoom is a trademark of Zoom Communications, Inc. iPhone, iPad, Safari and App Store are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

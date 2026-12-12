@@ -30,8 +30,9 @@
     <a class="btn dark primary" id="ios" href="https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&amp;ct=site_get&amp;mt=8" rel="noopener"><span><small>iPhone・iPad</small><b>App Store</b></span></a>
     <a class="btn dark" id="android" href="https://play.google.com/store/apps/details?id=com.AirBoard&amp;referrer=utm_source%3Dapp_guide%26utm_campaign%3Dsite_get" rel="noopener"><span><small>Android</small><b>Google Play</b></span></a>
     <a class="btn dark" id="windows" href="https://apps.microsoft.com/detail/9NDXC1X5SZB0?cid=site_get" rel="noopener"><span><small>Windows</small><b>Microsoft Store</b></span></a>
+    <a class="btn dark" id="mac" href="https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&amp;ct=site_get&amp;mt=12" rel="noopener"><span><small>Mac</small><b>Mac App Store</b></span></a>
   </div>
-  <p class="note" id="note">進まないときは、上のボタンから選んでください。Mac 版は Mac App Store で公開予定です。</p>
+  <p class="note" id="note">進まないときは、上のボタンから選んでください。</p>
   <p class="note"><a href="/airboard/" id="home">AirBoard について</a></p>
 </main>
 <script>
@@ -44,7 +45,9 @@
     ios: 'https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&ct=' + src + '&mt=8',
     android: 'https://play.google.com/store/apps/details?id=com.AirBoard&referrer=' +
       encodeURIComponent('utm_source=app_guide&utm_campaign=' + src),
-    windows: 'https://apps.microsoft.com/detail/9NDXC1X5SZB0?cid=' + src
+    windows: 'https://apps.microsoft.com/detail/9NDXC1X5SZB0?cid=' + src,
+    // The same App Store id as the iPhone; mt=12 is the Mac App Store.
+    mac: 'https://apps.apple.com/app/apple-store/id6768266068?pt=128890200&ct=' + src + '&mt=12'
   };
   for (var k in urls) document.getElementById(k).href = urls[k];
 
@@ -53,6 +56,7 @@
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) device = 'ios';
   else if (/Android/.test(ua)) device = 'android';
   else if (/Windows NT/.test(ua)) device = 'windows';
+  else if (/Macintosh/.test(ua)) device = 'mac';
 
   var ja = /^ja\b/i.test(navigator.language || '');
   if (!ja) {
@@ -60,13 +64,13 @@
     document.title = 'Get AirBoard';
     document.getElementById('title').textContent = 'Get AirBoard';
     document.getElementById('home').textContent = 'About AirBoard';
-    document.getElementById('note').textContent = 'If nothing happens, pick your store above. The Mac app is coming to the Mac App Store.';
+    document.getElementById('note').textContent = 'If nothing happens, pick your store above.';
   }
   var lead = document.getElementById('lead');
   if (device === 'other') {
     lead.textContent = ja
-      ? 'AirBoard は iPhone・iPad、Android、Windows で使えます。入れたい端末でこのページを開くか、下から選んでください。'
-      : 'AirBoard runs on iPhone, iPad, Android and Windows. Open this page on that device, or pick a store below.';
+      ? 'AirBoard は iPhone・iPad、Android、Windows、Mac で使えます。入れたい端末でこのページを開くか、下から選んでください。'
+      : 'AirBoard runs on iPhone, iPad, Android, Windows and Mac. Open this page on that device, or pick a store below.';
     return;
   }
   lead.textContent = ja ? 'この端末に合うストアを開いています…' : 'Opening the store for this device…';

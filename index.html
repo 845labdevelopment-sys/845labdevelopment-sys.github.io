@@ -36,7 +36,8 @@
   --mv-mint: #4FD8A8;
   --ab: #0284C7;         /* AirBoard の空色（文字にも読める濃さ） */
   --ab-soft: #E3F4FD;
-  --cm: #0E9F6E;         /* CloudMic Live の緑 */
+  --cm: #0E9F6E;
+  --kk: #1C7FD8;         /* Kikoe の青 */         /* CloudMic Live の緑 */
   --cm-soft: #DFF6EC;
   --shadow: 0 1px 2px rgba(11,27,58,.06), 0 12px 32px rgba(11,27,58,.08);
   --f-display: "Bricolage Grotesque", "Zen Kaku Gothic New", system-ui, sans-serif;
@@ -128,6 +129,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--mv); outline-of
 #meetverity { --accent: var(--mv); --soft: var(--mv-soft); }
 #airboard { --accent: var(--ab); --soft: var(--ab-soft); }
 #cloudmic { --accent: var(--cm); --soft: var(--cm-soft); }
+#kikoe { --accent: var(--kk); --soft: #E3F0FC; }
 
 /* MeetVerity の場面: 議事録の項目と、根拠の発言をつなぐ */
 .mv-scene { display: grid; gap: 34px; position: relative; }
@@ -192,6 +194,22 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--mv); outline-of
 .qr i { aspect-ratio: 1; border-radius: 1px; }
 .qr i.k { background: var(--ink); }
 .qr-row { display: flex; align-items: center; gap: 12px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+/* Kikoe の場面: 登録した家族の声だけが前に出る */
+.kk-scene { display: grid; gap: 14px; max-width: 420px; margin-inline: auto; }
+.kk-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.kk-row .face { width: 40px; height: 40px; border-radius: 50%; background: var(--line); flex: none; position: relative; }
+.kk-row .who { font-size: 13px; color: var(--muted); width: 76px; flex: none; }
+.kk-row .bars { display: flex; align-items: center; gap: 3px; height: 30px; flex: 1; }
+.kk-row .bars span { width: 5px; border-radius: 3px; background: var(--line); transform-origin: center; animation: lvl 1.2s ease-in-out infinite alternate; }
+.kk-row.on { border-color: var(--kk); box-shadow: 0 6px 20px rgba(28,127,216,.15); }
+.kk-row.on .face { background: var(--kk); }
+.kk-row.on .face::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--kk); opacity: 0; animation: ring 2.2s ease-out infinite; }
+.kk-row.on .who { color: var(--ink); font-weight: 700; }
+.kk-row.on .bars span { background: var(--kk); }
+.kk-row.off { opacity: .6; }
+.kk-row.off .bars span { height: 30% !important; }
+.kk-ear { text-align: center; font-size: 12.5px; color: var(--muted); }
 
 /* ---------- 足元 ---------- */
 footer { border-top: 1px solid var(--line); padding-block: 48px 56px; }
@@ -261,6 +279,7 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 56px; }
       <a class="hide-sm" href="#meetverity">MeetVerity</a>
       <a class="hide-sm" href="#airboard">AirBoard</a>
       <a class="hide-sm" href="#cloudmic">CloudMic Live</a>
+      <a class="hide-sm" href="#kikoe">Kikoe</a>
       <a href="/en/" hreflang="en" lang="en">EN</a>
     </nav>
   </div>
@@ -273,6 +292,7 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 56px; }
       <a href="#meetverity"><img src="/assets/img/meetverity/icon-192.png" alt="" width="28" height="28">MeetVerity</a>
       <a href="#airboard"><img src="/assets/img/AirBoard_icon_C1_rounded.svg" alt="" width="28" height="28">AirBoard</a>
       <a href="#cloudmic"><img src="/assets/img/cloudmic/icon-192.png" alt="" width="28" height="28">CloudMic Live</a>
+      <a href="#kikoe"><img src="/assets/kikoe/icon.png" alt="" width="28" height="28">Kikoe</a>
     </div>
   </div>
 </header>
@@ -387,6 +407,34 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 56px; }
     </div>
   </section>
 
+  <!-- Kikoe -->
+  <section class="app" id="kikoe" aria-labelledby="kk-name">
+    <div class="copy">
+      <span class="kicker mono">会話サポート</span>
+      <div class="head">
+        <img src="/assets/kikoe/icon.png" alt="" width="64" height="64" style="border-radius:14px">
+        <h2 id="kk-name"><a href="/kikoe/">Kikoe</a></h2>
+      </div>
+      <p class="tag">事前に登録したご家族の声を見つけて、前に出します。にぎやかな場所での会話を、聞き取りやすく。声の情報はスマホの中だけで扱います。</p>
+      <ul class="plat" aria-label="対応"><li>iPhone</li></ul>
+      <div class="actions">
+        <a class="btn primary" href="/kikoe/">くわしく</a>
+        <a class="btn store" href="https://apps.apple.com/jp/app/id6843325105?pt=128890200&amp;ct=845lab_hub&amp;mt=8" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.9-4.3zM13.9 5.4c.7-.8 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z"/></svg>App Store</a>
+      </div>
+      <p style="margin:14px 0 0;font-size:12.5px;color:var(--muted)">本アプリは医療機器ではありません。</p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="kk-scene">
+        <div class="kk-row on"><span class="face"></span><span class="who">お孫さん</span><span class="bars"><span style="height:60%;animation-delay:0.00s"></span><span style="height:90%;animation-delay:0.09s"></span><span style="height:45%;animation-delay:0.18s"></span><span style="height:100%;animation-delay:0.27s"></span><span style="height:70%;animation-delay:0.36s"></span><span style="height:85%;animation-delay:0.45s"></span><span style="height:50%;animation-delay:0.54s"></span><span style="height:75%;animation-delay:0.63s"></span><span style="height:95%;animation-delay:0.72s"></span><span style="height:55%;animation-delay:0.81s"></span><span style="height:80%;animation-delay:0.90s"></span><span style="height:40%;animation-delay:0.99s"></span></span></div>
+        <div class="kk-row off"><span class="face"></span><span class="who">ざわざわ</span><span class="bars"><span style="height:60%;animation-delay:0.00s"></span><span style="height:90%;animation-delay:0.09s"></span><span style="height:45%;animation-delay:0.18s"></span><span style="height:100%;animation-delay:0.27s"></span><span style="height:70%;animation-delay:0.36s"></span><span style="height:85%;animation-delay:0.45s"></span><span style="height:50%;animation-delay:0.54s"></span><span style="height:75%;animation-delay:0.63s"></span><span style="height:95%;animation-delay:0.72s"></span><span style="height:55%;animation-delay:0.81s"></span><span style="height:80%;animation-delay:0.90s"></span><span style="height:40%;animation-delay:0.99s"></span></span></div>
+        <div class="kk-row off"><span class="face"></span><span class="who">食器の音</span><span class="bars"><span style="height:60%;animation-delay:0.00s"></span><span style="height:90%;animation-delay:0.09s"></span><span style="height:45%;animation-delay:0.18s"></span><span style="height:100%;animation-delay:0.27s"></span><span style="height:70%;animation-delay:0.36s"></span><span style="height:85%;animation-delay:0.45s"></span><span style="height:50%;animation-delay:0.54s"></span><span style="height:75%;animation-delay:0.63s"></span><span style="height:95%;animation-delay:0.72s"></span><span style="height:55%;animation-delay:0.81s"></span><span style="height:80%;animation-delay:0.90s"></span><span style="height:40%;animation-delay:0.99s"></span></span></div>
+        <div class="kk-row on"><span class="face"></span><span class="who">娘さん</span><span class="bars"><span style="height:60%;animation-delay:0.00s"></span><span style="height:90%;animation-delay:0.09s"></span><span style="height:45%;animation-delay:0.18s"></span><span style="height:100%;animation-delay:0.27s"></span><span style="height:70%;animation-delay:0.36s"></span><span style="height:85%;animation-delay:0.45s"></span><span style="height:50%;animation-delay:0.54s"></span><span style="height:75%;animation-delay:0.63s"></span><span style="height:95%;animation-delay:0.72s"></span><span style="height:55%;animation-delay:0.81s"></span><span style="height:80%;animation-delay:0.90s"></span><span style="height:40%;animation-delay:0.99s"></span></span></div>
+        <div class="kk-ear">イヤホンに届く音</div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -400,6 +448,7 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 56px; }
         <li><a href="https://meetverity.app/" rel="noopener">MeetVerity</a></li>
         <li><a href="/airboard/">AirBoard</a></li>
         <li><a href="/cloudmic/">CloudMic Live</a></li>
+        <li><a href="/kikoe/">Kikoe</a></li>
       </ul>
     </div>
     <div>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6842450918">
+<title>How to run a live poll on the projector from attendees' phones, with no app for the audience | CloudMic Live</title>
+<meta name="description" content="Show a poll or word cloud on the projector while people answer on their own phones, with nothing to install. Steps, tips and FAQ. Free for up to 5 people.">
+<link rel="canonical" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/live-poll-projector/">
+<link rel="alternate" hreflang="en" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/live-poll-projector/">
+<link rel="alternate" hreflang="x-default" href="https://845labdevelopment-sys.github.io/en/cloudmic/guides/live-poll-projector/">
+<meta name="theme-color" content="#0B1B3A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="845.Lab">
+<meta property="og:title" content="Run a live poll on the projector from attendees' phones">
+<meta property="og:description" content="People scan a QR code and answer on their phones; the results show on the projector. No app for the audience.">
+<meta property="og:url" content="https://845labdevelopment-sys.github.io/en/cloudmic/guides/live-poll-projector/">
+<meta property="og:image" content="https://845labdevelopment-sys.github.io/assets/img/cloudmic/og_cloudmic_en.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/cloudmic/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/cloudmic/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/cloudmic.css">
+<style>
+.cm-guide .cm-uc-trouble { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.cm-guide .cm-uc-trouble li { margin: 0; padding: 14px 18px 14px 44px; position: relative; background: var(--mist); border-radius: 14px; color: var(--ink); }
+.cm-guide .cm-uc-trouble li::before { content: "?"; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; line-height: 17px; text-align: center; }
+.cm-guide ol.cm-howto { padding-left: 1.4em; margin: 0 0 16px; }
+.cm-guide ol.cm-howto > li { margin: 14px 0; }
+.cm-guide ol.cm-howto > li > b { display: block; color: var(--ink); }
+.cm-guide .callout { background: var(--mist); border-radius: 14px; padding: 18px 22px; margin: 0 0 18px; }
+.cm-guide .callout p { margin: 0 0 8px; }
+.cm-guide .callout p:last-child { margin-bottom: 0; }
+.cm-guide .cm-fig { margin: 28px 0; }
+.cm-guide .cm-fig img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 20px 50px -30px rgba(11,27,58,.45); }
+.cm-guide .cm-fig.phone-shot img { max-width: min(100%, 260px); }
+.cm-guide .cm-fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; line-height: 1.7; }
+.cm-guide .faq { max-width: none; margin: 8px 0 0; }
+.cm-guide .cm-more { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); line-height: 2; }
+.cm-guide .cm-more a { margin-right: 18px; white-space: nowrap; }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Run a poll or word cloud on the projector while attendees answer from their own phones","inLanguage":"en","totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"A Windows 10 / 11 PC with CloudMic Live"},{"@type":"HowToTool","name":"A projector or large display"},{"@type":"HowToTool","name":"Attendees' smartphones"},{"@type":"HowToTool","name":"The PC and attendees on the same Wi‑Fi (or the PC's Mobile hotspot)"}],"step":[{"@type":"HowToStep","name":"Create an event and test the room","text":"Install CloudMic Live on the PC, create an event, and run the venue check to see how many people this PC and Wi‑Fi can handle."},{"@type":"HowToStep","name":"Put the screen view on the projector","text":"Open the screen view, a separate window made for the projector, and move it to the projector display. It shows the join QR code, poll results and more, large enough for the room."},{"@type":"HowToStep","name":"Let people join with the QR code","text":"Attendees scan the QR code with their phone camera. It opens in the browser; they type a name and they are in. The first time a phone connects, the browser may show a security warning (how to get past it)."},{"@type":"HowToStep","name":"Ask the question","text":"On the PC, type a question and its options and send the poll. The question and options appear on every phone. For open answers, start a word cloud with a prompt instead."},{"@type":"HowToStep","name":"Show the results","text":"People answer on their phones and the results appear on the screen view as large bars. In a word cloud, the most common words show larger."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do attendees need to install an app or create an account?","acceptedAnswer":{"@type":"Answer","text":"No. They scan the QR code and it opens in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free."}},{"@type":"Question","name":"Does it need an internet connection?","acceptedAnswer":{"@type":"Answer","text":"Not with the Windows app. It needs only the PC and the phones on the same Wi‑Fi. Where there is no Wi‑Fi, or the guest Wi‑Fi stops devices from reaching each other, phones can connect to the PC's Mobile hotspot. The browser version and the iPhone and iPad app work over the internet."}},{"@type":"Question","name":"Is it a slide add-in?","acceptedAnswer":{"@type":"Answer","text":"No. The results appear in the app's screen view, a separate window you put on the projector. Switch the projector to that window when it is time to vote, and back to your slides afterwards."}},{"@type":"Question","name":"Can people who are not in the room answer?","acceptedAnswer":{"@type":"Answer","text":"With the Windows app, only people on the same Wi‑Fi can join. If some people are elsewhere, create the room in the browser version (cloudmiclive.com) or the iPhone and iPad app, which work over the internet."}},{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"With the Windows app, the Free plan covers up to 5 participants. For bigger rooms: Event Pass US$4.99 (24 hours), or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). Participants are always free. For several PCs or invoice payment, contact us."}}]}]}
+</script>
+<!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand cm-brand" href="/en/cloudmic/" aria-label="CloudMic Live home">
+      <img src="/assets/img/cloudmic/icon-192.png" alt="" width="28" height="28">
+      <span class="brand-name">CloudMic Live</span>
+      <span class="brand-by">by 845.Lab</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/en/cloudmic/">Home</a>
+      <a href="/en/cloudmic/#features">Features</a>
+      <a href="/en/cloudmic/#pricing">Pricing</a>
+      <a href="/en/cloudmic/#guides">Guides</a>
+      <a class="lang" href="/cloudmic/" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc cm-doc cm-guide">
+  <div class="wrap">
+    <a class="cm-back" href="/en/cloudmic/#guides">All guides</a>
+    <span class="eyebrow">Guide · Live polls &amp; word clouds</span>
+    <h1 class="cm-keep">Run a live poll on the projector,<wbr> from attendees' phones</h1>
+    <p class="updated">Updated December 2026 · Covers what the published Windows app (0.9.3) can do · 845.Lab</p>
+    <article>
+      <p>You want a quick show of hands from the room: which option should we pick, did that last section make sense, what is the one word that comes to mind. Hands go up, you try to count them, and half the room doesn't raise a hand either way.</p>
+      <p>A live poll on the projector fixes that. Everyone answers on their own phone, and the result appears on the big screen in seconds. The catch with many poll tools is the setup for the audience: an app to download, an account to create, a code to type. Here is a way to do it where people only scan a QR code.</p>
+      <ul class="cm-uc-trouble">
+        <li>Counting raised hands is slow, and you are never sure of the number</li>
+        <li>People follow the crowd when they can see each other's hands</li>
+        <li>Asking a room to download an app eats the first ten minutes</li>
+        <li>The venue's internet is slow or missing, so a cloud tool is a risk</li>
+      </ul>
+
+      <h2 id="idea">The idea: the phones are already in the room</h2>
+      <p>Almost everyone in the audience has a smartphone with a camera and a browser. That is all they need. They scan a QR code on the projector, the page opens in their browser, and they can answer.</p>
+      <p>This guide uses <a href="/en/cloudmic/">CloudMic Live</a> by 845.Lab. It is best known for turning phones into microphones, but it also includes polls, a word cloud and a question box, shown on a projector view. With the Windows app, everything runs on the venue's Wi‑Fi, so it keeps working when the internet connection is poor or missing.</p>
+
+      <h2 id="formats">Two ways to ask the room</h2>
+      <ul>
+        <li><strong>Poll</strong>: a question with a few options. People tap one on their phone, and the results show on the projector as large bars. Good for decisions, quick checks (“How clear was that?”) and warm-ups.</li>
+        <li><strong>Word cloud</strong>: a prompt, and people send a short word or phrase. The words that come up most often show larger on the screen. Good for openers (“One word for this year?”) and for seeing what is on people's minds.</li>
+      </ul>
+
+      <h2 id="needs">What you need</h2>
+      <ul>
+        <li><strong>One PC for the host</strong>: Windows 10 / 11, with CloudMic Live installed free from Microsoft Store.</li>
+        <li><strong>A projector or large display</strong>: for the screen view with the QR code and the results.</li>
+        <li><strong>The same Wi‑Fi</strong>: the PC and attendees' phones on the same Wi‑Fi. No internet connection is needed. If the guest Wi‑Fi stops devices from reaching each other, phones can connect to the PC's Mobile hotspot.</li>
+        <li><strong>Attendees' phones</strong>: any smartphone with a browser. Nothing to install, no account.</li>
+      </ul>
+
+      <h2 id="steps">Steps on the day</h2>
+      <ol class="cm-howto">
+        <li><b>Create an event and test the room</b>Install CloudMic Live on the PC, create an event, and run the venue check to see how many people this PC and Wi‑Fi can handle.</li>
+        <li><b>Put the screen view on the projector</b>Open the screen view, a separate window made for the projector, and move it to the projector display. It shows the join QR code, poll results and more, large enough for the room.</li>
+        <li><b>Let people join with the QR code</b>Attendees scan the QR code with their phone camera. It opens in the browser; they type a name and they are in. The first time a phone connects, the browser may show a security warning (<a href="/en/cloudmic/guides/smartphone-as-wireless-mic/#warning">how to get past it</a>).</li>
+        <li><b>Ask the question</b>On the PC, type a question and its options and send the poll. The question and options appear on every phone. For open answers, start a word cloud with a prompt instead.</li>
+        <li><b>Show the results</b>People answer on their phones and the results appear on the screen view as large bars. In a word cloud, the most common words show larger.</li>
+      </ol>
+      <figure class="cm-fig">
+        <img src="/assets/img/cloudmic/10_screen_poll.webp" alt="Projector screen view showing poll results as large bars" width="1280" height="720" loading="lazy">
+        <figcaption>The screen view on the projector, showing poll results as large bars.</figcaption>
+      </figure>
+      <figure class="cm-fig phone-shot">
+        <img src="/assets/img/cloudmic/11_participant_poll.webp" alt="Participant screen with a host announcement at the top, poll options and a question box" width="720" height="1558" loading="lazy">
+        <figcaption>What attendees see: the poll options, plus a box to send a written question.</figcaption>
+      </figure>
+
+      <h2 id="after">After the vote: hear from the room</h2>
+      <p>A poll tells you what people think. It doesn't tell you why. This is where CloudMic Live differs from text-only tools. When a result surprises you, ask: “Who voted for option C? Tap Request to speak.” When you approve someone on the PC, their phone becomes a microphone and their voice plays from the room's speakers. Nobody has to walk a mic down the aisle.</p>
+      <p>People who would rather not speak can still type a question in the question box. Questions can be sent anonymously, and the ones with the most likes rise to the top. More on running spoken Q&amp;A: <a href="/en/cloudmic/guides/qa-without-passing-mic/">Run Q&amp;A without passing the mic</a>.</p>
+
+      <h2 id="tips">Tips for a poll people actually answer</h2>
+      <ul>
+        <li><strong>Keep options short</strong>: a few words each, so they are easy to read on a phone and on the screen.</li>
+        <li><strong>Open with a word cloud</strong>: a light prompt at the start gets everyone's phone connected before the questions that matter.</li>
+        <li><strong>Leave the QR code up</strong>: latecomers can join while you talk. You can also print a QR poster for the door.</li>
+        <li><strong>Test the room first</strong>: the venue check measures in about 10 seconds how many people this PC and Wi‑Fi can handle.</li>
+        <li><strong>Mix in other tools</strong>: random pick can choose who explains their vote, favoring people who have not spoken yet. A speaking timer keeps each answer short.</li>
+      </ul>
+
+      <h2 id="faq">Common questions</h2>
+      <div class="faq cm-faq">
+        <details>
+          <summary>Do attendees need to install an app or create an account?</summary>
+          <div class="a"><p>No. They scan the QR code and it opens in Safari on iPhone or Chrome on Android. No account is needed, and participants are always free.</p></div>
+        </details>
+        <details>
+          <summary>Does it need an internet connection?</summary>
+          <div class="a"><p>Not with the Windows app. It needs only the PC and the phones on the same Wi‑Fi. Where there is no Wi‑Fi, or the guest Wi‑Fi stops devices from reaching each other, phones can connect to the PC's Mobile hotspot. The browser version and the iPhone and iPad app work over the internet.</p></div>
+        </details>
+        <details>
+          <summary>Is it a slide add-in?</summary>
+          <div class="a"><p>No. The results appear in the app's screen view, a separate window you put on the projector. Switch the projector to that window when it is time to vote, and back to your slides afterwards.</p></div>
+        </details>
+        <details>
+          <summary>Can people who are not in the room answer?</summary>
+          <div class="a"><p>With the Windows app, only people on the same Wi‑Fi can join. If some people are elsewhere, create the room in the browser version (cloudmiclive.com) or the iPhone and iPad app, which work over the internet.</p></div>
+        </details>
+        <details>
+          <summary>What does it cost?</summary>
+          <div class="a"><p>With the Windows app, the Free plan covers up to 5 participants. For bigger rooms: Event Pass US$4.99 (24 hours), or Monthly US$9.99 / Yearly US$69.99. The browser version and the iPhone and iPad app are priced separately (Free plan: 5 people, 30 minutes; Pro from US$9.99 for 24 hours). Participants are always free. For several PCs or invoice payment, <a href="mailto:845labsupport@gmail.com">contact us</a>.</p></div>
+        </details>
+      </div>
+
+      <p class="cm-more"><strong>Use cases:</strong> <a href="/en/cloudmic/training/">Training &amp; seminars</a> <a href="/en/cloudmic/school/">Classrooms</a> <a href="/en/cloudmic/town-meeting/">Town halls &amp; community meetings</a> <a href="/en/cloudmic/quiz-night/">Quiz nights &amp; parties</a><br><strong>More guides:</strong> <a href="/en/cloudmic/guides/raise-hand-app/">Raise-hand app and speaker queue</a> <a href="/en/cloudmic/guides/qa-without-passing-mic/">Run Q&amp;A without passing the mic</a> <a href="/en/cloudmic/guides/hybrid-qa-teams-zoom/">Hybrid Q&amp;A with Teams or Zoom</a> <a href="/en/cloudmic/guides/church-small-group-microphone/">Mics for churches, small groups and halls</a><br><strong>Compare:</strong> <a href="/en/cloudmic/slido-alternative/">How it compares with text-only Q&amp;A and poll tools</a></p>
+    </article>
+  </div>
+</main>
+
+<section class="section cta platforms cm-download" id="download">
+  <div class="wrap">
+    <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
+    <h2 class="cm-keep">Ask the room,<wbr> see the answer.</h2>
+    <p>The host app used in this guide is for Windows 10 / 11. Its Free plan covers up to five participants, and attendees join from the phone they already have, with nothing to install.</p>
+    <div class="stores">
+      <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=guide_live_poll_en" rel="noopener"><span><small>Windows 10 / 11</small><b>Get it from Microsoft Store</b></span></a>
+    </div>
+    <p>Can't install the app, no shared Wi‑Fi at the venue, or some people are elsewhere? Use the <a href="https://cloudmiclive.com/?cid=guide_web_live_poll_en">browser version (cloudmiclive.com, nothing to install)</a> or the <a href="https://apps.apple.com/app/id6842450918?cid=guide_ios_live_poll_en" rel="noopener">iPhone and iPad app (App Store)</a>. Both work over the internet; the Free plan covers 5 people for 30 minutes, 3 events a day per device.</p>
+    <p class="meta">Questions? <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="cm-brand" href="/en/cloudmic/"><img src="/assets/img/cloudmic/icon-192.png" alt="" width="24" height="24"><span class="brand-name">CloudMic Live</span></a>
+      <p>Phones as microphones, managed from your PC.<br>Made by 845.Lab</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="/en/cloudmic/#features">Features</a></li>
+        <li><a href="/en/cloudmic/#how">How it works</a></li>
+        <li><a href="/en/cloudmic/#pricing">Pricing</a></li>
+        <li><a href="/en/cloudmic/#guides">All guides</a></li>
+        <li><a href="/en/cloudmic/#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul>
+        <li><a href="/en/cloudmic/privacy/">Privacy policy</a></li>
+        <li><a href="mailto:845labsupport@gmail.com">Contact</a></li>
+        <li><a href="/cloudmic/" hreflang="ja" lang="ja">日本語</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 845.Lab</span>
+      <span>Microsoft Store is a trademark of Microsoft Corporation. iPhone, iPad, Safari and App Store are trademarks of Apple Inc. Android and Chrome are trademarks of Google LLC.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

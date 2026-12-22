@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6842450918">
+<title>教会や地域の集まりで、マイクが足りないときに — 分かち合い・お知らせ・質問をスマホのマイクで | CloudMic Live</title>
+<meta name="description" content="礼拝のあとの分かち合いや地域の集まりで、マイクが 1 本しかない、高齢の方に声が届かない、発言する人がいつも同じ。参加者のスマホをマイクにして、集まりの発言を整理する手順をまとめました。">
+<link rel="canonical" href="https://845labdevelopment-sys.github.io/cloudmic/guides/church-community-gathering/">
+<link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/guides/church-community-gathering/">
+<meta name="theme-color" content="#0B1B3A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="845.Lab">
+<meta property="og:title" content="教会や地域の集まりで、スマホをマイクに">
+<meta property="og:description" content="分かち合いやお知らせの一言を、席からスマホのマイクで。耳の遠い方にも声を届ける集まりの進め方。">
+<meta property="og:url" content="https://845labdevelopment-sys.github.io/cloudmic/guides/church-community-gathering/">
+<meta property="og:image" content="https://845labdevelopment-sys.github.io/assets/img/cloudmic/og_cloudmic.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/cloudmic/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/cloudmic/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/cloudmic.css">
+<style>
+.cm-guide .cm-uc-trouble { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.cm-guide .cm-uc-trouble li { margin: 0; padding: 14px 18px 14px 44px; position: relative; background: var(--mist); border-radius: 14px; color: var(--ink); }
+.cm-guide .cm-uc-trouble li::before { content: "?"; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; line-height: 17px; text-align: center; }
+.cm-guide ol.cm-howto { padding-left: 1.4em; margin: 0 0 16px; }
+.cm-guide ol.cm-howto > li { margin: 14px 0; }
+.cm-guide ol.cm-howto > li > b { display: block; color: var(--ink); }
+.cm-guide .callout { background: var(--mist); border-radius: 14px; padding: 18px 22px; margin: 0 0 18px; }
+.cm-guide .callout p { margin: 0 0 8px; }
+.cm-guide .callout p:last-child { margin-bottom: 0; }
+.cm-guide .cm-fig { margin: 28px 0; }
+.cm-guide .cm-fig img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 20px 50px -30px rgba(11,27,58,.45); }
+.cm-guide .cm-fig.phone-shot img { max-width: min(100%, 260px); }
+.cm-guide .cm-fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; line-height: 1.7; }
+.cm-guide .faq { max-width: none; margin: 8px 0 0; }
+.cm-guide .cm-more { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); line-height: 2; }
+.cm-guide .cm-more a { margin-right: 18px; white-space: nowrap; }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"教会や地域の集まりで、スマホをマイクに","inLanguage":"ja","totalTime":"PT20M","tool":[{"@type":"HowToTool","name":"Windows 10 / 11 の PC（CloudMic Live）、またはブラウザ版（cloudmiclive.com）"},{"@type":"HowToTool","name":"参加者のスマートフォン"},{"@type":"HowToTool","name":"会場のスピーカー（PC のスピーカーでも可）"}],"step":[{"@type":"HowToStep","name":"はじめに、世話役の方で試す","text":"CloudMic Live でイベントを作り、世話役の方どうしで参加して、スピーカーから声が出るかを確かめます。礼拝堂や集会所に Wi‑Fi が無いときは、PC の「モバイル ホットスポット」を使う方法があります。"},{"@type":"HowToStep","name":"QR で参加してもらう","text":"参加用の QR コードをスクリーンに映すか、印刷して配ります。参加者はスマホのカメラで読み取り、名前を入れて参加します。アプリのインストールや登録はいりません。はじめて接続するとき、スマホに警告が出ることがあります（進め方はこちらのガイド）。"},{"@type":"HowToStep","name":"お知らせや報告は、席からスマホのマイクで","text":"司会が「発言を依頼」を押すと、その方のスマホがマイクになります。役員の報告や行事のお知らせを、前に出てこなくても会場全体に届けられます。"},{"@type":"HowToStep","name":"分かち合いでは、順番に話してもらう","text":"話したい方は「発言リクエスト」を押し、司会が順に許可します。話す方を順に回したいときは、ランダム指名の「まだ話していない人から」を使うと、まだ話していない方に機会が回ります。"},{"@type":"HowToStep","name":"終わりに、拍手を","text":"参加者がスマホで 👏 を押すと、スピーカーから拍手の音が鳴ります。"}]},{"@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"高齢の方でも使えますか？","acceptedAnswer":{"@type":"Answer","text":"QR コードを読み取ると、いつものブラウザで開きます。名前を入れて「参加する」を押すだけで、アカウント登録もいりません。はじめてつなぐときだけ、ブラウザに警告やマイクの許可の確認が出るので、手伝いの方がいると安心です。"}},{"@type":"Question","name":"集まりの声は、外に送られますか？","acceptedAnswer":{"@type":"Answer","text":"Windows アプリを会場の Wi‑Fi で使うときは、送られません。声は同じ Wi‑Fi の中で司会の PC に届き、その場で再生されるだけです。ブラウザ版・iPhone・iPad アプリはインターネット経由でつなぐので声を中継しますが、サーバーに保存することはありません。"}},{"@type":"Question","name":"何人まで参加できますか？費用は？","acceptedAnswer":{"@type":"Answer","text":"無料プランで参加できるのは 5 人までです。それより多い会では、Windows アプリならイベントパス 500 円（24 時間）で人数の制限なく使えます。よく使うなら月額 980 円・年額 7,800 円（いずれも税込）もあります。ブラウザ版・iPhone・iPad アプリは別の料金です（無料プランは 5 人・30 分、プロは 24 時間 1,000 円から、月額 1,980 円・年額 14,800 円）。実際に安定して使える人数は PC と Wi‑Fi によって変わるので、本番の前に試してください。参加者はいつでも無料です。"}},{"@type":"Question","name":"長いあいさつや講演にも使えますか？","acceptedAnswer":{"@type":"Answer","text":"おすすめしません。Wi‑Fi を通すぶん、有線のマイクより声がわずかに遅れて聞こえることがあり、Wi‑Fi が混み合うと途切れることもあります。長い話は備え付けのマイクで、席からの短い発言を CloudMic Live で、と分けると安心です。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CloudMic Live","item":"https://845labdevelopment-sys.github.io/cloudmic/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://845labdevelopment-sys.github.io/cloudmic/#guides"},{"@type":"ListItem","position":3,"name":"教会・地域の集まり","item":"https://845labdevelopment-sys.github.io/cloudmic/guides/church-community-gathering/"}]}]}
+</script>
+<!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
+</head>
+<body>
+<!-- 英語のブラウザの人への案内の帯（自動では移さない。× で閉じると覚える）。このページは英語版が無いので、英語のホームへ案内する -->
+<div id="en-hint" lang="en" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#d1fae5;color:#06281c;font:14px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -4px 16px rgba(0,0,0,.18)">
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap;min-height:44px;padding:4px 8px 4px 16px;max-width:1120px;margin:0 auto;box-sizing:border-box">
+    <span style="min-width:0">This page is in Japanese.</span>
+    <a href="/en/cloudmic/" hreflang="en" style="font-weight:700;color:inherit;white-space:nowrap">CloudMic Live in English &rarr;</a>
+    <button type="button" id="en-hint-x" aria-label="Close" style="margin-left:auto;background:none;border:0;font-size:22px;line-height:1;color:inherit;cursor:pointer;min-width:44px;min-height:44px">&times;</button>
+  </div>
+</div>
+<script>
+(() => {
+  try {
+    const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+    if (String(langs[0] || '').toLowerCase().startsWith('ja')) return;
+    try { if (localStorage.getItem('enHintClosed') === '1') return; } catch (e) {}
+    const el = document.getElementById('en-hint');
+    el.hidden = false;
+    document.getElementById('en-hint-x').addEventListener('click', () => {
+      el.hidden = true;
+      try { localStorage.setItem('enHintClosed', '1'); } catch (e) {}
+    });
+  } catch (e) {}
+})();
+</script>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand cm-brand" href="/cloudmic/" aria-label="CloudMic Live ホーム">
+      <img src="/assets/img/cloudmic/icon-192.png" alt="" width="28" height="28">
+      <span class="brand-name">CloudMic Live</span>
+      <span class="brand-by">by 845.Lab</span>
+    </a>
+    <nav class="nav" aria-label="メイン">
+      <a href="/cloudmic/">ホーム</a>
+      <a href="/cloudmic/#features">特長</a>
+      <a href="/cloudmic/#pricing">料金</a>
+      <a href="/cloudmic/#guides">ガイド</a>
+      <a class="lang" href="/en/cloudmic/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc cm-doc cm-guide">
+  <div class="wrap">
+    <a class="cm-back" href="/cloudmic/#guides">ガイドの一覧へ</a>
+    <span class="eyebrow">ガイド · 教会・地域の集まり</span>
+    <h1 class="cm-keep">教会や地域の集まりで、<wbr>スマホをマイクに</h1>
+    <p class="updated">2026年12月更新 · 公開中の Windows アプリ・ブラウザ版・iPhone・iPad アプリでできることを書いています · 845.Lab</p>
+    <article>
+      <p>礼拝のあとの分かち合い、婦人会や青年会の集まり、地域の茶話会や老人会。人が集まって一人ずつ話す場は多いのに、マイクは 1 本だけ、ということがよくあります。広い礼拝堂や集会所では、席から話す声が後ろまで届かず、耳の遠い方は聞き取れないまま話が進んでしまいます。</p>
+      <p>こうした集まりで聞く困りごとは、たとえば次のようなものです。</p>
+      <ul class="cm-uc-trouble">
+        <li>マイクが 1 本しかなく、話す人のところまで運ぶのが大変</li>
+        <li>席から話す声が小さく、高齢の方や後ろの席の方に聞こえない</li>
+        <li>話す人がいつも同じになり、ほかの方が話す機会が少ない</li>
+        <li>音響の機材をそろえる予算も、詳しい人もいない</li>
+      </ul>
+
+      <h2 id="idea">考え方：一人ひとりのスマホを、その人のマイクに</h2>
+      <p>話す方のスマホが、その場でマイクになります。声は司会の PC から、集会所のスピーカーに流れます。マイクを運ぶ手間がなくなり、席に座ったまま話せます。</p>
+      <p>このガイドでは、845.Lab の <a href="/cloudmic/">CloudMic Live</a> を使ったやり方を説明します。参加者は QR コードを読み取り、名前を入れるだけで参加できます。アプリのインストールも登録もいりません。</p>
+
+      <h2 id="needs">用意するもの</h2>
+      <ul>
+        <li><strong>司会の PC 1 台</strong>：Windows 10 / 11。CloudMic Live を Microsoft Store から無料で入れます。PC にアプリを入れられないときは、<a href="https://cloudmiclive.com/">ブラウザ版（cloudmiclive.com）</a>や iPhone・iPad アプリでも司会ができます。</li>
+        <li><strong>つなぎ方</strong>：Windows アプリは、PC と参加者のスマホが同じ Wi‑Fi につながっていれば動きます（インターネット回線はいりません）。端末どうしがつながらない Wi‑Fi では、PC の「モバイル ホットスポット」にスマホをつなぐ方法があります。ブラウザ版・iPhone・iPad アプリはインターネット経由なので、参加者がスマホの回線を使えれば、会場の Wi‑Fi は無くても使えます。</li>
+        <li><strong>スピーカー</strong>：PC のスピーカーでも、PC を会場のスピーカーにつないでも使えます（<a href="/cloudmic/guides/no-mic-venue/">つなぎ方のガイド</a>）。</li>
+        <li><strong>プロジェクターや大きな画面（あれば）</strong>：参加用の QR コードや、投票の結果、選んだ質問を映せます。無いときは QR コードを印刷して配ります。</li>
+        <li><strong>いつものマイクも 1 本</strong>：長く話す方や、スマホをお持ちでない方のために。</li>
+        <li><strong>手伝いの方を 1 人</strong>：スマホの操作に慣れていない方の参加を、隣で手伝ってもらえると安心です。</li>
+      </ul>
+      <h2 id="steps">当日の手順</h2>
+      <ol class="cm-howto">
+        <li><b>はじめに、世話役の方で試す</b>CloudMic Live でイベントを作り、世話役の方どうしで参加して、スピーカーから声が出るかを確かめます。礼拝堂や集会所に Wi‑Fi が無いときは、PC の「モバイル ホットスポット」を使う方法があります。</li>
+        <li><b>QR で参加してもらう</b>参加用の QR コードをスクリーンに映すか、印刷して配ります。参加者はスマホのカメラで読み取り、名前を入れて参加します。アプリのインストールや登録はいりません。はじめて接続するとき、スマホに警告が出ることがあります（進め方は<a href="/cloudmic/guides/smartphone-as-wireless-mic/#warning">こちらのガイド</a>）。</li>
+        <li><b>お知らせや報告は、席からスマホのマイクで</b>司会が「発言を依頼」を押すと、その方のスマホがマイクになります。役員の報告や行事のお知らせを、前に出てこなくても会場全体に届けられます。</li>
+        <li><b>分かち合いでは、順番に話してもらう</b>話したい方は「発言リクエスト」を押し、司会が順に許可します。話す方を順に回したいときは、ランダム指名の「まだ話していない人から」を使うと、まだ話していない方に機会が回ります。</li>
+        <li><b>終わりに、拍手を</b>参加者がスマホで 👏 を押すと、スピーカーから拍手の音が鳴ります。</li>
+      </ol>
+      <figure class="cm-fig phone-shot">
+        <img src="/assets/img/cloudmic/06_participant_idle.webp" alt="参加者のスマホの画面。大きな「発言リクエスト」ボタンがある" width="720" height="1558" loading="lazy">
+        <figcaption>参加者のスマホ。話したいときは「発言リクエスト」を押します。</figcaption>
+      </figure>
+
+      <h2 id="more-uses">行事の相談や、聞きにくい質問に</h2>
+      <p>バザーの日程や行事の内容を決めるとき、投票で参加者の考えをざっと知ることができます。結果はスクリーンや PC の画面で共有できます。</p>
+      <p>大勢の前では言いにくい質問や要望は、名前を出さない文字の質問で受け付けられます。</p>
+
+      <h2 id="tips">うまく進めるコツ</h2>
+      <ul>
+        <li><strong>礼拝や式そのものは、これまでの音響で</strong>：礼拝の説教や式の進行は、備え付けのマイクのほうが安心です。CloudMic Live は、そのあとの分かち合いやお知らせなど、席からの短い発言に向いています。礼拝や行事での使い方は、教会や会の責任者の方にご確認ください。</li>
+        <li><strong>スマホが苦手な方には、いつものマイクを</strong>：スマホをお持ちでない方は、司会の PC から「スマホのない人を代理で挙手」で順番に入れられます。話すときは、いつものマイクを渡します。</li>
+        <li><strong>音量は小さめから</strong>：スマホがスピーカーに近いと「キーン」とハウリングすることがあります。音量は小さめから少しずつ上げます。</li>
+        <li><strong>通知は切ってもらう</strong>：話している最中に通知の音が出ないよう、最初にお願いしておきます。</li>
+      </ul>
+
+      <h2 id="faq">よくある質問</h2>
+      <div class="faq cm-faq">
+        <details>
+          <summary>高齢の方でも使えますか？</summary>
+          <div class="a"><p>QR コードを読み取ると、いつものブラウザで開きます。名前を入れて「参加する」を押すだけで、アカウント登録もいりません。はじめてつなぐときだけ、ブラウザに警告やマイクの許可の確認が出るので、手伝いの方がいると安心です。</p></div>
+        </details>
+        <details>
+          <summary>集まりの声は、外に送られますか？</summary>
+          <div class="a"><p>Windows アプリを会場の Wi‑Fi で使うときは、送られません。声は同じ Wi‑Fi の中で司会の PC に届き、その場で再生されるだけです。ブラウザ版・iPhone・iPad アプリはインターネット経由でつなぐので声を中継しますが、サーバーに保存することはありません。</p></div>
+        </details>
+        <details>
+          <summary>何人まで参加できますか？費用は？</summary>
+          <div class="a"><p>無料プランで参加できるのは 5 人までです。それより多い会では、Windows アプリならイベントパス 500 円（24 時間）で人数の制限なく使えます。よく使うなら月額 980 円・年額 7,800 円（いずれも税込）もあります。ブラウザ版・iPhone・iPad アプリは別の料金です（無料プランは 5 人・30 分、プロは 24 時間 1,000 円から、月額 1,980 円・年額 14,800 円）。実際に安定して使える人数は PC と Wi‑Fi によって変わるので、本番の前に試してください。参加者はいつでも無料です。</p></div>
+        </details>
+        <details>
+          <summary>長いあいさつや講演にも使えますか？</summary>
+          <div class="a"><p>おすすめしません。Wi‑Fi を通すぶん、有線のマイクより声がわずかに遅れて聞こえることがあり、Wi‑Fi が混み合うと途切れることもあります。長い話は備え付けのマイクで、席からの短い発言を CloudMic Live で、と分けると安心です。</p></div>
+        </details>
+      </div>
+
+      <p class="cm-more"><strong>使う場面：</strong> <a href="/cloudmic/town-meeting/">住民説明会・自治会・PTA</a><br><strong>ほかのガイド：</strong> <a href="/cloudmic/guides/no-mic-venue/">マイクがない・足りない会場で声を届ける</a> <a href="/cloudmic/guides/smartphone-as-wireless-mic/">スマホをワイヤレスマイクの代わりにする</a> <a href="/cloudmic/guides/raise-hand-app/">挙手アプリで発言の順番を整理する</a></p>
+    </article>
+  </div>
+</main>
+
+<section class="section cta platforms cm-download" id="download">
+  <div class="wrap">
+    <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
+    <h2 class="cm-keep">次の集まりは、<wbr>みんなのスマホがマイクに。</h2>
+    <p>このガイドで使った司会用アプリは Windows 10 / 11 向け。参加者 5 人までは無料プランで使え、参加者はいつもの端末で、インストールなしで参加できます。</p>
+    <div class="stores">
+      <a class="btn dark primary" id="ms-store-link" href="https://apps.microsoft.com/detail/9NC0G8R0DRW5?cid=guide_church_community_ja" rel="noopener"><span><small>Windows 10 / 11</small><b>Microsoft Store で入手</b></span></a>
+    </div>
+    <p>PC にアプリを入れられない・会場に Wi‑Fi が無いときは、<a href="https://cloudmiclive.com/?cid=guide_web_church_community_ja">ブラウザ版（cloudmiclive.com・インストール不要）</a>か <a href="https://apps.apple.com/jp/app/id6842450918?cid=guide_ios_church_community_ja" rel="noopener">iPhone・iPad アプリ（App Store）</a>で使えます。どちらもインターネット経由で、無料プランは 5 人・30 分・1 台で 1 日 3 回までです。</p>
+    <p class="meta">ご質問は <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a> まで</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="cm-brand" href="/cloudmic/"><img src="/assets/img/cloudmic/icon-192.png" alt="" width="24" height="24"><span class="brand-name">CloudMic Live</span></a>
+      <p>スマホをマイクにして、発言を PC から管理。<br>開発: 845.Lab</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="/cloudmic/#features">特長</a></li>
+        <li><a href="/cloudmic/#how">使い方</a></li>
+        <li><a href="/cloudmic/#pricing">料金</a></li>
+        <li><a href="/cloudmic/#guides">ガイド一覧</a></li>
+        <li><a href="/cloudmic/#faq">よくある質問</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul>
+        <li><a href="/cloudmic/privacy/">プライバシーポリシー</a></li>
+        <li><a href="mailto:845labsupport@gmail.com">お問い合わせ</a></li>
+        <li><a href="/en/cloudmic/" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 845.Lab</span>
+      <span>Microsoft Store は Microsoft Corporation の商標です。iPhone・iPad・App Store は Apple Inc. の商標です。</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

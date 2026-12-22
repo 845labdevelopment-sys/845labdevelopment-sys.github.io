@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>忘年会・新年会のビンゴ大会・クイズ大会を、みんなのスマホで — ゲームをいくつも 1 つの会で | CloudMic Live</title>
+<meta name="description" content="忘年会・新年会の余興で、早押しクイズ、投票、ビンゴ、抽選をひとつの会で続けて行う進め方。参加者は最初に QR を 1 回読むだけ。道具の準備も、ゲームごとの集計もいりません。">
+<link rel="canonical" href="https://845labdevelopment-sys.github.io/cloudmic/guides/party-games-bingo-quiz/">
+<link rel="alternate" hreflang="ja" href="https://845labdevelopment-sys.github.io/cloudmic/guides/party-games-bingo-quiz/">
+<meta name="theme-color" content="#0B1B3A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="845.Lab">
+<meta property="og:title" content="ビンゴもクイズも、みんなのスマホで">
+<meta property="og:description" content="QR を 1 回読めば、早押しクイズ・投票・ビンゴ・抽選まで、同じスマホで続けて遊べる。忘年会・新年会のゲームの進め方。">
+<meta property="og:url" content="https://845labdevelopment-sys.github.io/cloudmic/guides/party-games-bingo-quiz/">
+<meta property="og:image" content="https://845labdevelopment-sys.github.io/assets/img/cloudmic/og_cloudmic.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/cloudmic/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/cloudmic/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/cloudmic.css">
+<style>
+.cm-guide .cm-uc-trouble { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.cm-guide .cm-uc-trouble li { margin: 0; padding: 14px 18px 14px 44px; position: relative; background: var(--mist); border-radius: 14px; color: var(--ink); }
+.cm-guide .cm-uc-trouble li::before { content: "?"; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; line-height: 17px; text-align: center; }
+.cm-guide ol.cm-howto { padding-left: 1.4em; margin: 0 0 16px; }
+.cm-guide ol.cm-howto > li { margin: 14px 0; }
+.cm-guide ol.cm-howto > li > b { display: block; color: var(--ink); }
+.cm-guide .callout { background: var(--mist); border-radius: 14px; padding: 18px 22px; margin: 0 0 18px; }
+.cm-guide .callout p { margin: 0 0 8px; }
+.cm-guide .callout p:last-child { margin-bottom: 0; }
+.cm-guide .cm-games { overflow-x: auto; margin: 8px 0 20px; -webkit-overflow-scrolling: touch; }
+.cm-guide .cm-games table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14.5px; line-height: 1.7; }
+.cm-guide .cm-games th, .cm-guide .cm-games td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.cm-guide .cm-games thead th { background: var(--mist); color: var(--ink); font-weight: 700; white-space: nowrap; }
+.cm-guide .cm-games tbody th { color: var(--ink); white-space: nowrap; }
+.cm-guide .cm-games .note { display: block; font-size: 13px; color: var(--muted); }
+.cm-guide .faq { max-width: none; margin: 8px 0 0; }
+.cm-guide .cm-more { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); line-height: 2; }
+.cm-guide .cm-more a { margin-right: 18px; white-space: nowrap; }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<!-- 構造化データには、今の本番（ブラウザ版）にあるゲームだけを書いています。公開の日に、○×クイズ・得点表・表彰・数当て・ルーレットが本番に出ていれば、HowTo の手順と FAQ に足してよい。 -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"忘年会・新年会で、ビンゴとクイズをみんなのスマホで続けて遊ぶ","inLanguage":"ja","totalTime":"PT120M","tool":[{"@type":"HowToTool","name":"司会の PC（ブラウザで cloudmiclive.com を開く）"},{"@type":"HowToTool","name":"参加者のスマートフォン"},{"@type":"HowToTool","name":"インターネットへの接続"},{"@type":"HowToTool","name":"プロジェクターや大きな画面"}],"step":[{"@type":"HowToStep","name":"受付で、QR を 1 回だけ読んでもらう","text":"参加用の QR コードをスクリーンに映すか、各テーブルに置きます。参加者はスマホで読み取り、名前を入れて参加します。このあとのゲームは、すべてこのまま遊べます。"},{"@type":"HowToStep","name":"乾杯のあとは、ワードクラウドで場をあたためる","text":"「今年を漢字一文字で」のようなお題を出すと、多い言葉ほど大きくスクリーンに映ります。"},{"@type":"HowToStep","name":"早押しクイズで盛り上げる","text":"用意した問題集から問題を選んで読み、参加者はスマホの早押しで答えます。押した順に司会の画面に並び、答える人の声はスマホのマイクから会場に届きます。"},{"@type":"HowToStep","name":"投票で、みんなの答えを聞く","text":"「この中でいちばん○○なのは？」のような問いを投票で出すと、結果がスクリーンに映ります。"},{"@type":"HowToStep","name":"ビンゴ大会","text":"司会の画面でビンゴを始めると、参加者のスマホにカードが出ます。数字はスクリーンに大きく映り、そろったかは司会の画面で確かめられます。"},{"@type":"HowToStep","name":"残った景品は、抽選で","text":"ランダム指名を使うと、スクリーンで名前が回ってから止まる抽選の演出になります。"}]},{"@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"ゲームを替えるたびに、参加者は QR を読み直しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。最初に 1 回参加すれば、早押し・投票・ワードクラウド・ビンゴ・抽選まで、同じ画面のまま続けて遊べます。司会がゲームを始めると、参加者のスマホの表示が切り替わります。"}},{"@type":"Question","name":"参加者にアプリを入れてもらう必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。QR コードを読み取るとブラウザで開くので、名前を入れて参加するだけです。アカウント登録もいりません。参加者はいつでも無料です。"}},{"@type":"Question","name":"何人まで参加できますか？費用は？","acceptedAnswer":{"@type":"Answer","text":"無料プランは 5 人・30 分までです。人数の多い会や、ビンゴを使う会はプロで。その日だけ使える 24 時間のパスもあります。料金は cloudmiclive.com でご確認ください。参加者はいつでも無料です。"}},{"@type":"Question","name":"Windows アプリや iPhone・iPad アプリでも、ビンゴはできますか？","acceptedAnswer":{"@type":"Answer","text":"ビンゴと抽選の演出は、いまはブラウザ版（cloudmiclive.com）で使えます。早押し・投票・ワードクラウド・ランダム指名は、どの形でも使えます。"}},{"@type":"Question","name":"会場の Wi‑Fi が無くても使えますか？","acceptedAnswer":{"@type":"Answer","text":"ブラウザ版はインターネット経由なので、参加者がスマホの回線（4G・5G）を使えれば、会場の Wi‑Fi が無くても使えます。地下の宴会場など電波が弱い場所もあるので、下見のときに試してください。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CloudMic Live","item":"https://845labdevelopment-sys.github.io/cloudmic/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://845labdevelopment-sys.github.io/cloudmic/#guides"},{"@type":"ListItem","position":3,"name":"ビンゴ大会・クイズ大会","item":"https://845labdevelopment-sys.github.io/cloudmic/guides/party-games-bingo-quiz/"}]}]}
+</script>
+<!-- CF_WEB_ANALYTICS: 訪問数計測（Cookie なし）。Cloudflare Web Analytics のトークン取得後、apply_to_site.py の --analytics-token でここに script が入る -->
+</head>
+<body>
+<!-- 英語のブラウザの人への案内の帯（自動では移さない。× で閉じると覚える）。このページは英語版が無いので、英語のホームへ案内する -->
+<div id="en-hint" lang="en" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#d1fae5;color:#06281c;font:14px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -4px 16px rgba(0,0,0,.18)">
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap;min-height:44px;padding:4px 8px 4px 16px;max-width:1120px;margin:0 auto;box-sizing:border-box">
+    <span style="min-width:0">This page is in Japanese.</span>
+    <a href="/en/cloudmic/" hreflang="en" style="font-weight:700;color:inherit;white-space:nowrap">CloudMic Live in English &rarr;</a>
+    <button type="button" id="en-hint-x" aria-label="Close" style="margin-left:auto;background:none;border:0;font-size:22px;line-height:1;color:inherit;cursor:pointer;min-width:44px;min-height:44px">&times;</button>
+  </div>
+</div>
+<script>
+(() => {
+  try {
+    const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+    if (String(langs[0] || '').toLowerCase().startsWith('ja')) return;
+    try { if (localStorage.getItem('enHintClosed') === '1') return; } catch (e) {}
+    const el = document.getElementById('en-hint');
+    el.hidden = false;
+    document.getElementById('en-hint-x').addEventListener('click', () => {
+      el.hidden = true;
+      try { localStorage.setItem('enHintClosed', '1'); } catch (e) {}
+    });
+  } catch (e) {}
+})();
+</script>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand cm-brand" href="/cloudmic/" aria-label="CloudMic Live ホーム">
+      <img src="/assets/img/cloudmic/icon-192.png" alt="" width="28" height="28">
+      <span class="brand-name">CloudMic Live</span>
+      <span class="brand-by">by 845.Lab</span>
+    </a>
+    <nav class="nav" aria-label="メイン">
+      <a href="/cloudmic/">ホーム</a>
+      <a href="/cloudmic/#features">特長</a>
+      <a href="/cloudmic/#pricing">料金</a>
+      <a href="/cloudmic/#guides">ガイド</a>
+      <a class="lang" href="/en/cloudmic/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc cm-doc cm-guide">
+  <div class="wrap">
+    <a class="cm-back" href="/cloudmic/#guides">ガイドの一覧へ</a>
+    <span class="eyebrow">ガイド · ビンゴ大会・クイズ大会</span>
+    <h1 class="cm-keep">忘年会・新年会のビンゴ大会・クイズ大会を、<wbr>みんなのスマホで</h1>
+    <p class="updated">2026年12月更新 · 公開中のブラウザ版（cloudmiclive.com）でできることを書いています · 845.Lab</p>
+    <article>
+      <p>忘年会や新年会の余興は、ひとつだけでは間が持たず、クイズのあとにビンゴ、最後に抽選……と、いくつも続けることが多いものです。そのたびに道具を替え、点数を紙で数え、景品の当たりを確かめていると、幹事は会を楽しむ暇がありません。</p>
+      <p>余興の幹事からよく聞く困りごとは、たとえばこんなものです。</p>
+      <ul class="cm-uc-trouble">
+        <li>早押しボタン、ビンゴカード、抽選箱……ゲームごとに道具がいる</li>
+        <li>点数や当たりを紙で数えていて、集計に追われる</li>
+        <li>ゲームが替わるたびに、やり方の説明に時間がかかる</li>
+        <li>答える人や当たった人の声が、会場の後ろまで届かない</li>
+      </ul>
+
+      <h2 id="idea">考え方：QR は 1 回。ゲームは司会が切り替える</h2>
+      <p>参加者は、受付で QR を 1 回読むだけです。そのあとは、司会が PC でゲームを始めるたびに、参加者のスマホの表示が切り替わります。早押しのボタン、投票の選択肢、ビンゴのカードと、手元の道具はずっとスマホひとつ。結果や順位はスクリーンに大きく映るので、集計も読み上げもいりません。</p>
+      <p>答える人や当たった人には、司会が許可すればそのスマホがマイクになり、席から会場のスピーカーへ声を届けられます。このガイドでは、845.Lab の <a href="/cloudmic/">CloudMic Live</a> のブラウザ版（<a href="https://cloudmiclive.com/?cid=guide_web_party_games_ja">cloudmiclive.com</a>）を使った、ゲームをいくつも組み合わせた会の進め方を説明します。ビンゴだけの進め方は「<a href="/cloudmic/guides/new-year-party-bingo/">新年会のビンゴ大会を、みんなのスマホで</a>」にあります。</p>
+
+      <h2 id="needs">用意するもの</h2>
+      <ul>
+        <li><strong>司会の PC 1 台</strong>：ブラウザで <a href="https://cloudmiclive.com/?cid=guide_web_party_games_ja">cloudmiclive.com</a> を開きます。インストールはいりません。</li>
+        <li><strong>インターネットにつながること</strong>：ブラウザ版はインターネット経由でつなぎます。参加者はスマホの回線でも、会場の Wi‑Fi でも参加できます。</li>
+        <li><strong>プロジェクターや大きな画面</strong>：早押しの順位、投票の結果、ビンゴの数字、抽選を大きく映します。</li>
+        <li><strong>スピーカー</strong>：答える人や当たった人の声、拍手の音を会場に流します。PC のスピーカーでも使えます。</li>
+        <li><strong>プランを決めておく</strong>：無料プランは 5 人・30 分までです。人数の多い会や、ビンゴを使う会はプロで。その日だけ使える 24 時間のパスもあります。料金は <a href="https://cloudmiclive.com/?cid=guide_web_party_games_ja">cloudmiclive.com</a> でご確認ください。</li>
+      </ul>
+
+      <h2 id="games">1 つの会で使えるゲーム</h2>
+      <p>どれも、同じイベントのまま続けて使えます。参加者が読み直したり、入り直したりする必要はありません。</p>
+      <div class="cm-games">
+        <table>
+          <thead>
+            <tr><th scope="col">ゲーム</th><th scope="col">どんなもの</th><th scope="col">向いている場面</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">早押しクイズ</th><td>スマホが早押しボタンに。押した順に司会の画面へ並び、ほぼ同時なら「同着」と出ます。<span class="note">用意した問題集（分野ごとの問題と答え）から出題できます。</span></td><td>クイズ大会のメイン</td></tr>
+            <tr><th scope="row">投票</th><td>問いと選択肢を出して、スマホで選んでもらいます。結果はスクリーンに。</td><td>「部署でいちばん○○なのは？」</td></tr>
+            <tr><th scope="row">ワードクラウド</th><td>お題に短い言葉を送ってもらい、多い言葉ほど大きく映します。</td><td>乾杯のあと・締めの一言</td></tr>
+            <tr><th scope="row">拍手</th><td>スマホの 👏 を押すと、会場のスピーカーから拍手の音が鳴ります。</td><td>正解・当たりの瞬間</td></tr>
+            <tr><th scope="row">班分け</th><td>参加中の人を、その場でいくつかの組に分けます。</td><td>テーブル対抗・チーム戦</td></tr>
+            <tr><th scope="row">ビンゴ</th><td>スマホにカードが出て、印も自動。そろったかは司会の画面で確かめます。<span class="note">プロの機能（24 時間のパスでも使えます）。</span></td><td>景品の多い会</td></tr>
+            <tr><th scope="row">抽選（ランダム指名）</th><td>スクリーンで名前が回ってから止まる演出で、ひとりを選びます。「まだ話していない人から」も選べます。</td><td>残った景品・次に話す人</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <p><strong>使う形の違い：</strong>ビンゴと抽選の演出は、いまはブラウザ版（cloudmiclive.com）で使えます。早押し・投票・ワードクラウド・ランダム指名は、Windows アプリや iPhone・iPad アプリでも使えます。</p>
+      </div>
+
+      <h2 id="steps">2 時間の会の流れの例</h2>
+      <ol class="cm-howto">
+        <li><b>受付：QR を 1 回だけ読んでもらう</b>参加用の QR コードをスクリーンに映すか、各テーブルに置きます。参加者はスマホで読み取り、名前を入れて参加します。アプリのインストールや登録はいりません。テーブル対抗にするなら、ここで班分けをしておきます。</li>
+        <li><b>乾杯のあと：ワードクラウドで場をあたためる</b>「今年を漢字一文字で」「来年やりたいこと」のようなお題を出すと、多い言葉ほど大きくスクリーンに映ります。話のきっかけになります。</li>
+        <li><b>メイン：早押しクイズ</b>問題集から問題を選んで読み、早押しの受付を始めます。1 番の人を許可すると、そのスマホがマイクになり、答えが会場に届きます。正解なら得点を足し、間違いなら「お手付き」に。</li>
+        <li><b>合間：投票で「みんなの答え」</b>「この中でいちばん早起きなのは？」のような投票は、正解がないので誰でも参加できます。結果はスクリーンに映ります。</li>
+        <li><b>後半：ビンゴ大会</b>司会の画面でビンゴを始めると、参加者のスマホにカードが出ます。数字はスクリーンに大きく映り、そろった人は「ビンゴ！」を押すだけ。本当にそろったかは司会の画面で確かめられます。</li>
+        <li><b>残った景品は、抽選で</b>ランダム指名を使うと、スクリーンで名前が回ってから止まる抽選の演出になります。「まだ話していない人から」選べば、ビンゴで当たった人と重なりません。</li>
+      </ol>
+
+      <h2 id="tips">うまく進めるコツ</h2>
+      <ul>
+        <li><strong>ゲームは 3〜4 つまでに</strong>：あれもこれもと詰めると、説明だけで時間が過ぎます。時間の短いもの（投票・ワードクラウド）と長いもの（クイズ・ビンゴ）を組み合わせると、流れが作りやすくなります。</li>
+        <li><strong>最初に練習を 1 回</strong>：早押しや投票を、かんたんな問いで 1 回だけ試すと、本番で迷う人がいなくなります。</li>
+        <li><strong>同着や同点の決め方を先に</strong>：ほぼ同時に押したときや、ビンゴが同時にそろったときの決め方（じゃんけんなど）を先に伝えておくと、もめません。</li>
+        <li><strong>景品の数と、終わり方を決める</strong>：「ビンゴは景品 10 個まで、残りは抽選」のように決めておくと、時間が読みやすくなります。</li>
+        <li><strong>拍手で盛り上げる</strong>：正解や当たりのたびに、参加者に 👏 を押してもらうと、会場のスピーカーから拍手の音が鳴ります。</li>
+        <li><strong>電池の少ない方には、充電を</strong>：ゲームの間はスマホの画面を見続けるので、電池の少ない方には声をかけておきます。</li>
+      </ul>
+
+      <h2 id="faq">よくある質問</h2>
+      <div class="faq cm-faq">
+        <details>
+          <summary>ゲームを替えるたびに、参加者は QR を読み直しますか？</summary>
+          <div class="a"><p>いいえ。最初に 1 回参加すれば、早押し・投票・ワードクラウド・ビンゴ・抽選まで、同じ画面のまま続けて遊べます。司会がゲームを始めると、参加者のスマホの表示が切り替わります。</p></div>
+        </details>
+        <details>
+          <summary>参加者にアプリを入れてもらう必要はありますか？</summary>
+          <div class="a"><p>いいえ。QR コードを読み取るとブラウザで開くので、名前を入れて参加するだけです。アカウント登録もいりません。参加者はいつでも無料です。</p></div>
+        </details>
+        <details>
+          <summary>何人まで参加できますか？費用は？</summary>
+          <div class="a"><p>無料プランは 5 人・30 分までです。人数の多い会や、ビンゴを使う会はプロで。その日だけ使える 24 時間のパスもあります。料金は <a href="https://cloudmiclive.com/?cid=guide_web_party_games_ja">cloudmiclive.com</a> でご確認ください。参加者はいつでも無料です。</p></div>
+        </details>
+        <details>
+          <summary>Windows アプリや iPhone・iPad アプリでも、ビンゴはできますか？</summary>
+          <div class="a"><p>ビンゴと抽選の演出は、いまはブラウザ版（cloudmiclive.com）で使えます。早押し・投票・ワードクラウド・ランダム指名は、どの形でも使えます。</p></div>
+        </details>
+        <details>
+          <summary>会場の Wi‑Fi が無くても使えますか？</summary>
+          <div class="a"><p>ブラウザ版はインターネット経由なので、参加者がスマホの回線（4G・5G）を使えれば、会場の Wi‑Fi が無くても使えます。地下の宴会場など電波が弱い場所もあるので、下見のときに試してください。</p></div>
+        </details>
+      </div>
+
+      <p class="cm-more"><strong>使う場面：</strong> <a href="/cloudmic/quiz-night/">クイズ大会・懇親会・イベント</a><br><strong>ほかのガイド：</strong> <a href="/cloudmic/guides/new-year-party-bingo/">新年会のビンゴ大会を、みんなのスマホで</a> <a href="/cloudmic/guides/quiz-buzzer-smartphone/">早押しボタンを、スマホで代用する</a> <a href="/cloudmic/guides/year-end-party/">忘年会・新年会を、みんなのスマホで</a> <a href="/cloudmic/guides/wedding-afterparty/">結婚式の二次会を、ゲストのスマホで</a></p>
+    </article>
+  </div>
+</main>
+
+<section class="section cta platforms cm-download" id="download">
+  <div class="wrap">
+    <img class="icon" src="/assets/img/cloudmic/icon-192.png" alt="" width="88" height="88">
+    <h2 class="cm-keep">ビンゴもクイズも、<wbr>みんなのスマホで。</h2>
+    <p>ブラウザ版（cloudmiclive.com）なら、インストールはいりません。参加者はいつもの端末で、QR を読むだけで参加できます。</p>
+    <div class="stores">
+      <a class="btn dark primary" href="https://cloudmiclive.com/?cid=guide_web_party_games_ja" rel="noopener"><span><small>インストール不要</small><b>ブラウザ版を開く</b></span></a>
+    </div>
+    <p>無料プランは 5 人・30 分まで。ビンゴはプロの機能で、24 時間のパスでも使えます。料金は cloudmiclive.com でご確認ください。</p>
+    <p class="meta">ご質問は <a href="mailto:845labsupport@gmail.com">845labsupport@gmail.com</a> まで</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="cm-brand" href="/cloudmic/"><img src="/assets/img/cloudmic/icon-192.png" alt="" width="24" height="24"><span class="brand-name">CloudMic Live</span></a>
+      <p>スマホをマイクにして、発言を PC から管理。<br>開発: 845.Lab</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="/cloudmic/#features">特長</a></li>
+        <li><a href="/cloudmic/#how">使い方</a></li>
+        <li><a href="/cloudmic/#pricing">料金</a></li>
+        <li><a href="/cloudmic/#guides">ガイド一覧</a></li>
+        <li><a href="/cloudmic/#faq">よくある質問</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul>
+        <li><a href="/cloudmic/privacy/">プライバシーポリシー</a></li>
+        <li><a href="mailto:845labsupport@gmail.com">お問い合わせ</a></li>
+        <li><a href="/en/cloudmic/" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 845.Lab</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
